@@ -142,7 +142,7 @@ hash = "8628dddc094f3277725f1b3f60118600404a0eb653b56aa9359cdf4eb31eec6f"
 
 [[files]]
 file = "config/modpack_defaults/config/simple_smithing_overhaul/config-v2.toml"
-hash = "99bf7ded8c2f125e2b297ecb6e1e03a70a588f5c082be51d4135f75d0039e6c5"
+hash = "b078b6f624cb069dd3c59cdc70bcbaaeae34fa80bff7a2316fd568579eb4905f"
 
 [[files]]
 file = "config/modpack_defaults/config/simplefog.json"
@@ -403,7 +403,7 @@ metafile = true
 
 [[files]]
 file = "mods/enchantment-disabler.pw.toml"
-hash = "e8c0421700767740cdc56e64c2c6ab2293a1479f024868e330fed4da8439d9e1"
+hash = "07fc49629c9c2143d47d67c7da9e18f2bd1cd47b56503b9afc167da4172c763f"
 metafile = true
 
 [[files]]
@@ -753,7 +753,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-smithing-overhaul.pw.toml"
-hash = "b08b2510cc6564d6a26616e606c1178dc3300e0072819ba27b94016d67b9cd2c"
+hash = "828707677d567a9d8f632c64e16951f283d603a9fdd83769ff283a777cfb2a8a"
 metafile = true
 
 [[files]]

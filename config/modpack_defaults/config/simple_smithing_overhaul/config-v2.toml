@@ -183,8 +183,6 @@ bottleLootLocations = [
     [ "deeper_delvings:chests/woodland_mansion", { chance = 100, count = 2 } ],
     [ "deeper_delvings:chests/crimson_mineshaft", { chance = 100, count = 1 } ],
     [ "deeper_delvings:chests/warped_mineshaft", { chance = 100, count = 1 } ],
-    [ "clifftree:chests/abandoned_camp/secret", { chance = 100, count = 1 } ],
-    [ "clifftree:chests/abandoned_camp/biome_secret", { chance = 100, count = 1 } ],
     [ "clifftree:chests/beached_treasure", { chance = 100, count = 1 } ],
     [ "trailiertales:chests/catacombs/corridor", { chance = 50, count = 1 } ],
     [ "trailiertales:chests/catacombs/coffin", { chance = 50, count = 1 } ],
