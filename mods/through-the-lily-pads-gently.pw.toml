@@ -1,0 +1,13 @@
+name = "Through the lily pads, gently"
+filename = "through_the_lilypads_gently--mc26.3--fab--1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i8eTQgbq/versions/oo4sCNp0/through_the_lilypads_gently--mc26.3--fab--1.3.2.jar"
+hash-format = "sha512"
+hash = "5a4c98bce1670a4e945b73a4261bf7ae9c9932b1450abbb0f9f84e57941aa663fd5f1a26a7d8acf122b086b03a523ea98c33e7af1946800cfe335f6603511d9f"
+
+[update]
+[update.modrinth]
+mod-id = "i8eTQgbq"
+version = "oo4sCNp0"

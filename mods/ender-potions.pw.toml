@@ -1,0 +1,13 @@
+name = "Ender Potions"
+filename = "ender_potions-fabric-2.0.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i1OXfCg4/versions/ZmRp437N/ender_potions-fabric-2.0.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "f97bb1e6180a1a5ddeda2dfb6e075b027163f17374bc96fda10513cce85115280a2f9324b2eff8993e14d4f3a46a9fbf82c5f9b01a1155a54e7ca7cf311eabbe"
+
+[update]
+[update.modrinth]
+mod-id = "i1OXfCg4"
+version = "ZmRp437N"

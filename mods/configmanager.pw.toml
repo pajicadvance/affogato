@@ -1,0 +1,13 @@
+name = "Config Manager"
+filename = "ConfigManager-fabric-26.3-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jlNms3Jp/versions/okecULrz/ConfigManager-fabric-26.3-1.1.4.jar"
+hash-format = "sha512"
+hash = "afa99b575ec46f79929710dbca2b2afab1567a217753a91f33b6d27d35734070cb1af2e509e602850d7848985686284d4dcd7211c7a1b8048bee663b33e24de6"
+
+[update]
+[update.modrinth]
+mod-id = "jlNms3Jp"
+version = "okecULrz"

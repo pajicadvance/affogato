@@ -1,0 +1,13 @@
+name = "Lanterns Belong on Walls"
+filename = "walllanterns-3.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/V1CFwy2A/versions/WAU2Wj3n/walllanterns-3.5.1.jar"
+hash-format = "sha512"
+hash = "8bb89934b65de2cfbffdc9aa85fa4b3c95c1880aebef4dc0d0cb27658b0b7fce846efd2bbd95d3a2c1b4403bf9f2d359f7e001d4a47e1d3be722b59683f769f6"
+
+[update]
+[update.modrinth]
+mod-id = "V1CFwy2A"
+version = "WAU2Wj3n"

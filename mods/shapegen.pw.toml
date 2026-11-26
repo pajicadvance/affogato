@@ -1,0 +1,13 @@
+name = "ShapeGen"
+filename = "shapegen-fabric-1.1.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zpVeL3sB/versions/pYGnS8cC/shapegen-fabric-1.1.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "abae9f34a61532a388ceab1b8dc1c425ace30f0b3b9ccf17ec8337488a4a799bceeb6db0d1a74bc7c9811f1f259d23d1ff140a50f36ff78ef4b8e01fc7bbdc38"
+
+[update]
+[update.modrinth]
+mod-id = "zpVeL3sB"
+version = "pYGnS8cC"

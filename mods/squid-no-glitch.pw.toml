@@ -1,0 +1,13 @@
+name = "Squid No Glitch"
+filename = "squidnoglitch-mc26.3-v26.3.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7No3zYTb/versions/cIg6mEZR/squidnoglitch-mc26.3-v26.3.1-fabric.jar"
+hash-format = "sha512"
+hash = "d1f94e212bd1d2851b520df3413c58dbef441fe05f3acebf5a19116658bc1224a9b4c4dcab775f5a3dbab9de6e5df6c8d5a2875ca719076c752ad66e1268a8d4"
+
+[update]
+[update.modrinth]
+mod-id = "7No3zYTb"
+version = "cIg6mEZR"

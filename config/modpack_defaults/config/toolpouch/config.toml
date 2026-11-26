@@ -1,0 +1,90 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+toolPouchRows = 4
+toolPouchColumns = 4
+netheriteToolPouchRows = 5
+netheriteToolPouchColumns = 5
+canOpenFromInventory = false
+canOpenWithRightClick = false
+canAttachToLeggings = true
+allowUseFromInventory = false
+preventUnequipWhenNotEmpty = true
+equippableItemTooltip = true
+hideDebugInfoInSurvival = true
+
+[infoOverlaySettings]
+showYCoordinate = true
+obfuscateCompassIfNotOverworld = false
+obfuscateClockIfNotOverworld = true
+useObfuscationEffect = true
+hideCalendarTooltip = true
+
+[infoOverlaySettings.overlayFields]
+coordinates = false
+direction = true
+biome = true
+dayAndTime = true
+weather = true
+season = true
+moonPhase = false
+lastDeathLocation = false
+
+[[allowedItems]]
+id = "#minecraft:arrows"
+maxStackSize = 0
+maxStackCount = 0
+
+[[allowedItems]]
+id = "#minecraft:lanterns"
+maxStackSize = 1
+maxStackCount = 1
+
+[[allowedItems]]
+id = "#minecraft:shulker_boxes"
+maxStackSize = 1
+maxStackCount = 0
+
+[[allowedItems]]
+id = "minecraft:clock"
+maxStackSize = 1
+maxStackCount = 1
+
+[[allowedItems]]
+id = "minecraft:compass"
+maxStackSize = 1
+maxStackCount = 0
+
+[[allowedItems]]
+id = "minecraft:elytra"
+maxStackSize = 1
+maxStackCount = 1
+
+[[allowedItems]]
+id = "minecraft:ender_chest"
+maxStackSize = 1
+maxStackCount = 1
+
+[[allowedItems]]
+id = "minecraft:firework_rocket"
+maxStackSize = 0
+maxStackCount = 0
+
+[[allowedItems]]
+id = "minecraft:recovery_compass"
+maxStackSize = 1
+maxStackCount = 1
+
+[[allowedItems]]
+id = "minecraft:spyglass"
+maxStackSize = 1
+maxStackCount = 1
+
+[[allowedItems]]
+id = "minecraft:totem_of_undying"
+maxStackSize = 1
+maxStackCount = 1
+
+[[allowedItems]]
+id = "sereneseasons:calendar"
+maxStackSize = 1
+maxStackCount = 1

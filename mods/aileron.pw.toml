@@ -1,0 +1,8 @@
+name = "Aileron"
+filename = "aileron-1.2.4+26.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/pajicadvance/Aileron/releases/download/1.2.4/aileron-1.2.4%2B26.3.jar"
+hash-format = "sha256"
+hash = "c7a3600e23007ee33174c7ac905036dfd872f06cc3d3d4e9faeddf3dce46e26c"

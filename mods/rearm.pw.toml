@@ -1,0 +1,13 @@
+name = "ReArm: Combat Overhaul"
+filename = "rearm-fabric-2.5.10+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NHzN2FGz/versions/ccBwP9oa/rearm-fabric-2.5.10%2B26.3.jar"
+hash-format = "sha512"
+hash = "74bb18e95ae4ec0c6b4c365cee2d0ef734df48c1f9a244bba19187478a56b09848064f4f7ec1cff7c06569d95f9d430563b1a6c708aaa307ec56df3f6377f637"
+
+[update]
+[update.modrinth]
+mod-id = "NHzN2FGz"
+version = "ccBwP9oa"

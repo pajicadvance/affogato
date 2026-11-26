@@ -1,0 +1,13 @@
+name = "Simple Death Improvements"
+filename = "simple_death_improvements-fabric-1.7.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2JFsuD70/versions/axbdo6aY/simple_death_improvements-fabric-1.7.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "1bd578eaf7effcaad5e51ff3a6c40de624406d12e2df06f90a626d34d66764ede576e052191d4653801adb1733cb641578dfdfbfbef96e6184b358dd282db41a"
+
+[update]
+[update.modrinth]
+mod-id = "2JFsuD70"
+version = "axbdo6aY"

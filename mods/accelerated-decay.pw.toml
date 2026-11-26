@@ -1,0 +1,13 @@
+name = "Accelerated Decay"
+filename = "accelerated-decay-fabric-26.3.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/laX5CckD/versions/ldDOlltu/accelerated-decay-fabric-26.3.0.1.jar"
+hash-format = "sha512"
+hash = "1ea1785b70411c99e98c462e79474862b3822d11ebb2dc537667cd615575c010d09a141cc940d1698e8be9db9570ef5cafc90d2bb92f9fa23dacd85c82c8de80"
+
+[update]
+[update.modrinth]
+mod-id = "laX5CckD"
+version = "ldDOlltu"

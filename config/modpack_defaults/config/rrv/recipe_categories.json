@@ -1,0 +1,104 @@
+{
+  "categories": {
+    "minecraft:crafting": {
+      "enabled": true,
+      "priority": 1
+    },
+    "rrv:item_tag": {
+      "enabled": true,
+      "priority": 100
+    },
+    "rrv:block_tag": {
+      "enabled": false,
+      "priority": 101
+    },
+    "minecraft:brewing": {
+      "enabled": true,
+      "priority": 2
+    },
+    "minecraft:campfire_cooking": {
+      "enabled": true,
+      "priority": 3
+    },
+    "minecraft:furnace_blasting": {
+      "enabled": true,
+      "priority": 4
+    },
+    "minecraft:furnace_smelting": {
+      "enabled": true,
+      "priority": 5
+    },
+    "minecraft:furnace_smoking": {
+      "enabled": true,
+      "priority": 6
+    },
+    "minecraft:smithing": {
+      "enabled": true,
+      "priority": 7
+    },
+    "minecraft:stonecutting": {
+      "enabled": true,
+      "priority": 8
+    },
+    "farmersdelight:cooking": {
+      "enabled": true,
+      "priority": 9
+    },
+    "farmersdelight:cutting": {
+      "enabled": true,
+      "priority": 10
+    },
+    "farmersdelight:decomposition": {
+      "enabled": true,
+      "priority": 11
+    },
+    "rrv:anvil_combining": {
+      "enabled": true,
+      "priority": 12
+    },
+    "rrv:info": {
+      "enabled": true,
+      "priority": 13
+    },
+    "rrv:world_interaction": {
+      "enabled": true,
+      "priority": 14
+    },
+    "toil_and_trouble:alchemy": {
+      "enabled": true,
+      "priority": 15
+    },
+    "toil_and_trouble:brewing": {
+      "enabled": true,
+      "priority": 16
+    },
+    "minecraft:furnace_burning": {
+      "enabled": true,
+      "priority": 50
+    },
+    "minecraft:composting": {
+      "enabled": true,
+      "priority": 50
+    },
+    "minecraft:entity_loot": {
+      "enabled": true,
+      "priority": 4
+    },
+    "minecraft:villager_trading": {
+      "enabled": true,
+      "priority": 10
+    },
+    "elytratrims:decorating": {
+      "enabled": true,
+      "priority": 9
+    },
+    "enderscape:rustle": {
+      "enabled": true,
+      "priority": 10
+    },
+    "enderscape:void_lachryma": {
+      "enabled": true,
+      "priority": 11
+    }
+  }
+}

@@ -1,0 +1,13 @@
+name = "Bookshelf Inspector"
+filename = "bookshelfinspector-fabric-2.4+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rOrXjyPb/versions/ShIoLf04/bookshelfinspector-fabric-2.4%2B26.3.jar"
+hash-format = "sha512"
+hash = "728d525f2a0babe85ba6367922b7f0807a5285e9c6a249d6761a181a8095d0dc25ccb1a32c2561355bb895582b9c8fda790c43070d413f6c0c6bcedbaa41073c"
+
+[update]
+[update.modrinth]
+mod-id = "rOrXjyPb"
+version = "ShIoLf04"

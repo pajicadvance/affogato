@@ -1,0 +1,13 @@
+name = "BetterHandBobbing"
+filename = "BetterHandBobbing-1.9.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2FJYrSBD/versions/M9fhv6yf/BetterHandBobbing-1.9.2.jar"
+hash-format = "sha512"
+hash = "d4e1f604f272b58012cddbfd253f6dc32ad86733283b21a4b473fc15372af58c5c2805e9e8ea0b20b7ae965a9d75c90b8d56910be50048c64e74bcf22108a559"
+
+[update]
+[update.modrinth]
+mod-id = "2FJYrSBD"
+version = "M9fhv6yf"

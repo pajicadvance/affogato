@@ -1,0 +1,13 @@
+name = "Depillage"
+filename = "depillage-fabric-1.0.2+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3kSqA1Re/versions/QvFcjL1P/depillage-fabric-1.0.2%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "935037a36963c6da63d3b6af486e1fe51b6a5b1237df54a6723cbd45d96e536e7017e4b1740f68110165585fc8485c8b97fad4050085c12e8691d22189518248"
+
+[update]
+[update.modrinth]
+mod-id = "3kSqA1Re"
+version = "QvFcjL1P"

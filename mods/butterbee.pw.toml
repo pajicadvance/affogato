@@ -1,0 +1,13 @@
+name = "ButterBee"
+filename = "ButterBee-1.1.3-mod-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/91Xzenxx/versions/JzKoVQ5O/ButterBee-1.1.3-mod-26.3.jar"
+hash-format = "sha512"
+hash = "755fbfa72a55755cd1b8717610b761c39df1900805246266f716bd2d6af9a49f589df35f1c2d5a28fcdc341fd422db23d6a6a31470d58536d41506088393100d"
+
+[update]
+[update.modrinth]
+mod-id = "91Xzenxx"
+version = "JzKoVQ5O"

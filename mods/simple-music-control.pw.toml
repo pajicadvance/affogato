@@ -1,0 +1,13 @@
+name = "Simple Music Control"
+filename = "simple_music_control-fabric-1.5.7+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8AX2hHnX/versions/J7eArAfH/simple_music_control-fabric-1.5.7%2B26.3.jar"
+hash-format = "sha512"
+hash = "257865989230bc5b609e788bfa41d1e4aadd3c603f6020bd04e534e08252703a1b6d8927642623ef5eaf949da826e215480c240152c82b6a7d4834d70953665b"
+
+[update]
+[update.modrinth]
+mod-id = "8AX2hHnX"
+version = "J7eArAfH"

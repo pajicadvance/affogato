@@ -1,0 +1,6 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+stabilizeCaveFog = true
+standardCaveFogBrightness = 0
+customCaveFogBrightness = 50
+fogTransitionTime = 5

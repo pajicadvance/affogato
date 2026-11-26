@@ -1,0 +1,13 @@
+name = "SimpleKiln"
+filename = "simple-kiln-1.0.2+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OlNftsb5/versions/VutZRL0A/simple-kiln-1.0.2%2B26.3.jar"
+hash-format = "sha512"
+hash = "27599d754b5cfbc2271ab065b8449cd3b142e1f3b4d5e067f08d39395346d1ad1f06bd80a4a857fd90264a169c07e27748fe8d193129d20e5d1cc50b14145479"
+
+[update]
+[update.modrinth]
+mod-id = "OlNftsb5"
+version = "VutZRL0A"

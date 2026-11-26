@@ -1,0 +1,44 @@
+# Don't change this! Version used to track needed updates.
+version = 2
+
+[disabler]
+disabledEnchantmentsV2 = [
+    [ "minecraft:fortune", { table = false, loot = false, trade = false } ],
+    [ "minecraft:looting", { table = false, loot = false, trade = false } ],
+    [ "minecraft:unbreaking", { table = false, loot = false, trade = false } ],
+    [ "minecraft:infinity", { table = false, loot = false, trade = false } ],
+	[ "enderscape:bundling", { table = false, loot = false, trade = false } ],
+	[ "enderscape:rebound", { table = false, loot = false, trade = false } ],
+	[ "enderscape:resonance", { table = true, loot = false, trade = true } ],
+	[ "enderscape:stun_burst", { table = true, loot = false, trade = true } ]
+]
+disabledEnchantments = [  ]
+
+[maxLevel]
+maxLevels = [  ]
+globalMaxLevel = 0
+limitObtainableEnchantmentLevel = false
+obtainableEnchantmentLevels = [  ]
+
+[trades]
+limitBookTradeLevel = true
+bookTradeLevelLimit = 1
+modifyEnchantedBookTradeUses = true
+maxEnchantedBookTradeUses = 1
+modifyEnchantedItemTradeUses = true
+maxEnchantedItemTradeUses = 1
+enchantedBookTradeRestockEnabled = false
+enchantedItemTradeRestockEnabled = false
+
+[enchantingTable]
+enchantingTableEnabled = true
+modifyMaxTablePower = false
+maxTablePower = 15
+modifyLapisCost = false
+lapisCostFormula = "i+1"
+modifyXpCost = false
+xpCostFormula = "i+1"
+
+[loot]
+modifyEnchantWithLevelsMaxPower = true
+enchantWithLevelsMaxPower = 20

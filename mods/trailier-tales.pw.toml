@@ -1,0 +1,13 @@
+name = "Trailier Tales"
+filename = "TrailierTales-1.3.2-mc26.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9xTQM0ci/versions/KV3rsaQu/TrailierTales-1.3.2-mc26.3-fabric.jar"
+hash-format = "sha512"
+hash = "b5b4aa2b10065d3f23081c4b5801fff1fc8b043d57979f79c1c9021cb2f84d8d818e68fc4d5a01487b6f68e3ecece7361d2564f453b02980a8fe118f3a9f8aaf"
+
+[update]
+[update.modrinth]
+mod-id = "9xTQM0ci"
+version = "KV3rsaQu"

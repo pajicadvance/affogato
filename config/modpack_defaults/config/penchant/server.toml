@@ -1,0 +1,25 @@
+# Which modules should be enabled by default for new worlds.
+# Note this can still be overridden per-world and will not affect existing worlds.
+# This config is mainly intended for modpack developers. If you are an end user, prefer adjusting modules per-world using the vanilla datapack menu.
+[moduleDefaults]
+	# Remove mending & alter unbreaking
+	# default: true
+	durabilityRework = false
+	# Larger bookshelf radius & allow chiseled bookshelves
+	# default: true
+	bookshelfPlacement = true
+	# Enchanting via chiseled bookshelves & remove table RNG
+	# default: true
+	tableRework = true
+	# Prevent applying enchanted books to equipment in anvil
+	# default: true
+	noAnvilBooks = true
+	# Reorganize where enchantments are unlocked & found
+	# default: true
+	lootRework = true
+	# Mobs always drop enchanted equipment
+	# default: false
+	guaranteedDrops = false
+	# Librarians sell a different book each time
+	# default: false
+	randomizedLibrarians = true

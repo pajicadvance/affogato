@@ -1,0 +1,30 @@
+# Don't change this! Version used to track needed updates.
+version = 2
+items = [
+    [ "#sensible_stackables:all_block_items", 256 ],
+    [ "#c:foods", 64 ],
+    [ "#farmersdelight:meals", 16 ],
+	[ "#farmersdelight:pies", 16 ],
+    [ "#c:foods/soup", 16 ],
+    [ "minecraft:ender_pearl", 64 ],
+    [ "#sensible_stackables:minecarts", 16 ],
+    [ "#c:eggs", 64 ],
+    [ "#sensible_stackables:banner_patterns", 64 ],
+    [ "minecraft:enchanted_book", 64 ],
+    [ "#minecraft:boats", 16 ],
+    [ "#minecraft:harnesses", 16 ],
+    [ "#c:music_discs", 64 ],
+    [ "#minecraft:beds", 16 ],
+    [ "minecraft:snowball", 64 ],
+    [ "minecraft:saddle", 16 ],
+    [ "#c:armors/horse", 16 ],
+    [ "minecraft:cake", 16 ],
+    [ "#minecraft:cushions", 64 ],
+    [ "#c:potions", 3 ],
+    [ "ender_potions:potion_of_wormhole", 3 ],
+    [ "ender_potions:potion_of_teleportation", 3 ],
+    [ "#farmersdelight:feasts", 1 ]
+]
+splashPotionCooldown = 1
+uncapStackSize = true
+commonStackSize = 512

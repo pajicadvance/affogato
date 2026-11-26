@@ -1,0 +1,13 @@
+name = "Reliable Gliders"
+filename = "reliable_gliders-2.1.1+26.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pVIWsXir/versions/Bt76wuqC/reliable_gliders-2.1.1%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "25019879c42d2583487ca688d8935be2d6da5bbbba91632df0c986d55fd5b112174808937011195d6b836f8d99e3f1a1d290e6eb6510f85684e6e3f8b964617f"
+
+[update]
+[update.modrinth]
+mod-id = "pVIWsXir"
+version = "Bt76wuqC"

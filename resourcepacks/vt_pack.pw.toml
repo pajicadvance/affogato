@@ -1,0 +1,8 @@
+name = "Vanilla Tweaks Pack"
+filename = "VanillaTweaks.zip"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/pajicadvance/affogato/26.3/offsite/VanillaTweaks.zip"
+hash-format = "sha512"
+hash = "121587fe52dbd251ea7802328fa8425d84ff0e22f0f90c6bcbc8c5fabc6a4da57819608863cf4c844495a151e7061991700b8da62d0e8ccc1b8193e64ace897e"

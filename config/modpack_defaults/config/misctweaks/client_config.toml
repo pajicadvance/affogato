@@ -1,0 +1,22 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+lowerShield = true
+raiseHotbarPixels = 2
+perDimensionBrightness = [
+    [ "minecraft:the_nether", 50 ],
+    [ "minecraft:overworld", 0 ],
+    [ "minecraft:the_end", 100 ]
+]
+limitAmbientSoundRange = true
+
+[[shields]]
+id = "minecraft:shield"
+offset = -4.0
+
+[[shields]]
+id = "rearm:netherite_shield"
+offset = -4.0
+
+[[shields]]
+id = "enderscape:rubble_shield"
+offset = -4.0

@@ -1,0 +1,13 @@
+name = "Pick Tool"
+filename = "picktool-1.1.2+26.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xxJXgVn0/versions/PRAuyEc2/picktool-1.1.2%2B26.1-fabric.jar"
+hash-format = "sha512"
+hash = "2cfed7a93421b4bc6db6e010dc177f16755f8e9bc0aa2892b31282e35f40d5394e2e5befa72b8b8c7e6d9aec0693a5468c52d4b69020c5e561881ef3a58d4a86"
+
+[update]
+[update.modrinth]
+mod-id = "xxJXgVn0"
+version = "PRAuyEc2"

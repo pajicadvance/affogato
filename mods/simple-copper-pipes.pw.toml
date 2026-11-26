@@ -1,0 +1,13 @@
+name = "Simple Copper Pipes"
+filename = "SimpleCopperPipes-2.2-mc26.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9r4ZkgSN/versions/IKgKTKOE/SimpleCopperPipes-2.2-mc26.3-fabric.jar"
+hash-format = "sha512"
+hash = "21d8a17cbacf01d26b12d97fd9235946e0870b87b8b639f2d099fbac99ae57218bb633b25a4c5acb07d7bb715d23b868b767a80e3655de645536857ebcbdd4d1"
+
+[update]
+[update.modrinth]
+mod-id = "9r4ZkgSN"
+version = "IKgKTKOE"

@@ -1,0 +1,13 @@
+name = "Bathymetry"
+filename = "bathymetry-1.0.5+26.3+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jn3yCCDl/versions/b9ysPcf9/bathymetry-1.0.5%2B26.3%2Bfabric.jar"
+hash-format = "sha512"
+hash = "65ad0cfb2caabfa7694a0abea1484ece7cc49f64126fef81cf36b4cf3de9d5982750027cbf8ec7fad9a8a7ddbb40b099f6130ec10d1e6e020cc180bcfad2e88a"
+
+[update]
+[update.modrinth]
+mod-id = "jn3yCCDl"
+version = "b9ysPcf9"

@@ -1,0 +1,13 @@
+name = "Deeper Delvings"
+filename = "deeper_delvings-fabric-1.0.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cVM7fFT3/versions/MkogcyM3/deeper_delvings-fabric-1.0.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "a2e437b33813ecc2787ae2c8822a9be3af601db4232206714a0eabb5519e9b2db65246d0ecdcc730223c98e20ecef10aea7850442b3aa710bd3703662c394693"
+
+[update]
+[update.modrinth]
+mod-id = "cVM7fFT3"
+version = "MkogcyM3"

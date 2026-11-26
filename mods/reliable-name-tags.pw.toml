@@ -1,0 +1,13 @@
+name = "Reliable Name Tags"
+filename = "reliablenametags-2.1.1+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xvUE2Syx/versions/jbKKArZJ/reliablenametags-2.1.1%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "1c16085362e238db2a45b45c4e6e415e0ec3a7f232560209b09790e2c8b5c7641ebb1386e82570376e0acb69d082bad40ede6752f452cc3b7e0b4d745ecc7793"
+
+[update]
+[update.modrinth]
+mod-id = "xvUE2Syx"
+version = "jbKKArZJ"

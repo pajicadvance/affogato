@@ -1,0 +1,13 @@
+name = "Simple Fog Control"
+filename = "simplefog-fabric-26.1-2.0.15.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Glp1bwYc/versions/uG3up0EF/simplefog-fabric-26.1-2.0.15.jar"
+hash-format = "sha512"
+hash = "3318f7206d719c9c8aed75e85f461c8d0e412e8340be7ed6807b11f7778c25b77ea3e06c3d47676b3162fd6f3c05275ce2f113c3bf23c04943f2523520596d18"
+
+[update]
+[update.modrinth]
+mod-id = "Glp1bwYc"
+version = "uG3up0EF"

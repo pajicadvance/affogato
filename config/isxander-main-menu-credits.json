@@ -1,0 +1,32 @@
+{
+    "main_menu": {
+        "bottom_right": [
+            {
+                "text": "Affogato 26.3.0-beta.1",
+                "click_event": {
+                    "action": "open_url",
+                    "url": "https://modrinth.com/modpack/affogato"
+                },
+                "hover_event": {
+                    "action": "show_text",
+                    "value": "Made with ❤ by pajic and Sky\nClick to open modpack page on Modrinth"
+                }
+            }
+        ]
+    },
+    "pause_menu": {
+        "bottom_right": [
+            {
+                "text": "Affogato 26.3.0-beta.1",
+                "click_event": {
+                    "action": "open_url",
+                    "url": "https://modrinth.com/modpack/affogato"
+                },
+                "hover_event": {
+                    "action": "show_text",
+                    "value": "Made with ❤ by pajic and Sky\nClick to open modpack page on Modrinth"
+                }
+            }
+        ]
+    }
+}

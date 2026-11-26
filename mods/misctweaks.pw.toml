@@ -1,0 +1,13 @@
+name = "MiscTweaks"
+filename = "misctweaks-fabric-1.5.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9sMkzzYU/versions/Wsk1Ya02/misctweaks-fabric-1.5.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "905b86787acd534a9d06f81db21703a524928de0c26567db6d63476619f80e6b799385f27b55d7f663d0be36cedfb0169f6db359670b7f2c5a6c07e07d1af7b3"
+
+[update]
+[update.modrinth]
+mod-id = "9sMkzzYU"
+version = "Wsk1Ya02"

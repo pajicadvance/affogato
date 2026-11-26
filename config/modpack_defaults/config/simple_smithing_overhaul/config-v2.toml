@@ -1,0 +1,205 @@
+# Don't change this! Version used to track needed updates.
+version = 2
+
+[streamlinedRepairs]
+netheriteRepairMaterial = "DIAMOND"
+modifyAnvilRepairUnitCosts = true
+vanillaRepairables = true
+modRepairableItems = [
+    [ "rearm:netherite_shield", "minecraft:diamond" ],
+    [ "rearm:netherite_bow", "minecraft:diamond" ],
+    [ "chalk:chalk", "minecraft:calcite" ],
+    [ "rearm:netherite_crossbow", "minecraft:diamond" ]
+]
+modItemUnitCosts = [
+    [ "rearm:netherite_crossbow", 3 ],
+    [ "#farmersdelight:tools/knives", 1 ],
+    [ "rearm:netherite_bow", 3 ],
+    [ "rearm:netherite_shield", 3 ]
+]
+
+[streamlinedRepairs.armor]
+headArmorUnits = 5
+chestArmorUnits = 8
+legArmorUnits = 7
+footArmorUnits = 4
+horseArmorUnits = 6
+wolfArmorUnits = 6
+
+[streamlinedRepairs.tools]
+pickaxeUnits = 3
+axeUnits = 3
+hoeUnits = 2
+swordUnits = 2
+shovelUnits = 1
+
+[streamlinedRepairs.uniqueItems]
+shieldUnits = 6
+elytraUnits = 2
+maceUnits = 2
+whetstoneUnits = 6
+bowUnits = 3
+crossbowUnits = 3
+flintAndSteelUnits = 1
+shearsUnits = 2
+tridentUnits = 3
+brushUnits = 1
+fishingRodUnits = 2
+carrotOnAStickUnits = 1
+warpedFungusOnAStickUnits = 1
+
+[itemDestructionPrevention]
+mode = "ALL"
+allowList = [  ]
+
+[portableItemRepair]
+enableWhetstone = true
+flintMaterialWhitelist = [
+    "#minecraft:wooden_tool_materials",
+    "#minecraft:stone_tool_materials",
+    "#minecraft:copper_tool_materials",
+    "#minecraft:iron_tool_materials",
+    "#minecraft:repairs_leather_armor",
+    "#minecraft:repairs_copper_armor",
+    "#minecraft:repairs_chain_armor",
+    "#minecraft:repairs_iron_armor",
+    "minecraft:flint",
+    "minecraft:string",
+    "minecraft:feather",
+    "minecraft:carrot",
+    "minecraft:warped_fungus",
+    "minecraft:calcite"
+]
+
+[mendingRework]
+enabled = true
+repairOnShiftUse = true
+autoRepairOnBreak = true
+enableRegularMendingBehavior = false
+
+[anvilImprovements]
+modifyDegradationChance = true
+degradationChance = 6.0
+freeUnenchantedRepairs = true
+noWorkCostIncreaseOnRepair = true
+noPriorWorkCost = false
+freeRenames = true
+noTooExpensive = true
+
+[grindstoneImprovements]
+repairCostReductionRecipe = true
+increasedDisenchantXpGain = true
+
+[enchantmentUpgrading]
+enableEnchantmentUpgrading = true
+upgradingHasExperienceCost = true
+upgradingBaseExperienceCost = 5
+ignoreTooExpensive = true
+
+[pinnacleEnchantment]
+enablePinnacleEnchantment = true
+pinnacleBaseExperienceCost = 30
+pinnacleExperienceCostIncrease = 5
+maxPinnacleEnchantmentsOnItem = 1
+duplicationMaterial = "SCULK_CATALYST"
+colorPinnacleItemName = true
+pinnacleItemNameColor = "Light Purple"
+excludedFromMaxedOutCheck = [
+    "minecraft:mending",
+    "minecraft:thorns",
+    "minecraft:fire_aspect",
+    "minecraft:punch",
+    "minecraft:knockback",
+    "butterbee:incubation_curse"
+]
+
+[enchantmentLimits]
+limitEnchantingTablePower = true
+enchantingTablePowerLimit = 10
+limitEnchantedLootPower = true
+enchantedLootPowerLimit = 20
+limitBookTradeLevel = true
+bookTradeLevelLimit = 1
+limitBookTradeUses = true
+bookTradeUsesLimit = 1
+
+[enchantedBookLootTweaks]
+weightedLevels = true
+additionalChestLoot = true
+bookLootLocations = [
+    [ "minecraft:chests/abandoned_mineshaft", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/jungle_temple", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/woodland_mansion", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/simple_dungeon", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/stronghold_library", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/stronghold_corridor", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/pillager_outpost", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/nether_bridge", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/underwater_ruin_small", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/stronghold_crossing", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/bastion_treasure", { chance = 100, count = 3 } ],
+    [ "minecraft:chests/bastion_other", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/ancient_city", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/desert_pyramid", { chance = 75, count = 1 } ],
+    [ "minecraft:chests/buried_treasure", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/underwater_ruin_big", { chance = 100, count = 1 } ]
+]
+
+[improvedExperienceBottle]
+modifyXpReward = true
+minXp = 30
+maxXp = 50
+renameToExperienceBottle = true
+additionalChestLoot = true
+bottleLootLocations = [
+    [ "minecraft:chests/abandoned_mineshaft", { chance = 75, count = 1 } ],
+    [ "minecraft:chests/simple_dungeon", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/desert_pyramid", { chance = 75, count = 1 } ],
+    [ "minecraft:chests/jungle_temple", { chance = 100, count = 2 } ],
+    [ "minecraft:chests/pillager_outpost", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/igloo_chest", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/ruined_portal", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/village/village_temple", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/abandoned_camp_secret_chest", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/underwater_ruin_small", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/underwater_ruin_big", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/shipwreck_treasure", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/buried_treasure", { chance = 100, count = 2 } ],
+    [ "minecraft:chests/trial_chambers/corridor", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/trial_chambers/reward", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/trial_chambers/reward_ominous", { chance = 100, count = 2 } ],
+    [ "minecraft:chests/stronghold_corridor", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/stronghold_crossing", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/stronghold_library", { chance = 100, count = 2 } ],
+    [ "minecraft:chests/woodland_mansion", { chance = 100, count = 3 } ],
+    [ "minecraft:chests/ancient_city", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/nether_bridge", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/bastion_bridge", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/bastion_hoglin_stable", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/bastion_other", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/bastion_treasure", { chance = 100, count = 3 } ],
+    [ "minecraft:chests/end_city_treasure", { chance = 100, count = 1 } ],
+    [ "deeper_delvings:chests/ocean_monument", { chance = 100, count = 2 } ],
+    [ "deeper_delvings:chests/woodland_mansion", { chance = 100, count = 2 } ],
+    [ "deeper_delvings:chests/crimson_mineshaft", { chance = 100, count = 1 } ],
+    [ "deeper_delvings:chests/warped_mineshaft", { chance = 100, count = 1 } ],
+    [ "clifftree:chests/abandoned_camp/secret", { chance = 100, count = 1 } ],
+    [ "clifftree:chests/abandoned_camp/biome_secret", { chance = 100, count = 1 } ],
+    [ "clifftree:chests/beached_treasure", { chance = 100, count = 1 } ],
+    [ "trailiertales:chests/catacombs/corridor", { chance = 50, count = 1 } ],
+    [ "trailiertales:chests/catacombs/coffin", { chance = 50, count = 1 } ],
+    [ "enderscape:stronghold/chest/altar", { chance = 50, count = 1 } ],
+    [ "enderscape:stronghold/chest/bedroom", { chance = 50, count = 1 } ],
+    [ "enderscape:stronghold/chest/mansion", { chance = 100, count = 1 } ],
+    [ "enderscape:stronghold/chest/library", { chance = 100, count = 2 } ],
+    [ "enderscape:stronghold/chest/armory", { chance = 100, count = 2 } ],
+    [ "enderscape:stronghold/chest/garden", { chance = 100, count = 2 } ],
+    [ "enderscape:stronghold/chest/secret", { chance = 100, count = 2 } ],
+    [ "enderscape:mirestone_ruins/chest", { chance = 50, count = 1 } ],
+    [ "enderscape:end_haven/chest", { chance = 100, count = 1 } ],
+    [ "enderscape:end_city/vault", { chance = 100, count = 2 } ],
+    [ "enderscape:end_city/elytra_vault", { chance = 100, count = 2 } ]
+]
+
+[modIntegration]
+penchant = true

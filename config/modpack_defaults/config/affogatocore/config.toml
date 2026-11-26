@@ -1,0 +1,1075 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+preset = "AFFOGATO"
+
+[packs]
+earlyGameExtension = true
+recipeAdditions = true
+antiFarmPack = true
+customWanderingTraderTrades = true
+
+[exhaustionValues]
+attack = 0.5
+blockAttack = 0.1
+breakBlock = 0.05
+climb = 0.01
+crawl = 0.04
+drawRangedWeapon = 0.25
+hungerEffectTick = 0.05
+jump = 0.025
+jumpSprint = 0.8
+naturalHealing = 8.0
+sneak = 0.02
+sprint = 0.02
+swimFast = 0.02
+swimSlow = 0.01
+takeDamage = 2.0
+throwWeapon = 0.25
+
+[loot]
+lootEntryReplacements = [
+    [ "minecraft:diamond_helmet", { replacementItem = "minecraft:diamond", replacementCount = 5 } ],
+    [ "minecraft:diamond_chestplate", { replacementItem = "minecraft:diamond", replacementCount = 8 } ],
+    [ "minecraft:diamond_leggings", { replacementItem = "minecraft:diamond", replacementCount = 7 } ],
+    [ "minecraft:diamond_boots", { replacementItem = "minecraft:diamond", replacementCount = 4 } ],
+    [ "minecraft:diamond_pickaxe", { replacementItem = "minecraft:diamond", replacementCount = 3 } ],
+    [ "minecraft:diamond_axe", { replacementItem = "minecraft:diamond", replacementCount = 3 } ],
+    [ "minecraft:diamond_shovel", { replacementItem = "minecraft:diamond", replacementCount = 1 } ],
+    [ "minecraft:diamond_sword", { replacementItem = "minecraft:diamond", replacementCount = 2 } ],
+    [ "minecraft:diamond_hoe", { replacementItem = "minecraft:diamond", replacementCount = 2 } ],
+    [ "minecraft:diamond_spear", { replacementItem = "minecraft:diamond", replacementCount = 1 } ],
+    [ "minecraft:iron_helmet", { replacementItem = "minecraft:iron_ingot", replacementCount = 5 } ],
+    [ "minecraft:iron_chestplate", { replacementItem = "minecraft:iron_ingot", replacementCount = 8 } ],
+    [ "minecraft:iron_leggings", { replacementItem = "minecraft:iron_ingot", replacementCount = 7 } ],
+    [ "minecraft:iron_boots", { replacementItem = "minecraft:iron_ingot", replacementCount = 4 } ],
+    [ "minecraft:iron_pickaxe", { replacementItem = "minecraft:iron_ingot", replacementCount = 3 } ],
+    [ "minecraft:iron_axe", { replacementItem = "minecraft:iron_ingot", replacementCount = 3 } ],
+    [ "minecraft:iron_shovel", { replacementItem = "minecraft:iron_ingot", replacementCount = 1 } ],
+    [ "minecraft:iron_sword", { replacementItem = "minecraft:iron_ingot", replacementCount = 2 } ],
+    [ "minecraft:iron_hoe", { replacementItem = "minecraft:iron_ingot", replacementCount = 2 } ],
+    [ "minecraft:iron_spear", { replacementItem = "minecraft:iron_ingot", replacementCount = 1 } ],
+    [ "farmersdelight:diamond_knife", { replacementItem = "minecraft:diamond", replacementCount = 1 } ],
+    [ "farmersdelight:copper_knife", { replacementItem = "minecraft:copper_ingot", replacementCount = 1 } ],
+    [ "farmersdelight:iron_knife", { replacementItem = "minecraft:iron_ingot", replacementCount = 1 } ],
+    [ "minecraft:stone_pickaxe", { replacementItem = "minecraft:cobblestone", replacementCount = 3 } ],
+    [ "minecraft:stone_shovel", { replacementItem = "minecraft:cobblestone", replacementCount = 1 } ],
+    [ "minecraft:stone_sword", { replacementItem = "minecraft:cobblestone", replacementCount = 2 } ],
+    [ "minecraft:stone_axe", { replacementItem = "minecraft:cobblestone", replacementCount = 3 } ],
+    [ "minecraft:stone_hoe", { replacementItem = "minecraft:cobblestone", replacementCount = 2 } ],
+    [ "minecraft:stone_spear", { replacementItem = "minecraft:cobblestone", replacementCount = 1 } ],
+    [ "minecraft:copper_pickaxe", { replacementItem = "minecraft:copper_ingot", replacementCount = 3 } ],
+    [ "minecraft:copper_shovel", { replacementItem = "minecraft:copper_ingot", replacementCount = 1 } ],
+    [ "minecraft:copper_sword", { replacementItem = "minecraft:copper_ingot", replacementCount = 2 } ],
+    [ "minecraft:copper_axe", { replacementItem = "minecraft:copper_ingot", replacementCount = 3 } ],
+    [ "minecraft:copper_hoe", { replacementItem = "minecraft:copper_ingot", replacementCount = 2 } ],
+    [ "minecraft:copper_spear", { replacementItem = "minecraft:copper_ingot", replacementCount = 1 } ]
+]
+totemMap = [
+    [ "minecraft:jungle_temple", 0.5 ],
+    [ "minecraft:pillager_outpost", 0.75 ],
+    [ "minecraft:woodland_mansion", 1.0 ]
+]
+emeraldBlockResetsVaults = true
+maceEnchantmentsInOminousVaults = true
+tridentEnchantmentsFromElderGuardians = true
+frostWalkerOnlyInIgloosAndIceBox = true
+cursesOnlyInDesertPyramids = true
+curseEnchantedBookChance = 0.5
+frostWalkerIglooChance = 0.5
+frostWalkerIceBoxChance = 1.0
+
+[worldgen]
+allowAncientDebrisAirExposure = true
+ancientDebrisLargeSize = 6
+ancientDebrisSmallSize = 6
+ancientDebrisMinAmount = 3
+removeAncientDebrisHeightLimit = true
+
+[experience]
+recipeXpSwapByResult = [
+    [ "minecraft:iron_ingot", 1.5 ],
+    [ "minecraft:copper_ingot", 1.0 ],
+    [ "minecraft:netherite_scrap", 10.0 ],
+    [ "minecraft:iron_nugget", 1.0 ],
+    [ "minecraft:gold_nugget", 1.0 ],
+    [ "minecraft:copper_nugget", 1.0 ]
+]
+recipeXpSwapByInput = [
+    [ "minecraft:raw_gold", 3.0 ],
+    [ "minecraft:gold_ore", 3.0 ],
+    [ "minecraft:deepslate_gold_ore", 3.0 ],
+    [ "minecraft:nether_gold_ore", 0.75 ]
+]
+noEnderDragonXpAfterFirst = true
+noFishingXp = true
+noMobXpDrops = true
+noXpFromTrading = true
+
+[experience.coal]
+left = 0
+right = 3
+
+[experience.netherGold]
+left = 0
+right = 3
+
+[experience.lapis]
+left = 3
+right = 7
+
+[experience.diamond]
+left = 7
+right = 10
+
+[experience.emerald]
+left = 12
+right = 15
+
+[experience.redstone]
+left = 3
+right = 7
+
+[experience.quartz]
+left = 3
+right = 7
+
+[combat]
+eatTimeIncrease = 1.6
+eatCancel = true
+blazeFollowRange = 32
+illusionerFollowRange = 16
+pillagerFollowRange = 24
+ravagerFollowRange = 16
+ravagerRoarKnockbackMult = 0.1
+zombieFollowRange = 16
+zombieAlertOtherRange = 35
+drownedTridentThrowDelay = 80
+endermanAttackDelay = 40
+shieldProjectileDamageDivisor = 3.0
+
+[modIntegration]
+fdCakeSliceFoodLevel = 3
+fdCakeSliceSaturationLevel = 0.3
+penchantUniqueBookCount = true
+penchantPaidLevelUps = true
+penchantTierXpCosts = [
+    4,
+    7,
+    10,
+    14,
+    18
+]
+penchantTierBookRequirements = [
+    0,
+    3,
+    10,
+    16,
+    24
+]
+penchantEnchantmentTiers = [
+    [ "minecraft:efficiency", 1 ],
+    [ "minecraft:knockback", 1 ],
+    [ "minecraft:punch", 1 ],
+    [ "minecraft:binding_curse", 1 ],
+    [ "minecraft:vanishing_curse", 1 ],
+    [ "butterbee:incubation_curse", 1 ],
+    [ "minecraft:protection", 2 ],
+    [ "minecraft:fire_protection", 2 ],
+    [ "minecraft:projectile_protection", 2 ],
+    [ "minecraft:blast_protection", 2 ],
+    [ "rearm:magic_protection", 2 ],
+    [ "minecraft:feather_falling", 2 ],
+    [ "minecraft:respiration", 2 ],
+    [ "minecraft:aqua_affinity", 2 ],
+    [ "minecraft:smite", 2 ],
+    [ "minecraft:bane_of_arthropods", 2 ],
+    [ "minecraft:flame", 2 ],
+    [ "minecraft:lure", 2 ],
+    [ "minecraft:mending", 2 ],
+    [ "trailiertales:reaping", 2 ],
+    [ "trailiertales:rebrush", 2 ],
+    [ "mapstitch:globetrotter", 2 ],
+    [ "minecraft:sharpness", 3 ],
+    [ "minecraft:sweeping_edge", 3 ],
+    [ "minecraft:fire_aspect", 3 ],
+    [ "farmersdelight:backstabbing", 3 ],
+    [ "minecraft:lunge", 3 ],
+    [ "rearm:crippling_throw", 3 ],
+    [ "rearm:bash", 3 ],
+    [ "minecraft:power", 3 ],
+    [ "minecraft:piercing", 3 ],
+    [ "minecraft:quick_charge", 3 ],
+    [ "rearm:backstep", 3 ],
+    [ "minecraft:loyalty", 3 ],
+    [ "minecraft:impaling", 3 ],
+    [ "minecraft:silk_touch", 3 ],
+    [ "minecraft:luck_of_the_sea", 3 ],
+    [ "minecraft:depth_strider", 3 ],
+    [ "minecraft:frost_walker", 3 ],
+    [ "minecraft:thorns", 3 ],
+    [ "enderscape:resonance", 3 ],
+    [ "minecraft:soul_speed", 4 ],
+    [ "minecraft:multishot", 4 ],
+    [ "minecraft:riptide", 4 ],
+    [ "minecraft:channeling", 4 ],
+    [ "minecraft:density", 4 ],
+    [ "minecraft:breach", 4 ],
+    [ "aileron:cloudskipper", 4 ],
+    [ "aileron:smokestack", 4 ],
+    [ "enderscape:transdimensional", 4 ],
+    [ "enderscape:stun_burst", 4 ],
+    [ "minecraft:swift_sneak", 5 ],
+    [ "minecraft:wind_burst", 5 ]
+]
+penchantProgressOnHostileKill = true
+coffinActivationRange = 8
+mastercutterAdvancementRemoval = true
+
+[misc]
+hardDifficultyDefault = true
+noRapidHealing = true
+noRiptideInRain = true
+nightVisionNuke = true
+torchLightLevel = 12
+copperTorchLightLevel = 12
+iceFriction = 0.965
+blueIceFriction = 0.97
+hoglinSpawnOnlyOnCrimsonNylium = true
+frostWalkerEarlyTrigger = true
+ironMinesObsidian = true
+moreStoneTypesInStoneCraftingRecipes = true
+noVillagerRerolling = true
+suppressWorldgenReadWarning = true
+guidanceAdvancements = true
+
+[debug]
+exportJsonPatches = false
+
+[[itemStats]]
+items = [
+    "minecraft:bow"
+]
+modifyDurability = true
+durability = 256
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:elytra"
+]
+modifyDurability = true
+durability = 640
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:shears"
+]
+modifyDurability = true
+durability = 256
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:shield"
+]
+modifyDurability = true
+durability = 384
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:crossbow"
+]
+modifyDurability = true
+durability = 320
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:trident"
+]
+modifyDurability = true
+durability = 384
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "reliable_gliders:glider"
+]
+modifyDurability = true
+durability = 240
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "rearm:netherite_bow"
+]
+modifyDurability = true
+durability = 384
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "rearm:netherite_crossbow"
+]
+modifyDurability = true
+durability = 480
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "affogatocore:flint_pickaxe",
+    "affogatocore:flint_axe",
+    "affogatocore:flint_shovel",
+    "affogatocore:flint_hoe"
+]
+modifyDurability = true
+durability = 80
+modifyMiningSpeed = true
+miningSpeed = 3.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "affogatocore:flint_sword"
+]
+modifyDurability = true
+durability = 80
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:wooden_pickaxe",
+    "minecraft:wooden_axe",
+    "minecraft:wooden_shovel",
+    "minecraft:wooden_hoe"
+]
+modifyDurability = true
+durability = 80
+modifyMiningSpeed = true
+miningSpeed = 3.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:wooden_sword"
+]
+modifyDurability = true
+durability = 80
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:stone_pickaxe",
+    "minecraft:stone_axe",
+    "minecraft:stone_shovel",
+    "minecraft:stone_hoe"
+]
+modifyDurability = true
+durability = 120
+modifyMiningSpeed = true
+miningSpeed = 4.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:stone_sword"
+]
+modifyDurability = true
+durability = 120
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:copper_pickaxe",
+    "minecraft:copper_axe",
+    "minecraft:copper_shovel",
+    "minecraft:copper_hoe"
+]
+modifyDurability = true
+durability = 160
+modifyMiningSpeed = true
+miningSpeed = 5.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:copper_sword"
+]
+modifyDurability = true
+durability = 160
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_axe",
+    "minecraft:iron_shovel",
+    "minecraft:iron_hoe"
+]
+modifyDurability = true
+durability = 320
+modifyMiningSpeed = true
+miningSpeed = 7.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:iron_sword"
+]
+modifyDurability = true
+durability = 320
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_axe",
+    "minecraft:golden_shovel",
+    "minecraft:golden_hoe"
+]
+modifyDurability = true
+durability = 80
+modifyMiningSpeed = true
+miningSpeed = 20.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:golden_sword"
+]
+modifyDurability = true
+durability = 80
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_shovel",
+    "minecraft:diamond_hoe"
+]
+modifyDurability = true
+durability = 1280
+modifyMiningSpeed = true
+miningSpeed = 9.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:diamond_sword"
+]
+modifyDurability = true
+durability = 1280
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_hoe"
+]
+modifyDurability = true
+durability = 2560
+modifyMiningSpeed = true
+miningSpeed = 11.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:netherite_sword"
+]
+modifyDurability = true
+durability = 2560
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "affogatocore:flint_axe",
+    "minecraft:wooden_axe",
+    "minecraft:stone_axe",
+    "minecraft:copper_axe",
+    "minecraft:iron_axe",
+    "minecraft:diamond_axe",
+    "minecraft:netherite_axe"
+]
+modifyDurability = false
+durability = 1
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = true
+attackSpeed = -3.4
+
+[[itemStats]]
+items = [
+    "affogatocore:flint_hoe",
+    "minecraft:wooden_hoe",
+    "minecraft:stone_hoe",
+    "minecraft:copper_hoe",
+    "minecraft:iron_hoe",
+    "minecraft:diamond_hoe",
+    "minecraft:netherite_hoe"
+]
+modifyDurability = false
+durability = 1
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = true
+attackSpeed = -2.0
+
+[[itemStats]]
+items = [
+    "minecraft:golden_sword"
+]
+modifyDurability = false
+durability = 1
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = true
+attackSpeed = -1.6
+
+[[itemStats]]
+items = [
+    "minecraft:golden_pickaxe"
+]
+modifyDurability = false
+durability = 1
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = true
+attackSpeed = -2.2
+
+[[itemStats]]
+items = [
+    "minecraft:golden_shovel"
+]
+modifyDurability = false
+durability = 1
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = true
+attackSpeed = -2.5
+
+[[itemStats]]
+items = [
+    "minecraft:golden_hoe"
+]
+modifyDurability = false
+durability = 1
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = true
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:leather_helmet"
+]
+modifyDurability = true
+durability = 104
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:leather_chestplate"
+]
+modifyDurability = true
+durability = 128
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:leather_leggings"
+]
+modifyDurability = true
+durability = 112
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:leather_boots"
+]
+modifyDurability = true
+durability = 96
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:copper_helmet"
+]
+modifyDurability = true
+durability = 130
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:copper_chestplate"
+]
+modifyDurability = true
+durability = 160
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:copper_leggings"
+]
+modifyDurability = true
+durability = 140
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:copper_boots"
+]
+modifyDurability = true
+durability = 120
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:chainmail_helmet"
+]
+modifyDurability = true
+durability = 156
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:chainmail_chestplate"
+]
+modifyDurability = true
+durability = 192
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:chainmail_leggings"
+]
+modifyDurability = true
+durability = 168
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:chainmail_boots"
+]
+modifyDurability = true
+durability = 144
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:iron_helmet"
+]
+modifyDurability = true
+durability = 156
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:iron_chestplate"
+]
+modifyDurability = true
+durability = 192
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:iron_leggings"
+]
+modifyDurability = true
+durability = 168
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:iron_boots"
+]
+modifyDurability = true
+durability = 144
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:golden_helmet"
+]
+modifyDurability = true
+durability = 78
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:golden_chestplate"
+]
+modifyDurability = true
+durability = 96
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:golden_leggings"
+]
+modifyDurability = true
+durability = 84
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:golden_boots"
+]
+modifyDurability = true
+durability = 72
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:diamond_helmet"
+]
+modifyDurability = true
+durability = 260
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:diamond_chestplate"
+]
+modifyDurability = true
+durability = 320
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:diamond_leggings"
+]
+modifyDurability = true
+durability = 280
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:diamond_boots"
+]
+modifyDurability = true
+durability = 240
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:netherite_helmet"
+]
+modifyDurability = true
+durability = 390
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:netherite_chestplate"
+]
+modifyDurability = true
+durability = 480
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:netherite_leggings"
+]
+modifyDurability = true
+durability = 420
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:netherite_boots"
+]
+modifyDurability = true
+durability = 360
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:turtle_helmet"
+]
+modifyDurability = true
+durability = 208
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0
+
+[[itemStats]]
+items = [
+    "minecraft:wolf_armor"
+]
+modifyDurability = true
+durability = 128
+modifyMiningSpeed = false
+miningSpeed = 1.0
+modifyAttackDamage = false
+attackDamage = 0.0
+modifyAttackSpeed = false
+attackSpeed = 0.0

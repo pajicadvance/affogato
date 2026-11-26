@@ -1,0 +1,13 @@
+name = "Oxidizable Copper Gear"
+filename = "oxidizable_copper_gear-fabric-1.3.0+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sb4B6v2K/versions/bcDjAfbK/oxidizable_copper_gear-fabric-1.3.0%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "8c53281b707e85509c7b85ba6f66570c43244ec62eea13fcbcf3a10512cbe9ae887ad4d3aa6199529897c4c561c45afbf6d3ce71002e3fe210b0a8f80dd21a11"
+
+[update]
+[update.modrinth]
+mod-id = "sb4B6v2K"
+version = "bcDjAfbK"

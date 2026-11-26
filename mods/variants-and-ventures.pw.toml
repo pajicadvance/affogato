@@ -1,0 +1,13 @@
+name = "Variants&Ventures"
+filename = "variantsandventures-fabric-1.0.30+mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lNDRiXkY/versions/BMRMNfoP/variantsandventures-fabric-1.0.30%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "d30cf3c1cc4b6af8642fd3432a6e0faa60687cafbc19d004ca470eafa6116b511919747a8f2fa5dda8db899e79cadba40797f9068ae4127fca10e0a529876d56"
+
+[update]
+[update.modrinth]
+mod-id = "lNDRiXkY"
+version = "BMRMNfoP"

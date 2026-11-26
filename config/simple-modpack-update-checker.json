@@ -1,0 +1,7 @@
+{
+  "configVersion": 2,
+  "localVersion": "26.3.0-beta.1",
+  "identifier": "https://raw.githubusercontent.com/pajicadvance/affogato/26.3/pack.toml",
+  "releaseChannel": "beta",
+  "minecraftVersions": ["26.3"]
+}

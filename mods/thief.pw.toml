@@ -1,0 +1,13 @@
+name = "Thief"
+filename = "thief-fabric-26.3-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dGtSkt4t/versions/X4QKUusu/thief-fabric-26.3-1.2.7.jar"
+hash-format = "sha512"
+hash = "63548e63f4465448b2e106d676ade68ce6661a9e3aca7527f3103d341874708489c689a456f2b58b45d0ac7171e1863733f18e3dbfda8befac57b1f7df0d1bd3"
+
+[update]
+[update.modrinth]
+mod-id = "dGtSkt4t"
+version = "X4QKUusu"

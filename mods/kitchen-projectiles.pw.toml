@@ -1,0 +1,13 @@
+name = "Kitchen Projectiles"
+filename = "kitchenprojectiles-1.1.1+mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BYmvNgRP/versions/UYc7YXtx/kitchenprojectiles-1.1.1%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "0a8abd9b776aeb4d28c22a2f8e530d9a994f8cb89602465214b814d11fa680e455363feac5ea94599999ec7c1c2e6420c7f34b2ef2bfa3baec7b361c36d22f20"
+
+[update]
+[update.modrinth]
+mod-id = "BYmvNgRP"
+version = "UYc7YXtx"

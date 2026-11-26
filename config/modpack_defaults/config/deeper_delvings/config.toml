@@ -1,0 +1,33 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+deepslateMineshaftVariant = true
+netherMineshafts = true
+deepslateDungeonVariant = true
+
+[bonusChests]
+mansionChests = true
+mansionChance = 0.0039
+monumentChests = true
+monumentChance = 0.0025
+
+[oreSizeMultipliers]
+minMult = 0.8
+maxMult = 1.2
+multMaxY = 160
+multMidY = 96
+multMinY = 0
+overrides = [  ]
+
+[structureSpawnMultipliers]
+dungeonChanceMult = 1.3
+dungeonChanceOverrides = [  ]
+mineshaftChanceMult = 1.2
+mineshaftChanceOverrides = [  ]
+
+[modIntegration]
+fierySpiderBiomes = [
+    "clifftree:inferno"
+]
+
+[misc]
+caveAmbientSoundFrequency = 800

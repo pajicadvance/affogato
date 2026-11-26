@@ -1,0 +1,273 @@
+# Don't change this! Version used to track needed updates.
+version = 3
+
+[spawning]
+enabled = true
+minChanceDifficulty = 2.0
+maxChanceDifficulty = 6.75
+minLevelDifficulty = 2.0
+maxLevelDifficulty = 4.0
+levelExponent = 2.0
+maxBuffsPerMob = 0
+allowedSpawnSources = [
+    "NATURAL",
+    "STRUCTURE",
+    "REINFORCEMENT",
+    "CONVERSION",
+    "SPAWN_EGG",
+    "COMMAND",
+    "OTHER"
+]
+dimensionFilterMode = "BLACKLIST"
+dimensions = [  ]
+
+[rewards]
+xpEnabled = true
+xpPerBuffLevel = 3
+bookEnabled = true
+bookThresholdPercentage = 66.0
+bookEnchantmentTag = "minecraft:on_random_loot"
+bookBonusLevels = 2
+increasedEquipmentDrops = true
+maxEquipmentDropMultiplier = 10.0
+leaderBuffLevelBonus = 6
+enchantedEquipmentBonus = 1
+equipmentCountsTowardBook = false
+
+[weapons]
+meleeWeapons = [
+    "#c:tools/melee_weapon"
+]
+rangedWeapons = [
+    "#c:tools/ranged_weapon"
+]
+
+[statBoosts]
+showParticles = true
+knockbackResistanceAmount = 0.2
+attackKnockbackAmount = 1.0
+followRangeAmount = 4.0
+scaleAmount = 0.2
+
+[statBoosts.knockbackResistanceColor]
+# Red component, 0 to 255
+r = 122
+# Green component, 0 to 255
+g = 106
+# Blue component, 0 to 255
+b = 88
+
+[statBoosts.attackKnockbackColor]
+# Red component, 0 to 255
+r = 199
+# Green component, 0 to 255
+g = 100
+# Blue component, 0 to 255
+b = 46
+
+[statBoosts.followRangeColor]
+# Red component, 0 to 255
+r = 95
+# Green component, 0 to 255
+g = 168
+# Blue component, 0 to 255
+b = 211
+
+[statBoosts.scaleColor]
+# Red component, 0 to 255
+r = 155
+# Green component, 0 to 255
+g = 89
+# Blue component, 0 to 255
+b = 182
+
+[misc]
+disableVanillaSpiderEffects = true
+healZombieLeaders = true
+cloudEffectDurationCap = 200
+onlyBuffedMobsSpreadSculk = true
+debugLogging = false
+
+[[buffSets]]
+name = "melee"
+buffs = [
+    [ "minecraft:health_boost", 5 ],
+    [ "minecraft:strength", 2 ],
+    [ "smbs:knockback_resist", 1 ],
+    [ "smbs:attack_knockback", 1 ],
+    [ "minecraft:resistance", 2 ]
+]
+
+[[buffSets]]
+name = "ranged"
+buffs = [
+    [ "minecraft:invisibility", 1 ],
+    [ "minecraft:health_boost", 3 ],
+    [ "minecraft:speed", 2 ],
+    [ "smbs:follow_range", 4 ]
+]
+
+[[buffSets]]
+name = "blaze"
+buffs = [
+    [ "smbs:follow_range", 2 ],
+    [ "minecraft:health_boost", 3 ],
+    [ "minecraft:speed", 2 ],
+    [ "minecraft:regeneration", 2 ]
+]
+
+[[buffSets]]
+name = "spider"
+buffs = [
+    [ "minecraft:health_boost", 3 ],
+    [ "minecraft:weaving", 1 ],
+    [ "minecraft:regeneration", 2 ],
+    [ "minecraft:strength", 2 ],
+    [ "minecraft:speed", 3 ]
+]
+
+[[buffSets]]
+name = "creeper"
+buffs = [
+    [ "minecraft:health_boost", 5 ],
+    [ "minecraft:infested", 1 ],
+    [ "minecraft:regeneration", 2 ]
+]
+
+[[buffSets]]
+name = "ghast"
+buffs = [
+    [ "minecraft:health_boost", 3 ],
+    [ "smbs:knockback_resist", 2 ],
+    [ "minecraft:regeneration", 2 ]
+]
+
+[[buffSets]]
+name = "hoglin"
+buffs = [
+    [ "smbs:attack_knockback", 3 ],
+    [ "smbs:scale", 3 ]
+]
+
+[[buffSets]]
+name = "witch"
+buffs = [
+    [ "minecraft:health_boost", 3 ],
+    [ "minecraft:invisibility", 1 ],
+    [ "minecraft:speed", 2 ]
+]
+
+[[rules]]
+name = "Melee and ranged mobs"
+mobs = [
+    "minecraft:zombie_villager",
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:piglin",
+    "minecraft:zombified_piglin",
+    "minecraft:wither_skeleton",
+    "minecraft:drowned",
+    "minecraft:piglin_brute",
+    "minecraft:vindicator",
+    "minecraft:phantom",
+    "minecraft:stray",
+    "minecraft:slime",
+    "minecraft:skeleton",
+    "minecraft:pillager",
+    "minecraft:magma_cube",
+    "minecraft:bogged"
+]
+requiredWeapon = "ANY"
+customWeapons = [  ]
+buffSet = "melee"
+rangedBuffSet = "ranged"
+minSpawnChance = 10.0
+maxSpawnChance = 25.0
+minBuffChance = 20.0
+maxBuffChance = 75.0
+
+[[rules]]
+name = "Blazes"
+mobs = [
+    "minecraft:blaze"
+]
+requiredWeapon = "ANY"
+customWeapons = [  ]
+buffSet = "blaze"
+rangedBuffSet = ""
+minSpawnChance = 10.0
+maxSpawnChance = 25.0
+minBuffChance = 20.0
+maxBuffChance = 75.0
+
+[[rules]]
+name = "Spiders"
+mobs = [
+    "minecraft:cave_spider",
+    "minecraft:spider"
+]
+requiredWeapon = "ANY"
+customWeapons = [  ]
+buffSet = "spider"
+rangedBuffSet = ""
+minSpawnChance = 10.0
+maxSpawnChance = 25.0
+minBuffChance = 20.0
+maxBuffChance = 75.0
+
+[[rules]]
+name = "Creepers"
+mobs = [
+    "minecraft:creeper"
+]
+requiredWeapon = "ANY"
+customWeapons = [  ]
+buffSet = "creeper"
+rangedBuffSet = ""
+minSpawnChance = 10.0
+maxSpawnChance = 25.0
+minBuffChance = 20.0
+maxBuffChance = 75.0
+
+[[rules]]
+name = "Ghasts"
+mobs = [
+    "minecraft:ghast"
+]
+requiredWeapon = "ANY"
+customWeapons = [  ]
+buffSet = "ghast"
+rangedBuffSet = ""
+minSpawnChance = 10.0
+maxSpawnChance = 25.0
+minBuffChance = 20.0
+maxBuffChance = 75.0
+
+[[rules]]
+name = "Hoglins"
+mobs = [
+    "minecraft:hoglin",
+    "minecraft:zoglin"
+]
+requiredWeapon = "ANY"
+customWeapons = [  ]
+buffSet = "hoglin"
+rangedBuffSet = ""
+minSpawnChance = 10.0
+maxSpawnChance = 25.0
+minBuffChance = 20.0
+maxBuffChance = 75.0
+
+[[rules]]
+name = "Witches"
+mobs = [
+    "minecraft:witch"
+]
+requiredWeapon = "ANY"
+customWeapons = [  ]
+buffSet = "witch"
+rangedBuffSet = ""
+minSpawnChance = 10.0
+maxSpawnChance = 25.0
+minBuffChance = 20.0
+maxBuffChance = 75.0

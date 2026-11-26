@@ -1,0 +1,13 @@
+name = "Horseman"
+filename = "horseman-fabric-26.3-1.7.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qIv5FhAA/versions/DHXpySl3/horseman-fabric-26.3-1.7.7.jar"
+hash-format = "sha512"
+hash = "1c4bb47256f8a8c4fdf140f8ce3788faec235367f5b5f9faa7c1bfdf2ea1c7fbc60339bb142116137baf83113ffe59aa07cfb3bff6b300fbdf3f570d0144c3d1"
+
+[update]
+[update.modrinth]
+mod-id = "qIv5FhAA"
+version = "DHXpySl3"
