@@ -194,7 +194,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "5615868fa7012d42113398ac034696e4fc1a8bcc05d02b99470b58025467d805"
+hash = "2ae48f59e3435589a991091102074e0adb5d859d4bb50d34a5e6eacb321c46b6"
 
 [[files]]
 file = "config/simple-modpack-update-checker.json"
