@@ -1,0 +1,13 @@
+name = "Retrorama"
+filename = "retrorama-fabric-1.0.2+26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/f0thW4rr/versions/tGrksxOa/retrorama-fabric-1.0.2%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "09e16486d8fca6b53d6bf48f36c2b9ddee0c643306d36bde6d706c360d44104a31277d3da5bd80940c567a4ed9327e4f1be9c6551132ff9e8eb0ce548370712f"
+
+[update]
+[update.modrinth]
+mod-id = "f0thW4rr"
+version = "tGrksxOa"

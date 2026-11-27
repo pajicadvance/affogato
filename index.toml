@@ -686,6 +686,11 @@ hash = "e6ca37d8afd4ff9cdaa25aeac50578651da148ba9de3f37794bde6af82460ec0"
 metafile = true
 
 [[files]]
+file = "mods/retrorama.pw.toml"
+hash = "797e09ba16d1fa6c0a94506a696a063665158cb00624d2dd428243762c799630"
+metafile = true
+
+[[files]]
 file = "mods/rewithered.pw.toml"
 hash = "5bf3b8133862986160e6d2780f0d7bd3b6f8d663cf2923242a5fef186de1b597"
 metafile = true
