@@ -1,13 +1,13 @@
 name = "Affogato Core"
-filename = "affogatocore-26.3.8.jar"
+filename = "affogatocore-26.3.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Q8yzjHI3/versions/22ummmPW/affogatocore-26.3.8.jar"
+url = "https://cdn.modrinth.com/data/Q8yzjHI3/versions/60yNDQTf/affogatocore-26.3.9.jar"
 hash-format = "sha512"
-hash = "a1ff79ec186b93accb9b2381f20aa316dc4d804494b3d3531d9038de3f8a5f67e2cf184af8adbd20b7507c82b29cc311c06cfb6defc484a7243eb412c2befa3a"
+hash = "9de598146dfd1b68b962a0b261f7138d3fb5c461d81a7c147307e3ed4c901753030ed333ce5c070367d62fbe63138ee6387fa4c3a0ec407f53dee37b3cf799ae"
 
 [update]
 [update.modrinth]
 mod-id = "Q8yzjHI3"
-version = "22ummmPW"
+version = "60yNDQTf"

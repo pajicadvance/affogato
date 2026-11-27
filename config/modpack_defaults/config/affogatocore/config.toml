@@ -70,13 +70,21 @@ totemMap = [
     [ "minecraft:woodland_mansion", 1.0 ]
 ]
 emeraldBlockResetsVaults = true
-maceEnchantmentsInOminousVaults = true
-tridentEnchantmentsFromElderGuardians = true
-frostWalkerOnlyInIgloosAndIceBox = true
+randomLootExcludedEnchantments = [
+    "minecraft:frost_walker",
+    "minecraft:density",
+    "minecraft:breach",
+    "minecraft:loyalty",
+    "minecraft:impaling",
+    "minecraft:riptide",
+    "minecraft:channeling",
+    "enderscape:stun_burst"
+]
+channelingAndRiptideFromElderGuardians = true
+frostWalkerInIceBox = true
+frostWalkerIceBoxChance = 1.0
 cursesOnlyInDesertPyramids = true
 curseEnchantedBookChance = 0.5
-frostWalkerIglooChance = 0.5
-frostWalkerIceBoxChance = 1.0
 
 [worldgen]
 allowAncientDebrisAirExposure = true
@@ -222,6 +230,9 @@ penchantEnchantmentTiers = [
     [ "minecraft:wind_burst", 5 ]
 ]
 penchantProgressOnHostileKill = true
+penchantReplaceDisabledLootBooks = true
+enderscapeStunBurstInEndCities = true
+enderscapeStunBurstChance = 0.05
 coffinActivationRange = 8
 mastercutterAdvancementRemoval = true
 

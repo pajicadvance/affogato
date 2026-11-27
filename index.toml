@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "CHANGELOG.md"
-hash = "dad854414abf9cb98248c31702a7a1bfa77a5ea076723729cd1c381e492ceadc"
-
-[[files]]
 file = "LICENSE.txt"
 hash = "0bdfb0201d1803634f268cdff0993b8349d2c70e956a06dbb667c8dd65254ec5"
 
@@ -30,7 +26,7 @@ hash = "d2f2a687b1f8ebbb65b9e23e774037925daf4e26e72f44773cace7615a42cc6e"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "7538fec49551fc93f0c8e37a8af79941fea3971c9a07982e25803f6f46a7818f"
+hash = "c5aab697ec7da08304fbc52c8a15313d7dc80a95aa3adbd02a43f1784ba04ae0"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -49,6 +45,10 @@ file = "config/modpack_defaults/config/bug-fixer-upper-config.properties"
 hash = "f6f6611b0acae47452d14c3cbc04da3930e6098d4b77a3b83226410d3ce9f648"
 
 [[files]]
+file = "config/modpack_defaults/config/c2me.toml"
+hash = "d5345ed71dbdd9d4bd24fce5b6e88c4b4113463a980c0fa040229253a04aa3ab"
+
+[[files]]
 file = "config/modpack_defaults/config/cave_fog_stabilizer/config.toml"
 hash = "2ebfaca9eef87fd75a330785f4a42014e5642bfe3e4e368c9ee8d878e4199149"
 
@@ -58,7 +58,7 @@ hash = "f71dab1eb26cb6207032f0dc3b365e2b8bbd705774b406ba81296dde51fee6b7"
 
 [[files]]
 file = "config/modpack_defaults/config/enchantmentdisabler/config.toml"
-hash = "3cd48406055df6724d38b060cc66e3d033d669904fe4c2833ee8448ab48a38ca"
+hash = "6541ce40616d92386c83432edc682d4b4a7f1cae4d6e4b6e1d16fafa3974379c"
 
 [[files]]
 file = "config/modpack_defaults/config/forgeconfigapiport.toml"
@@ -111,6 +111,10 @@ hash = "a800b4e6bcd3af20fac74c08b2ac635dcf288f24d8e65fae1cb8be088760418c"
 [[files]]
 file = "config/modpack_defaults/config/rearm/config.toml"
 hash = "b7029a8c1bd3a1d5e59e20cd128957d738bb294038d2d6f5bd9e581a09070cd0"
+
+[[files]]
+file = "config/modpack_defaults/config/retrorama.json"
+hash = "016745a9682b8f2ecbbe68f7997b9c7d0a5834ea4866cfd5aaa62db42b8b0501"
 
 [[files]]
 file = "config/modpack_defaults/config/rrv/client_settings.json"
@@ -190,7 +194,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "c2a92a1e63d02e995b197c7f7c977555c895ca88e3398d520dc1df5dabdac333"
+hash = "00bc7a6437c0ef215f083ddab66faf0b17dd15aaee8659781cf3629c85dc7d59"
 
 [[files]]
 file = "config/simple-modpack-update-checker.json"
@@ -213,7 +217,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "9a116a7b878adda14faadd6c0317f1ed94b5352ec643447c2345e053777b1255"
+hash = "eb87a82ad56e726d3dff1b016b1cb516344d697d2417f9e2ba81b79063110cba"
 metafile = true
 
 [[files]]
@@ -333,7 +337,7 @@ metafile = true
 
 [[files]]
 file = "mods/configmanager.pw.toml"
-hash = "e45775d055ebb649092f3bc8678309ac62f292a3c4a8ee72864a3656a9939336"
+hash = "82c7717c373f3f9a54dbba8550491a5f81d7bc9b1d7e169ee41d1ca4142d8999"
 metafile = true
 
 [[files]]
@@ -618,7 +622,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "03625bb026d529a9cd17c2aa3a11cb12e0945e981ab04e63a5707c7a10cc59cd"
+hash = "58f3210e45a4d4f3332bb89c7095211ec4d1ca1c830e3b47c3f1807235f1bd38"
 metafile = true
 
 [[files]]

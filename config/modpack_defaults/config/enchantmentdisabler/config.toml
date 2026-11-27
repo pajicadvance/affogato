@@ -10,7 +10,7 @@ disabledEnchantmentsV2 = [
 	[ "enderscape:bundling", { table = false, loot = false, trade = false } ],
 	[ "enderscape:rebound", { table = false, loot = false, trade = false } ],
 	[ "enderscape:resonance", { table = true, loot = false, trade = true } ],
-	[ "enderscape:stun_burst", { table = true, loot = false, trade = true } ]
+    [ "clifftree:incubation_curse", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
