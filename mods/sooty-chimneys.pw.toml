@@ -1,0 +1,13 @@
+name = "Sooty Chimneys"
+filename = "sootychimneys-fabric-26.3-1.3.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b3w1XM9H/versions/h4tIDbnY/sootychimneys-fabric-26.3-1.3.5.jar"
+hash-format = "sha512"
+hash = "4266ef45f27dd68bff31f5297c85ddc0ba92c981244c09e14405ad31e2078f9bd4b12a55655ca8866ac791d1490308b3e2d3b153793e0f67b15fb9ed1866d023"
+
+[update]
+[update.modrinth]
+mod-id = "b3w1XM9H"
+version = "h4tIDbnY"

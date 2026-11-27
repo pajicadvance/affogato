@@ -8,9 +8,18 @@ textureFiltering:1
 cloudRange:64
 renderDistance:24
 simulationDistance:12
+soundCategory_master:0.4
+soundCategory_music:0.1
+soundCategory_record:0.35
+soundCategory_weather:0.5
+soundCategory_hostile:0.5
+soundCategory_neutral:0.5
+musicFrequency:"FREQUENT"
 resourcePacks:["vanilla","file/mod-descriptions-v12.0.zip","file/VanillaTweaks.zip","file/better_looking_torches_v1.1.zip","file/fd_nourishment_bread.zip","file/Fancy Crops v1.4.zip","simple_smithing_overhaul:rename_xp_bottle","simple_smithing_overhaul:rename_mending_description","enderscape:improved_visuals","oxidizable_copper_gear:default_rp","shapegen:blockcutter","file/Delight(map)-v1.6.1.zip","affogatocore:lang_overrides"]
 incompatibleResourcePacks:["file/better_looking_torches_v1.1.zip","file/fd_nourishment_bread.zip","simple_smithing_overhaul:rename_xp_bottle","simple_smithing_overhaul:rename_mending_description"]
 onboardAccessibility:false
+realmsNotifications:false
+sprintWindow:0
 key_key.attack:key.mouse.left
 key_key.use:key.mouse.right
 key_key.forward:key.keyboard.w

@@ -55,7 +55,6 @@ Mods marked with ☕ are made by me.
 ### 🎒 Quality of life
 - [**Tiered Backpacks**](https://modrinth.com/mod/tiered-backpacks) ☕ + [**Tool Pouch**](https://modrinth.com/mod/tool-pouch) ☕ - carry more without inventory juggling
 - [**Simple Death Improvements**](https://modrinth.com/mod/simple-death-improvements) ☕ - deaths without losing your items to despawning or scatter
-- [**Reliable Recipe Viewer**](https://modrinth.com/mod/rrv) - look up any recipe or use
 - [**Sensible Stackables**](https://modrinth.com/mod/sensible-stackables) ☕, [**Simple Copper Pipes**](https://modrinth.com/mod/simple-copper-pipes), [**ShapeGen**](https://modrinth.com/mod/shapegen) ☕ - bigger stacks, item transport and more block shapes
 
 ### ✨ Atmosphere
@@ -96,7 +95,7 @@ You can play with your friends in one of three ways:
 
 Refer to in-game tutorials, advancements and the recipe book for progression guidance. There are no guide books, quest trees or anything like that.
 
-Without going into specifics, the modpack is generally more difficult than vanilla Minecraft, especially early in the game. My advice is to stick to the surface until you get a food stash and at least full copper gear and a shield before throwing yourself into combat. Sneaking will make it harder for hostile mobs to detect you (more so compared to vanilla) so try taking advantage of it to avoid getting into bad encounters.
+Without going into specifics, the modpack is generally more difficult than vanilla Minecraft, especially early in the game. My advice is to stick to the surface until you get a food stash and at least full copper gear and a shield before throwing yourself into combat. Caves are pitch black and regular torches offer less light, so crafting a tool pouch and equipping it with a lantern is important. Sneaking will make it harder for hostile mobs to detect you (more so compared to vanilla) so try taking advantage of it to avoid getting into bad encounters.
 
 ### Visuals
 

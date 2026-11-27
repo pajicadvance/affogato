@@ -26,7 +26,7 @@ hash = "31c6186f0d9e707a0f2c2ab45c85da938ee5aad17defc98db444afb88dcb24d5"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "31f319f5517c113635ce8ca6e1591e55efc533f634a8858db3a8a63b297b6b5c"
+hash = "2e8f7cae9a61b3689cafcb01d8a9ed5838f9cb5a74ec2897e8461c5734811afa"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -194,7 +194,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "827e3404c128067453863b273943cc56acf75d2649b6ab73fd44a5bc3a7620e0"
+hash = "5615868fa7012d42113398ac034696e4fc1a8bcc05d02b99470b58025467d805"
 
 [[files]]
 file = "config/simple-modpack-update-checker.json"
@@ -217,7 +217,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "d7e84f30da23f406a03ec0f3ef90efbb09de767b9a56ac7321c3816a87e6da68"
+hash = "6fec5eed4b955ceac96665c64a32f5aa56e15b9563ff9d93c934b4b21dc565ff"
 metafile = true
 
 [[files]]
@@ -793,6 +793,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "e53b2668fbdd2a496edf4074a5d28baf2995d319209b3bc306ff7e8adb9d1072"
+metafile = true
+
+[[files]]
+file = "mods/sooty-chimneys.pw.toml"
+hash = "b56148e567ed63e7ec41f3a2598d90e4831bbfbb16cb6b7a092e4f62484bfd61"
 metafile = true
 
 [[files]]

@@ -253,6 +253,7 @@ moreStoneTypesInStoneCraftingRecipes = true
 noVillagerRerolling = true
 suppressWorldgenReadWarning = true
 guidanceAdvancements = true
+oldMinecartsUpdateEveryTick = true
 
 [debug]
 exportJsonPatches = false
