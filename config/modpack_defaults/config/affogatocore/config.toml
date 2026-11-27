@@ -231,6 +231,7 @@ penchantEnchantmentTiers = [
 ]
 penchantProgressOnHostileKill = true
 penchantReplaceDisabledLootBooks = true
+clifftreeShipwreckJigsawFix = true
 enderscapeStunBurstInEndCities = true
 enderscapeStunBurstChance = 0.05
 coffinActivationRange = 8

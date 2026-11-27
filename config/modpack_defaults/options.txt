@@ -1,10 +1,15 @@
 version:5023
 preferredGraphicsBackend:"vulkan"
 maxFps:260
+graphicsPreset:"custom"
+prioritizeChunkUpdates:1
+maxAnisotropyBit:1
+textureFiltering:1
+cloudRange:64
 renderDistance:24
 simulationDistance:12
-resourcePacks:["vanilla","file/mod-descriptions-v12.0.zip","file/VanillaTweaks.zip","file/Banner Pattern Clarity v1.6.zip","file/better_looking_torches_v1.1.zip","file/fd_nourishment_bread.zip","file/Fancy Crops v1.4.zip","simple_smithing_overhaul:rename_xp_bottle","simple_smithing_overhaul:rename_mending_description","enderscape:improved_visuals","oxidizable_copper_gear:default_rp","shapegen:blockcutter","affogatocore:lang_overrides"]
-incompatibleResourcePacks:["file/Banner Pattern Clarity v1.6.zip","file/better_looking_torches_v1.1.zip","file/fd_nourishment_bread.zip","simple_smithing_overhaul:rename_xp_bottle","simple_smithing_overhaul:rename_mending_description"]
+resourcePacks:["vanilla","file/mod-descriptions-v12.0.zip","file/VanillaTweaks.zip","file/better_looking_torches_v1.1.zip","file/fd_nourishment_bread.zip","file/Fancy Crops v1.4.zip","simple_smithing_overhaul:rename_xp_bottle","simple_smithing_overhaul:rename_mending_description","enderscape:improved_visuals","oxidizable_copper_gear:default_rp","shapegen:blockcutter","file/Delight(map)-v1.6.1.zip","affogatocore:lang_overrides"]
+incompatibleResourcePacks:["file/better_looking_torches_v1.1.zip","file/fd_nourishment_bread.zip","simple_smithing_overhaul:rename_xp_bottle","simple_smithing_overhaul:rename_mending_description"]
 onboardAccessibility:false
 key_key.attack:key.mouse.left
 key_key.use:key.mouse.right

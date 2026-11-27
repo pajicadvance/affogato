@@ -22,11 +22,11 @@ hash = "579309d25e907610dd62e6a2d90bf4dd2fc26219f2657814320b3f7b3e9ebbdb"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/client_config.toml"
-hash = "d2f2a687b1f8ebbb65b9e23e774037925daf4e26e72f44773cace7615a42cc6e"
+hash = "31c6186f0d9e707a0f2c2ab45c85da938ee5aad17defc98db444afb88dcb24d5"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "c5aab697ec7da08304fbc52c8a15313d7dc80a95aa3adbd02a43f1784ba04ae0"
+hash = "31f319f5517c113635ce8ca6e1591e55efc533f634a8858db3a8a63b297b6b5c"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -46,7 +46,7 @@ hash = "f6f6611b0acae47452d14c3cbc04da3930e6098d4b77a3b83226410d3ce9f648"
 
 [[files]]
 file = "config/modpack_defaults/config/c2me.toml"
-hash = "d5345ed71dbdd9d4bd24fce5b6e88c4b4113463a980c0fa040229253a04aa3ab"
+hash = "d91050f884381f822405258abeb5b5a8c21f6174d1e51b5ca621e8062e4ccb77"
 
 [[files]]
 file = "config/modpack_defaults/config/cave_fog_stabilizer/config.toml"
@@ -94,7 +94,7 @@ hash = "7722794a5228abc48dee53c766767eb29adf8f1faff4a751f9fe915e04a2ff2a"
 
 [[files]]
 file = "config/modpack_defaults/config/misctweaks/client_config.toml"
-hash = "2c816fd972e29aff10e81898d3cd6700942982c7f72a4bb753760fffe80148d4"
+hash = "b6c9f1deaf2c5a77f2da23c67ec52b6341ec8d2997742689fa9179a7344da7c1"
 
 [[files]]
 file = "config/modpack_defaults/config/misctweaks/config.toml"
@@ -110,7 +110,7 @@ hash = "a800b4e6bcd3af20fac74c08b2ac635dcf288f24d8e65fae1cb8be088760418c"
 
 [[files]]
 file = "config/modpack_defaults/config/rearm/config.toml"
-hash = "b7029a8c1bd3a1d5e59e20cd128957d738bb294038d2d6f5bd9e581a09070cd0"
+hash = "ea131e0f9e457a7ec2a24ee52ec3532e0f97162dff7539aa344e2e451771fb91"
 
 [[files]]
 file = "config/modpack_defaults/config/retrorama.json"
@@ -194,7 +194,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "00bc7a6437c0ef215f083ddab66faf0b17dd15aaee8659781cf3629c85dc7d59"
+hash = "827e3404c128067453863b273943cc56acf75d2649b6ab73fd44a5bc3a7620e0"
 
 [[files]]
 file = "config/simple-modpack-update-checker.json"
@@ -217,7 +217,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "eb87a82ad56e726d3dff1b016b1cb516344d697d2417f9e2ba81b79063110cba"
+hash = "d7e84f30da23f406a03ec0f3ef90efbb09de767b9a56ac7321c3816a87e6da68"
 metafile = true
 
 [[files]]
@@ -312,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "mods/chalk-mod.pw.toml"
-hash = "eaf94ced45e3490155c00a68d6d3bc664e3da5b5692499e540d195493ff82885"
+hash = "e992812f2f65d86ff9efcec91e0044568bad170daf979c1c644f484a80f55fed"
 metafile = true
 
 [[files]]
@@ -502,7 +502,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-shader-folder.pw.toml"
-hash = "b6afaac8567186dd6f9920da28284e62e5ea1222e3fc62da71d660f79ba91fc8"
+hash = "c43a748b63be0035844fabe3e9153b8e522757fe9cde0b05be95dae5318019ad"
 metafile = true
 
 [[files]]
@@ -513,11 +513,6 @@ metafile = true
 [[files]]
 file = "mods/itemphysic.pw.toml"
 hash = "7c1bf5abad9211d7ed9eaed81ebc4390fd292375c9ab0cb5eadb1a2d26b36730"
-metafile = true
-
-[[files]]
-file = "mods/ixeris.pw.toml"
-hash = "3bb2439ed9e9fb3fa980112396aead7723bd206289b4055db74b3f560b472f7f"
 metafile = true
 
 [[files]]
@@ -696,13 +691,8 @@ hash = "5bf3b8133862986160e6d2780f0d7bd3b6f8d663cf2923242a5fef186de1b597"
 metafile = true
 
 [[files]]
-file = "mods/rrv.pw.toml"
-hash = "482f0fb8fbcc71696c42326090e252ac3d3559b753a52364d49447ed6d53b311"
-metafile = true
-
-[[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "2eaee6b3f8b09717c82b54b1678b57b4934172626e71e3924a16f39e41a72e93"
+hash = "35cdd5ee6d894a2448a023de7d58143d6eabc34474da8b7337c89481dec1756f"
 metafile = true
 
 [[files]]
@@ -906,13 +896,13 @@ hash = "0bb33b3a71888ca97412672d91959da7d011211aa60a5ac87da9a5d262f2f7e9"
 metafile = true
 
 [[files]]
-file = "resourcepacks/banner-pattern-clarity.pw.toml"
-hash = "5173bb3bc6ccd6d6c4e540442dfad751bd500edce45021d1d913ed0197d75a9e"
+file = "resourcepacks/better-looking-torches.pw.toml"
+hash = "c4a957d3ba149f6b06c1741e0a4ce676940d670ecf34d909936b55e050512b96"
 metafile = true
 
 [[files]]
-file = "resourcepacks/better-looking-torches.pw.toml"
-hash = "c4a957d3ba149f6b06c1741e0a4ce676940d670ecf34d909936b55e050512b96"
+file = "resourcepacks/delight-map.pw.toml"
+hash = "ce441a8f9ae4a72eb84722b034c7c19df81c8ccbaaffd26f60fbf88d54424250"
 metafile = true
 
 [[files]]
@@ -937,15 +927,15 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/affogato_presets/0_Low.txt"
-hash = "4a1a2fb1cc80cded4d006d8f90929c6775c9c8cd544bfe53499f875f64fbf153"
+hash = "644d1714804326effb8db7e2a56e2603a7678ae70b3b986c097c11181305d915"
 
 [[files]]
 file = "shaderpacks/affogato_presets/1_Medium.txt"
-hash = "4c1d6dd72140fc85e996923cf9b4d6444678dbe20482f40668ab9f240edfddad"
+hash = "c6f341f38f4d876a92ccb20506113f0406354d2c19062e24a4d9317b1440fbfe"
 
 [[files]]
 file = "shaderpacks/affogato_presets/2_High.txt"
-hash = "eef299b6dc0eab4bebd3abfc907350847afae125242fdc9d7e63d9e16b79a9e5"
+hash = "1c7c5cf16243edf65e4dbcbcaa939e306786d8c2b5f54e1de88fe6e28bf90b5b"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

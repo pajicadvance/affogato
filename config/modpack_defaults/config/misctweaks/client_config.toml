@@ -3,7 +3,7 @@ version = 1
 lowerShield = true
 raiseHotbarPixels = 2
 perDimensionBrightness = [
-    [ "minecraft:the_nether", 50 ],
+    [ "minecraft:the_nether", 100 ],
     [ "minecraft:overworld", 0 ],
     [ "minecraft:the_end", 100 ]
 ]

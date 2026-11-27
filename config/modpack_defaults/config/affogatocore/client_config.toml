@@ -4,4 +4,6 @@ shaderPreset = ""
 targetShaderString = "ComplementaryReimagined_"
 disableLBGLayers = true
 deleteModdedSplashTexts = true
+delightMapBlockLightTintFix = true
+suppressSwapchainOutOfDateWarning = true
 langOverrides = true

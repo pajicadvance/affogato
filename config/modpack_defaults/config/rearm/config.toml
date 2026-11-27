@@ -125,7 +125,7 @@ hideDisabledItemsFromRecipeViewers = true
 
 [bugFixes]
 dragonBreathDamageTypeFix = true
-enderDragonVelocityFix = true
+enderDragonVelocityFix = false
 powerDamageFix = true
 shieldDelayFix = true
 entitySyncFix = true
