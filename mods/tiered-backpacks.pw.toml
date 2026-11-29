@@ -1,13 +1,13 @@
 name = "Tiered Backpacks"
-filename = "tiered_backpacks-fabric-1.0.21+26.3.jar"
+filename = "tiered_backpacks-fabric-1.0.22+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IhNtYNEF/versions/Fh8qqxFD/tiered_backpacks-fabric-1.0.21%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/IhNtYNEF/versions/y4reBmK0/tiered_backpacks-fabric-1.0.22%2B26.3.jar"
 hash-format = "sha512"
-hash = "b3cf2e0827f94f9f2c1fe227829d501696699745311c4ee56a9b03f80fc89c43ca1357e8d7f6dcecffcba7451b8bf7842f1644037f89d81a4ddd1cc167ded405"
+hash = "4c2627d8d9089336ed7bb0d3dd2c77a4185d139d1bdc0fd58bd2ecaaea194979f0dd73f017cc74f8466e6b5d3ca303431f51536adb69351e425ba9753fa2a984"
 
 [update]
 [update.modrinth]
 mod-id = "IhNtYNEF"
-version = "Fh8qqxFD"
+version = "y4reBmK0"

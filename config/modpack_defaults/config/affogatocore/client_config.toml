@@ -6,4 +6,5 @@ disableLBGLayers = true
 deleteModdedSplashTexts = true
 delightMapBlockLightTintFix = true
 suppressSwapchainOutOfDateWarning = true
+jeiMissingRecipes = true
 langOverrides = true

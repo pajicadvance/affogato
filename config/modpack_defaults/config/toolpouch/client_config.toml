@@ -4,9 +4,7 @@ showUIHints = false
 quickSelect = true
 scrollableZoom = true
 rememberZoomLevel = true
-slotToggleKeys = [
-    [ 0, "key.keyboard.period" ]
-]
+slotToggleKeys = []
 
 [infoOverlaySettings]
 position = "TOP_LEFT"

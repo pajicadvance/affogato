@@ -22,7 +22,7 @@ hash = "579309d25e907610dd62e6a2d90bf4dd2fc26219f2657814320b3f7b3e9ebbdb"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/client_config.toml"
-hash = "31c6186f0d9e707a0f2c2ab45c85da938ee5aad17defc98db444afb88dcb24d5"
+hash = "c9ffb96afb0d2ebc16391a1d272598585508c7570c0dbb2cb8187dd16780b7d4"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
@@ -79,6 +79,26 @@ hash = "ad110072aeb4c69202199f64f3bb63788913fa3f1ec54ab35c00b084f8372b37"
 [[files]]
 file = "config/modpack_defaults/config/itemphysic.json"
 hash = "ccb6ac5e0f58dff0e5a83fa61674630a5ff6ab10f0b07bfdb4d49ed0f3f09def"
+
+[[files]]
+file = "config/modpack_defaults/config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "915696038af78c3b6dd4cf650de841423db7635f06da888223e24f686516d4d8"
+
+[[files]]
+file = "config/modpack_defaults/config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "8532632f287e52d7263e3f07a546335a7501fc0e19fa4c742436e568887b3a28"
+
+[[files]]
+file = "config/modpack_defaults/config/jei/client/jei-client.ini"
+hash = "118631337a87b10f453946da725f3b11237bda11db2df7a02a39e6c4c6c543af"
+
+[[files]]
+file = "config/modpack_defaults/config/jei/client/jei-mod-id-format.ini"
+hash = "3f1c76b0e3a7f75c02af9b5e4d2a631d89614f1fb083dcd2f920f970b2a968c0"
+
+[[files]]
+file = "config/modpack_defaults/config/jei/client/recipe-category-sort-order.ini"
+hash = "4c3a1653826445d47de8c00cdf117cbd33d40990a1d4a4451cccf87313a48d3d"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -170,7 +190,7 @@ hash = "45cd88332c7d02c0c4911e89731ed3a76bbb280575b74a2a0b508079b1ac794d"
 
 [[files]]
 file = "config/modpack_defaults/config/toolpouch/client_config.toml"
-hash = "ee68a4402bcf90985678ad2bcd1a1ec2502263b5df3ce79ecc1432ba88ea7ca4"
+hash = "c02d03c966105b2cf7cd3419e045abb9326a244198e4bef36cc94053c3dc73f8"
 
 [[files]]
 file = "config/modpack_defaults/config/toolpouch/config.toml"
@@ -217,7 +237,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "6fec5eed4b955ceac96665c64a32f5aa56e15b9563ff9d93c934b4b21dc565ff"
+hash = "34bcfe460663e361f1ef7e3b99154f3ffb052743ecdd1d886c6bf3e9d8e48425"
 metafile = true
 
 [[files]]
@@ -367,7 +387,7 @@ metafile = true
 
 [[files]]
 file = "mods/cull-fewer-leaves.pw.toml"
-hash = "48b7006d6efb70e924d404d2c598b66f178ba04d04350172915bb7a41ecca9b1"
+hash = "3e1b5ba96b47c57dc2680da0fb42f86bc19b829e9337c1b3e9006902aca0f4c5"
 metafile = true
 
 [[files]]
@@ -521,6 +541,11 @@ hash = "25bf547ed61fd5d07a8f430a00b763d8a662bbcc70584e42691741aa456f2ea9"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "9cfa72325233ca51dcc93aaea522c72a2934374ff913b94ac00103c86f242e87"
+metafile = true
+
+[[files]]
 file = "mods/kitchen-projectiles.pw.toml"
 hash = "a174d3232beb212c57a54945e0cc5e841d5ed815f8ee48157806a1eecd5cdf54"
 metafile = true
@@ -567,12 +592,22 @@ metafile = true
 
 [[files]]
 file = "mods/mapstitch.pw.toml"
-hash = "c034e546a4696375e4ab78295176ad2abb7ac51ec041d0f45872b24c9e710c1f"
+hash = "bbc3f9273afeb41169022195f4761ac95bc84aba620c8855d092df2bb4f153d6"
 metafile = true
 
 [[files]]
 file = "mods/maptip.pw.toml"
 hash = "ad5a30b2770a65ea52801ecf0b919c506eee49003e7ff381af5410537a799dbb"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfiggui.pw.toml"
+hash = "7c15c540b8e4157abbd38a2a33c318f0484fd947b5aa297ca602c73662f671bc"
 metafile = true
 
 [[files]]
@@ -682,7 +717,7 @@ metafile = true
 
 [[files]]
 file = "mods/retrorama.pw.toml"
-hash = "797e09ba16d1fa6c0a94506a696a063665158cb00624d2dd428243762c799630"
+hash = "c17bb5e7ee142f9358b3b57cb952b0ffeb024e5d190192b70aa5b3b8bfd1b473"
 metafile = true
 
 [[files]]
@@ -707,7 +742,7 @@ metafile = true
 
 [[files]]
 file = "mods/serene-seasons.pw.toml"
-hash = "cea2d8277c3c28960e6096e84830590deaaec6b6febeaa6bc7c044f2d16e8399"
+hash = "03cbfc442c6005eb2593afbcf83c5b6db80465b46e37516627ea3d6734408d67"
 metafile = true
 
 [[files]]
@@ -752,7 +787,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-smithing-overhaul.pw.toml"
-hash = "828707677d567a9d8f632c64e16951f283d603a9fdd83769ff283a777cfb2a8a"
+hash = "f9e05b24db4328329480aaa49efe0a760e41c56d1c587621f3bfbcafd22492cd"
 metafile = true
 
 [[files]]
@@ -832,7 +867,7 @@ metafile = true
 
 [[files]]
 file = "mods/tiered-backpacks.pw.toml"
-hash = "4f584de68ed9a3bc3472f6b7ccebe9f59664d4470c9cb1abc41f6fa2d1542d2c"
+hash = "4ec8fa96b6564887d26b195e33fffe14fa299f4f0db26294397db8bdb73b524f"
 metafile = true
 
 [[files]]
@@ -842,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "mods/tool-pouch.pw.toml"
-hash = "541dc7d13c46d77f5fcbc90a97c4b384c181bb28b4baa4b6479707c9d36617fa"
+hash = "5b70adfed22ad13b8ff5f4554b774c9fbba7b7613217d54c1efb767a081e405a"
 metafile = true
 
 [[files]]
