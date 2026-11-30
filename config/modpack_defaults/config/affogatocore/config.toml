@@ -230,12 +230,14 @@ penchantEnchantmentTiers = [
     [ "minecraft:wind_burst", 5 ]
 ]
 penchantProgressOnHostileKill = true
+penchantProgressCostFactor = 32
+penchantArmorProgressCostFactor = 64
 penchantReplaceDisabledLootBooks = true
 clifftreeShipwreckJigsawFix = true
 enderscapeStunBurstInEndCities = true
 enderscapeStunBurstChance = 0.05
 coffinActivationRange = 8
-mastercutterAdvancementRemoval = true
+chalkVillageLootOnly = true
 
 [misc]
 hardDifficultyDefault = true

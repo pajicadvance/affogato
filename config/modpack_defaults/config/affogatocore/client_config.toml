@@ -5,6 +5,7 @@ targetShaderString = "ComplementaryReimagined_"
 disableLBGLayers = true
 deleteModdedSplashTexts = true
 delightMapBlockLightTintFix = true
+delightMapLightFalloffFix = true
 suppressSwapchainOutOfDateWarning = true
 jeiMissingRecipes = true
 langOverrides = true

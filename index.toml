@@ -10,7 +10,7 @@ hash = "c28569074f6b6798392c19c8272a9d42874f6f79d273de5106cdea23a25d4316"
 
 [[files]]
 file = "config/iris_shader_folder.properties"
-hash = "12e5f89db25c1bdb118abe266d7c8e203afa8bb51539cee3c9692f1415a47651"
+hash = "bf5eddaa01f794f17490c926861f108f6ce7c98b9b68652b4df228b0cc2a86b1"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
@@ -22,11 +22,11 @@ hash = "579309d25e907610dd62e6a2d90bf4dd2fc26219f2657814320b3f7b3e9ebbdb"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/client_config.toml"
-hash = "c9ffb96afb0d2ebc16391a1d272598585508c7570c0dbb2cb8187dd16780b7d4"
+hash = "06f82c488a6b65a5e78248bc1809c291898ffa39bf4c3cb035d15ba19fae58f0"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "2e8f7cae9a61b3689cafcb01d8a9ed5838f9cb5a74ec2897e8461c5734811afa"
+hash = "8d519c4a50ef59557560458f463eabe0c14d7f108897c1803351a0c8864299d5"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -166,7 +166,7 @@ hash = "8628dddc094f3277725f1b3f60118600404a0eb653b56aa9359cdf4eb31eec6f"
 
 [[files]]
 file = "config/modpack_defaults/config/simple_smithing_overhaul/config-v2.toml"
-hash = "b078b6f624cb069dd3c59cdc70bcbaaeae34fa80bff7a2316fd568579eb4905f"
+hash = "6a82ac3ff1f71b0b6c7b5113e044495572f8d2ac5b0d2c7194eaddeba7550859"
 
 [[files]]
 file = "config/modpack_defaults/config/simplefog.json"
@@ -179,6 +179,10 @@ hash = "4099181dd1fb4b1fff9051611da68d7d93fd017600723ed64edf6e9b4785335b"
 [[files]]
 file = "config/modpack_defaults/config/soaring_phantoms/config.toml"
 hash = "6f5874d0ce12c54f8c4709c959c4e3a3a934152a3e835fb4a8af03ca181e7890"
+
+[[files]]
+file = "config/modpack_defaults/config/sodium-options.json"
+hash = "9c1dbe2dd3660d2c85ce31c2615ce45dda09633548f7bfedf1f3788f7fbcb2e8"
 
 [[files]]
 file = "config/modpack_defaults/config/tiered_backpacks/config.toml"
@@ -214,7 +218,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "2ae48f59e3435589a991091102074e0adb5d859d4bb50d34a5e6eacb321c46b6"
+hash = "1d9650017513a36d2378b0c5a7a0c7337d55a362c32b104c3559a9f690c0db64"
 
 [[files]]
 file = "config/simple-modpack-update-checker.json"
@@ -237,7 +241,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "34bcfe460663e361f1ef7e3b99154f3ffb052743ecdd1d886c6bf3e9d8e48425"
+hash = "d29bc0c38bfb89731ada4d1e81cfedb03a16fd69632d7e4da040ffabac29e210"
 metafile = true
 
 [[files]]
@@ -627,7 +631,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "3feb5af047a7aabdcbae76e59f0c6603c61ef093d19c44f6d3ad76b48272a6dc"
+hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
 metafile = true
 
 [[files]]
@@ -787,7 +791,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-smithing-overhaul.pw.toml"
-hash = "f9e05b24db4328329480aaa49efe0a760e41c56d1c587621f3bfbcafd22492cd"
+hash = "0ce62273f94ab92eebdcf5f745dcf1b61571c0646b1c4d59008cceec1936c6d9"
 metafile = true
 
 [[files]]
@@ -966,16 +970,24 @@ hash = "a27004a48b8be429bf5a3fa173f70b4f9ec153776a97eabb8fa68a871177717b"
 metafile = true
 
 [[files]]
-file = "shaderpacks/affogato_presets/0_Low.txt"
-hash = "644d1714804326effb8db7e2a56e2603a7678ae70b3b986c097c11181305d915"
+file = "shaderpacks/affogato_presets/0_Potato.txt"
+hash = "d2efbf348ba0ffd095582296c2f148778767b9146eced2502e0fe1f555efa1d0"
 
 [[files]]
-file = "shaderpacks/affogato_presets/1_Medium.txt"
-hash = "c6f341f38f4d876a92ccb20506113f0406354d2c19062e24a4d9317b1440fbfe"
+file = "shaderpacks/affogato_presets/1_Very Low.txt"
+hash = "8bea780f39b9c2868e9c9723b63dd458b47e0df026518dd69662d4fb416ec363"
 
 [[files]]
-file = "shaderpacks/affogato_presets/2_High.txt"
-hash = "1c7c5cf16243edf65e4dbcbcaa939e306786d8c2b5f54e1de88fe6e28bf90b5b"
+file = "shaderpacks/affogato_presets/2_Low.txt"
+hash = "c754d8f5cb36640c770f9155388128d109ae673231eae60d11f8774979b66969"
+
+[[files]]
+file = "shaderpacks/affogato_presets/3_Medium.txt"
+hash = "28ed9cea2ca652e7a9bd377c5a25760c72aea30cf64a656fb5a5e8871f7e376c"
+
+[[files]]
+file = "shaderpacks/affogato_presets/4_High.txt"
+hash = "7df40b6b5958affe4e15b4466abc54e23db54ed3325a46d43f96f284c167e413"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

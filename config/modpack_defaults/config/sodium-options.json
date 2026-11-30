@@ -1,0 +1,6 @@
+{
+  "performance": {
+    "use_fog_occlusion": false,
+    "use_spherical_render_fog": true
+  }
+}

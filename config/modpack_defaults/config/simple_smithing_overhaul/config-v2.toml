@@ -8,7 +8,6 @@ vanillaRepairables = true
 modRepairableItems = [
     [ "rearm:netherite_shield", "minecraft:diamond" ],
     [ "rearm:netherite_bow", "minecraft:diamond" ],
-    [ "chalk:chalk", "minecraft:calcite" ],
     [ "rearm:netherite_crossbow", "minecraft:diamond" ]
 ]
 modItemUnitCosts = [
@@ -127,22 +126,43 @@ bookTradeUsesLimit = 1
 weightedLevels = true
 additionalChestLoot = true
 bookLootLocations = [
-    [ "minecraft:chests/abandoned_mineshaft", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/jungle_temple", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/woodland_mansion", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/simple_dungeon", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/abandoned_mineshaft", { chance = 25, count = 1 } ],
+    [ "minecraft:chests/simple_dungeon", { chance = 35, count = 1 } ],
+    [ "minecraft:chests/pillager_outpost", { chance = 35, count = 1 } ],
+    [ "minecraft:chests/underwater_ruin_small", { chance = 20, count = 1 } ],
+    [ "minecraft:chests/underwater_ruin_big", { chance = 35, count = 1 } ],
+    [ "minecraft:chests/shipwreck_treasure", { chance = 25, count = 1 } ],
+    [ "minecraft:chests/igloo_chest", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/desert_pyramid", { chance = 40, count = 1 } ],
+    [ "minecraft:chests/jungle_temple", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/buried_treasure", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/stronghold_corridor", { chance = 50, count = 1 } ],
+    [ "minecraft:chests/stronghold_crossing", { chance = 50, count = 1 } ],
     [ "minecraft:chests/stronghold_library", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/stronghold_corridor", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/pillager_outpost", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/nether_bridge", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/underwater_ruin_small", { chance = 50, count = 1 } ],
-    [ "minecraft:chests/stronghold_crossing", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/bastion_treasure", { chance = 100, count = 3 } ],
-    [ "minecraft:chests/bastion_other", { chance = 100, count = 1 } ],
+    [ "minecraft:chests/woodland_mansion", { chance = 100, count = 1 } ],
     [ "minecraft:chests/ancient_city", { chance = 50, count = 1 } ],
-    [ "minecraft:chests/desert_pyramid", { chance = 75, count = 1 } ],
-    [ "minecraft:chests/buried_treasure", { chance = 100, count = 1 } ],
-    [ "minecraft:chests/underwater_ruin_big", { chance = 100, count = 1 } ]
+    [ "minecraft:chests/nether_bridge", { chance = 35, count = 1 } ],
+    [ "minecraft:chests/bastion_other", { chance = 35, count = 1 } ],
+    [ "minecraft:chests/bastion_treasure", { chance = 100, count = 2 } ],
+    [ "minecraft:chests/end_city_treasure", { chance = 50, count = 1 } ],
+    [ "deeper_delvings:chests/crimson_mineshaft", { chance = 35, count = 1 } ],
+    [ "deeper_delvings:chests/warped_mineshaft", { chance = 35, count = 1 } ],
+    [ "deeper_delvings:chests/ocean_monument", { chance = 50, count = 1 } ],
+    [ "deeper_delvings:chests/woodland_mansion", { chance = 50, count = 1 } ],
+    [ "clifftree:chests/beached_treasure", { chance = 50, count = 1 } ],
+    [ "trailiertales:chests/catacombs/corridor", { chance = 25, count = 1 } ],
+    [ "trailiertales:chests/catacombs/coffin", { chance = 35, count = 1 } ],
+    [ "enderscape:stronghold/chest/bedroom", { chance = 25, count = 1 } ],
+    [ "enderscape:stronghold/chest/altar", { chance = 35, count = 1 } ],
+    [ "enderscape:stronghold/chest/armory", { chance = 35, count = 1 } ],
+    [ "enderscape:stronghold/chest/garden", { chance = 35, count = 1 } ],
+    [ "enderscape:stronghold/chest/mansion", { chance = 50, count = 1 } ],
+    [ "enderscape:stronghold/chest/secret", { chance = 50, count = 1 } ],
+    [ "enderscape:stronghold/chest/library", { chance = 100, count = 1 } ],
+    [ "enderscape:mirestone_ruins/chest", { chance = 25, count = 1 } ],
+    [ "enderscape:end_haven/chest", { chance = 50, count = 1 } ],
+    [ "enderscape:end_city/vault", { chance = 50, count = 1 } ],
+    [ "enderscape:end_city/elytra_vault", { chance = 50, count = 1 } ]
 ]
 
 [improvedExperienceBottle]

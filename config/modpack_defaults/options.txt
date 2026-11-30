@@ -6,6 +6,7 @@ prioritizeChunkUpdates:1
 maxAnisotropyBit:1
 textureFiltering:1
 cloudRange:64
+gamma:0.0
 renderDistance:24
 simulationDistance:12
 soundCategory_master:0.4
