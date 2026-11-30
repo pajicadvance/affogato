@@ -218,7 +218,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "1d9650017513a36d2378b0c5a7a0c7337d55a362c32b104c3559a9f690c0db64"
+hash = "2ae48f59e3435589a991091102074e0adb5d859d4bb50d34a5e6eacb321c46b6"
 
 [[files]]
 file = "config/simple-modpack-update-checker.json"
@@ -241,7 +241,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "d29bc0c38bfb89731ada4d1e81cfedb03a16fd69632d7e4da040ffabac29e210"
+hash = "2b623b303100f2d3cce61494b5595adb0be35c14b5d4a3bc7c7987762c17b573"
 metafile = true
 
 [[files]]
@@ -791,7 +791,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-smithing-overhaul.pw.toml"
-hash = "0ce62273f94ab92eebdcf5f745dcf1b61571c0646b1c4d59008cceec1936c6d9"
+hash = "48e0e21a0d6c9aeb623b0ff2b1c45cb43a5b5556fc621bb3124be5dd7f445c32"
 metafile = true
 
 [[files]]
@@ -971,23 +971,23 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/affogato_presets/0_Potato.txt"
-hash = "d2efbf348ba0ffd095582296c2f148778767b9146eced2502e0fe1f555efa1d0"
+hash = "826988a09b872cfb3a097b84adcb9aeaad7e6f5dcf51dceba3b918886233cc6e"
 
 [[files]]
 file = "shaderpacks/affogato_presets/1_Very Low.txt"
-hash = "8bea780f39b9c2868e9c9723b63dd458b47e0df026518dd69662d4fb416ec363"
+hash = "d2020953f0f422037753b9c3ad09f3025d296d427e5192adc23ceb63c590324b"
 
 [[files]]
 file = "shaderpacks/affogato_presets/2_Low.txt"
-hash = "c754d8f5cb36640c770f9155388128d109ae673231eae60d11f8774979b66969"
+hash = "174c86098e3fb9fbdc416c4de89d2c7dea835bd91acede4dc12301760081d16a"
 
 [[files]]
 file = "shaderpacks/affogato_presets/3_Medium.txt"
-hash = "28ed9cea2ca652e7a9bd377c5a25760c72aea30cf64a656fb5a5e8871f7e376c"
+hash = "ba10c5d8a5f66308e48423854d581699905d8fb6619f7521ad961e34e519d29c"
 
 [[files]]
 file = "shaderpacks/affogato_presets/4_High.txt"
-hash = "7df40b6b5958affe4e15b4466abc54e23db54ed3325a46d43f96f284c167e413"
+hash = "fbfb4294b5bb9566eef1912e07cf199e5fd0cc0277dfa39a6ec520f843f5e86c"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
