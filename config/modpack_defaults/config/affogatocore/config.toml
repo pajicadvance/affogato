@@ -234,6 +234,7 @@ penchantProgressCostFactor = 32
 penchantArmorProgressCostFactor = 64
 penchantReplaceDisabledLootBooks = true
 clifftreeShipwreckJigsawFix = true
+clifftreeSereneSeasonsBiomeTags = true
 enderscapeStunBurstInEndCities = true
 enderscapeStunBurstChance = 0.05
 coffinActivationRange = 8
