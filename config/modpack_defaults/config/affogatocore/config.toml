@@ -256,7 +256,7 @@ moreStoneTypesInStoneCraftingRecipes = true
 noVillagerRerolling = true
 suppressWorldgenReadWarning = true
 guidanceAdvancements = true
-oldMinecartsUpdateEveryTick = true
+smoothOldMinecarts = true
 
 [debug]
 exportJsonPatches = false

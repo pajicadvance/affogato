@@ -26,7 +26,7 @@ hash = "06f82c488a6b65a5e78248bc1809c291898ffa39bf4c3cb035d15ba19fae58f0"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "ef65b8e907938859666abc2cb591c1a5f8bc91ebe98fff1126132663aa101d73"
+hash = "ad6a9a25f45d9f4274fb0215e261affba400882306816c5145970b948dd8439e"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -241,7 +241,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "3731f0090a04b3325bcf42c77a3a58d5e3c92d2530e24165684c6fe8b85d138b"
+hash = "01a17fe9e0d0c0dedf554b4bff95385c8e7c6383f924d36a6b38509a862fcbc0"
 metafile = true
 
 [[files]]
