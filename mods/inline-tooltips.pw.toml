@@ -1,13 +1,13 @@
 name = "Inline Tooltips"
-filename = "inline_tooltips-1.7.3+26.3-fabric.jar"
+filename = "inline_tooltips-1.7.4+26.3-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/TVOgzXyj/versions/6m5GDKpr/inline_tooltips-1.7.3%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/TVOgzXyj/versions/w6FeNstC/inline_tooltips-1.7.4%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "eb9d1cf07bfbe18d415ebe12d2818496d290c2324823577a073eda2b970b2f31ddd8e9dab29ee488bca4c74a0c4dd61077669faddcd3f0844ed2a2532b1eb814"
+hash = "7bcefc7a465cbf68f27d899e909dd2133eb107411f8b65646effc4308ccbf5ecc8852de863b958c62b577529d316ac767c9cc3a20c777c2b94d07832776207d0"
 
 [update]
 [update.modrinth]
 mod-id = "TVOgzXyj"
-version = "6m5GDKpr"
+version = "w6FeNstC"

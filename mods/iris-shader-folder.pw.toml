@@ -1,13 +1,13 @@
 name = "Iris/Oculus Shader Folder"
-filename = "iris_shader_folder-1.4.4-fabric.jar"
+filename = "iris_shader_folder-1.4.5-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yv6sGJzN/versions/cYuCgc9q/iris_shader_folder-1.4.4-fabric.jar"
+url = "https://cdn.modrinth.com/data/yv6sGJzN/versions/s3yMnDJf/iris_shader_folder-1.4.5-fabric.jar"
 hash-format = "sha512"
-hash = "636f5f16bf31649fc9446d59c3d174f749d12c7cd69830ad43e455513f5a0754f281e48e01ed58d789151db8e63b19ac4017b81f19132d2e2508457637660cc2"
+hash = "293893c84c85c5d7700107eb9c1619890b53e6331dcfcf2741a12d21954ab8c9c6c7a203abd22055e9266d10647cb0a26248b4eaeda3fbad5ac798d7dff2134b"
 
 [update]
 [update.modrinth]
 mod-id = "yv6sGJzN"
-version = "cYuCgc9q"
+version = "s3yMnDJf"

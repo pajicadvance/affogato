@@ -145,8 +145,8 @@ bookLootLocations = [
     [ "minecraft:chests/bastion_other", { chance = 35, count = 1 } ],
     [ "minecraft:chests/bastion_treasure", { chance = 100, count = 2 } ],
     [ "minecraft:chests/end_city_treasure", { chance = 50, count = 1 } ],
-    [ "deeper_delvings:chests/crimson_mineshaft", { chance = 35, count = 1 } ],
-    [ "deeper_delvings:chests/warped_mineshaft", { chance = 35, count = 1 } ],
+    [ "deeper_delvings:chests/nether_dungeon", { chance = 35, count = 1 } ],
+    [ "deeper_delvings:chests/nether_mineshaft", { chance = 35, count = 1 } ],
     [ "deeper_delvings:chests/ocean_monument", { chance = 50, count = 1 } ],
     [ "deeper_delvings:chests/woodland_mansion", { chance = 50, count = 1 } ],
     [ "clifftree:chests/beached_treasure", { chance = 50, count = 1 } ],
@@ -199,10 +199,10 @@ bottleLootLocations = [
     [ "minecraft:chests/bastion_other", { chance = 100, count = 1 } ],
     [ "minecraft:chests/bastion_treasure", { chance = 100, count = 3 } ],
     [ "minecraft:chests/end_city_treasure", { chance = 100, count = 1 } ],
+    [ "deeper_delvings:chests/nether_dungeon", { chance = 100, count = 1 } ],
+    [ "deeper_delvings:chests/nether_mineshaft", { chance = 100, count = 1 } ],
     [ "deeper_delvings:chests/ocean_monument", { chance = 100, count = 2 } ],
     [ "deeper_delvings:chests/woodland_mansion", { chance = 100, count = 2 } ],
-    [ "deeper_delvings:chests/crimson_mineshaft", { chance = 100, count = 1 } ],
-    [ "deeper_delvings:chests/warped_mineshaft", { chance = 100, count = 1 } ],
     [ "clifftree:chests/beached_treasure", { chance = 100, count = 1 } ],
     [ "trailiertales:chests/catacombs/corridor", { chance = 50, count = 1 } ],
     [ "trailiertales:chests/catacombs/coffin", { chance = 50, count = 1 } ],
@@ -220,4 +220,83 @@ bottleLootLocations = [
 ]
 
 [modIntegration]
-penchant = true
+
+[modIntegration.penchant]
+enableIntegration = true
+enableEnchantmentTiers = true
+tierXpCosts = [
+    4,
+    7,
+    10,
+    14,
+    18
+]
+tierBookRequirements = [
+    0,
+    3,
+    10,
+    16,
+    24
+]
+enchantmentTiers = [
+    [ "minecraft:efficiency", 1 ],
+    [ "minecraft:knockback", 1 ],
+    [ "minecraft:punch", 1 ],
+    [ "minecraft:binding_curse", 1 ],
+    [ "minecraft:vanishing_curse", 1 ],
+    [ "butterbee:incubation_curse", 1 ],
+    [ "minecraft:protection", 2 ],
+    [ "minecraft:fire_protection", 2 ],
+    [ "minecraft:projectile_protection", 2 ],
+    [ "minecraft:blast_protection", 2 ],
+    [ "rearm:magic_protection", 2 ],
+    [ "minecraft:feather_falling", 2 ],
+    [ "minecraft:respiration", 2 ],
+    [ "minecraft:aqua_affinity", 2 ],
+    [ "minecraft:smite", 2 ],
+    [ "minecraft:bane_of_arthropods", 2 ],
+    [ "minecraft:flame", 2 ],
+    [ "minecraft:lure", 2 ],
+    [ "minecraft:mending", 2 ],
+    [ "trailiertales:reaping", 2 ],
+    [ "trailiertales:rebrush", 2 ],
+    [ "mapstitch:globetrotter", 2 ],
+    [ "minecraft:sharpness", 3 ],
+    [ "minecraft:sweeping_edge", 3 ],
+    [ "minecraft:fire_aspect", 3 ],
+    [ "farmersdelight:backstabbing", 3 ],
+    [ "minecraft:lunge", 3 ],
+    [ "rearm:crippling_throw", 3 ],
+    [ "rearm:bash", 3 ],
+    [ "minecraft:power", 3 ],
+    [ "minecraft:piercing", 3 ],
+    [ "minecraft:quick_charge", 3 ],
+    [ "rearm:backstep", 3 ],
+    [ "minecraft:loyalty", 3 ],
+    [ "minecraft:impaling", 3 ],
+    [ "minecraft:silk_touch", 3 ],
+    [ "minecraft:luck_of_the_sea", 3 ],
+    [ "minecraft:depth_strider", 3 ],
+    [ "minecraft:frost_walker", 3 ],
+    [ "minecraft:thorns", 3 ],
+    [ "enderscape:resonance", 3 ],
+    [ "minecraft:soul_speed", 4 ],
+    [ "minecraft:multishot", 4 ],
+    [ "minecraft:riptide", 4 ],
+    [ "minecraft:channeling", 4 ],
+    [ "minecraft:density", 4 ],
+    [ "minecraft:breach", 4 ],
+    [ "aileron:cloudskipper", 4 ],
+    [ "aileron:smokestack", 4 ],
+    [ "enderscape:transdimensional", 4 ],
+    [ "enderscape:stun_burst", 4 ],
+    [ "minecraft:swift_sneak", 5 ],
+    [ "minecraft:wind_burst", 5 ]
+]
+countUniqueEnchantedBooks = true
+levelUpsRequireXp = true
+progressOnHostileKill = true
+overrideProgressCostFactors = true
+progressCostFactor = 32
+armorProgressCostFactor = 64
+replaceDisabledLootBooks = true

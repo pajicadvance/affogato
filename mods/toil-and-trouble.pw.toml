@@ -1,13 +1,13 @@
 name = "Toil and Trouble"
-filename = "toil_and_trouble-1.6.3+26.3-fabric.jar"
+filename = "toil_and_trouble-1.6.4+26.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/67iT29W2/versions/bdcLvNGG/toil_and_trouble-1.6.3%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/67iT29W2/versions/QJwosqNC/toil_and_trouble-1.6.4%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "1ada3d1571adb62e71a4b40fc780977603c429ada084b3ff83806ea59d3afdc93a69210edc7022ee23d888384194293173f454ea88387ed695cc87320b7beade"
+hash = "8885bd3eff8b6adbdca9ba92f198ccc5a758b980b5c6d0824a80b6377496755446837ebfe2c63324eebdd19b6d20f0429e4006e932c4ed362a442899ffb7d86b"
 
 [update]
 [update.modrinth]
 mod-id = "67iT29W2"
-version = "bdcLvNGG"
+version = "QJwosqNC"

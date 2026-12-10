@@ -1,13 +1,13 @@
 name = "ShapeGen"
-filename = "shapegen-fabric-1.1.0+26.3.jar"
+filename = "shapegen-fabric-1.2.0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zpVeL3sB/versions/pYGnS8cC/shapegen-fabric-1.1.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/zpVeL3sB/versions/gFzHYe7u/shapegen-fabric-1.2.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "abae9f34a61532a388ceab1b8dc1c425ace30f0b3b9ccf17ec8337488a4a799bceeb6db0d1a74bc7c9811f1f259d23d1ff140a50f36ff78ef4b8e01fc7bbdc38"
+hash = "f70d81862cc25499ce558a560f15f6d28b9b0dc3d0943f3ca5151f76eb4766c4b5444c39bb1836035881cb8fc9e3acc8943690c07d97cc487e6202c6aaf86d4a"
 
 [update]
 [update.modrinth]
 mod-id = "zpVeL3sB"
-version = "pYGnS8cC"
+version = "gFzHYe7u"

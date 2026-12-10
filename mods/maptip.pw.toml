@@ -1,13 +1,13 @@
 name = "Maptip"
-filename = "maptip-fabric-1.3.2-26.3.jar"
+filename = "maptip-fabric-1.4.0-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/8BO6SrjN/versions/UTcvT8Az/maptip-fabric-1.3.2-26.3.jar"
+url = "https://cdn.modrinth.com/data/8BO6SrjN/versions/G89uchpJ/maptip-fabric-1.4.0-26.3.jar"
 hash-format = "sha512"
-hash = "fe4669dd34bbd6d3b2add7d036a2bdb1374e397cc2393046c110fc5bad5d2b80f07a9d867e1689f6f9ad00e17cd862511f19802c702cf83ebb63495e26fff809"
+hash = "87008a55d758b711c13fe285479a9b0c3228ef833307962d0fe02859a354062d38a2008dab4890d11a9a8d0a85b9b3b83301db846839796fd60dec0b629cd139"
 
 [update]
 [update.modrinth]
 mod-id = "8BO6SrjN"
-version = "UTcvT8Az"
+version = "G89uchpJ"
