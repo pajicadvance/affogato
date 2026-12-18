@@ -82,6 +82,11 @@ key_key.debug.fpsCharts:key.keyboard.2
 key_key.debug.networkCharts:key.keyboard.3
 key_key.debug.lightmapTexture:key.keyboard.4
 key_key.debug.improvedTransparency:key.keyboard.x
+key_key.holdmyitems.debug_tables:key.keyboard.unknown
+key_key.holdmyitems.inspect:key.keyboard.r
+key_key.holdmyitems.open_config:key.keyboard.unknown
+key_key.holdmyitems.debug_info:key.keyboard.unknown
+key_key.hmi_animation_editor.open:key.keyboard.unknown
 key_key.pickup.item:key.keyboard.unknown
 key_key.aileron.smokestack_boost:key.keyboard.space
 key_key.bannerpoint.show_names:key.keyboard.unknown
