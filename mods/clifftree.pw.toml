@@ -1,13 +1,13 @@
 name = "CliffTree"
-filename = "clifftree-4.0.3-fabric-26.3.jar"
+filename = "clifftree-4.1.0-fabric-26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/59ypHk8x/versions/9fkOfcYE/clifftree-4.0.3-fabric-26.3.jar"
+url = "https://cdn.modrinth.com/data/59ypHk8x/versions/YC5Gxf9y/clifftree-4.1.0-fabric-26.4.jar"
 hash-format = "sha512"
-hash = "a3d4adf84a53a00a91ee287aeb0386c0c6ef9be21e2941b151706c6341d28698a7ad6d7a02d52a6dbf6425cebdf3677ea2503d1a13629af4a1bb7462e7c4f9c0"
+hash = "1f7688aa4c8c7a8327c1a2188071fd2f35735d2905008f11051518c1a81c54d10cbddd7b361ca4abeddcbf3f88ec2181741df303e1b4f56b5b8ec4068ed862cb"
 
 [update]
 [update.modrinth]
 mod-id = "59ypHk8x"
-version = "9fkOfcYE"
+version = "YC5Gxf9y"

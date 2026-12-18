@@ -1,0 +1,13 @@
+name = "Simple Update Checker"
+filename = "simpleupdatechecker-1.8.0+26.4-rc-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s5pYJlew/versions/xxIdYEb3/simpleupdatechecker-1.8.0%2B26.4-rc-1.jar"
+hash-format = "sha512"
+hash = "816f8a0ccdc05e9575ad4743823a1050fe668b9ea21719470a0c21c138ce5f2b857e25a8e73039d5c5dca0f2a6245ab14ef7da7033b38f971588330faed307eb"
+
+[update]
+[update.modrinth]
+mod-id = "s5pYJlew"
+version = "xxIdYEb3"

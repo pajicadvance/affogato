@@ -1,4 +1,4 @@
-![Banner image](https://raw.githubusercontent.com/pajicadvance/affogato/26.3/images/banner.png)
+![Banner image](https://raw.githubusercontent.com/pajicadvance/affogato/26.4/images/banner.png)
 
 **A vanilla+ survival overhaul: a tougher start, reworked combat, enchanting and smithing, new biomes and a reimagined End, and lots of quality-of-life features. No tech trees, no quest books.**
 
@@ -22,10 +22,9 @@ Mods marked with ☕ are made by me.
 
 ### 🌍 A world worth exploring
 - [**CliffTree**](https://modrinth.com/mod/clifftree) + [**ButterBee**](https://modrinth.com/mod/butterbee) - vanilla-styled worldgen overhaul with new biomes, populated by new animal variants
+- [**Dungeons and Taverns**](https://modrinth.com/datapack/dungeons-and-taverns) - new dungeons, taverns and other structures to discover, with unique enchantments hidden in their loot
 - [**Deeper Delvings**](https://modrinth.com/mod/deeper-delvings) ☕ - new underground content and better caves to dig into
-- [**Trailier Tales**](https://modrinth.com/mod/trailier-tales) - archaeology and Trails & Tales content that's actually worth doing
 - [**Enderscape**](https://modrinth.com/mod/enderscape) - a fully overhauled End with four new biomes, structures and mobs
-- [**Embers and Icicles**](https://modrinth.com/mod/embers-and-icicles) + [**Variants & Ventures**](https://modrinth.com/mod/variants-and-ventures) - ice caves, burning and freezing effects, plus new mob variants across the world
 
 ### ⚔️ Combat that matters
 - [**ReArm**](https://modrinth.com/mod/rearm) ☕ - new combat mechanics with rebalanced weapons, armor and shields
@@ -46,7 +45,6 @@ Mods marked with ☕ are made by me.
 - [**Toil and Trouble**](https://modrinth.com/mod/toil-and-trouble) + [**Golden Potions**](https://modrinth.com/mod/golden-potions) ☕ - cauldron brewing and new ways to make potions
 
 ### 🧭 Getting around
-- [**Reliable Gliders**](https://modrinth.com/mod/reliable-gliders) - an early-game glider before the Elytra
 - [**Aileron**](https://modrinth.com/mod/aileron) - an Elytra overhaul: no more firework boosting, launch off campfire updrafts instead, and unlock new Elytra enchantments
 - [**MapStitch**](https://modrinth.com/mod/mapstitch) ☕ - a world map and minimap built on vanilla maps
 - [**Ender Potions**](https://modrinth.com/mod/ender-potions) ☕ - teleport to your friends
@@ -55,11 +53,11 @@ Mods marked with ☕ are made by me.
 ### 🎒 Quality of life
 - [**Tiered Backpacks**](https://modrinth.com/mod/tiered-backpacks) ☕ + [**Tool Pouch**](https://modrinth.com/mod/tool-pouch) ☕ - carry more without inventory juggling
 - [**Simple Death Improvements**](https://modrinth.com/mod/simple-death-improvements) ☕ - deaths without losing your items to despawning or scatter
-- [**Sensible Stackables**](https://modrinth.com/mod/sensible-stackables) ☕, [**Simple Copper Pipes**](https://modrinth.com/mod/simple-copper-pipes), [**ShapeGen**](https://modrinth.com/mod/shapegen) ☕ - bigger stacks, item transport and more block shapes
+- [**Sensible Stackables**](https://modrinth.com/mod/sensible-stackables) ☕, [**ShapeGen**](https://modrinth.com/mod/shapegen) ☕ - bigger stacks and more block shapes
+- [**Chalk**](https://modrinth.com/mod/chalk-mod) - draw marks on blocks to find your way back out of caves or for decoration
 
 ### ✨ Atmosphere
 - Curated shader presets for [**Complementary Reimagined**](https://modrinth.com/shader/complementary-reimagined), with fog and brightness tuned per dimension when shaders are off
-- [**Particle Tweaks**](https://modrinth.com/mod/particle-tweaks), [**Particle Effects**](https://modrinth.com/mod/particle-effects), [**LambDynamicLights**](https://modrinth.com/mod/lambdynamiclights) - a livelier, better-lit world
 - [**Simple Music Control**](https://modrinth.com/mod/simple-music-control) ☕ - more music and fewer long silences
 
 ### 🚀 Performance
@@ -89,7 +87,7 @@ Install the modpack through the [Modrinth app](https://modrinth.com/app) or your
 You can play with your friends in one of three ways:
 - **[Modrinth Servers](https://modrinth.com/servers)** - rent a server with the modpack preinstalled, managed right from the Modrinth app
 - **[e4mc](https://modrinth.com/mod/e4mc)** (included in the modpack) - open your singleplayer world to anyone, anywhere, without port forwarding
-- **Dedicated server** - host it yourself with the [server installer](https://github.com/pajicadvance/affogato/tree/26.3/server), which uses [mrpack4server](https://github.com/Patbox/mrpack4server)
+- **Dedicated server** - host it yourself with the [server installer](https://github.com/pajicadvance/affogato/tree/26.4/server), which uses [mrpack4server](https://github.com/Patbox/mrpack4server)
 
 ### Gameplay
 
@@ -99,7 +97,7 @@ Without going into specifics, the modpack is generally more difficult than vanil
 
 ### Visuals
 
-The modpack comes preconfigured with Low, Medium and High shader presets for [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined). These presets are configured to achieve the intended look for the modpack. You can change the shader preset in the video settings under the Affogato page.
+The modpack comes preconfigured with shader presets for [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined). These presets are configured to achieve the intended look for the modpack. You can change the shader preset in the video settings under the Affogato page.
 
 By default, no shaders are used, and the intended look for the modpack is achieved using dimension-specific fog and brightness settings.
 

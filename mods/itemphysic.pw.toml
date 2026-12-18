@@ -1,13 +1,13 @@
 name = "ItemPhysic"
-filename = "ItemPhysic_FABRIC_v1.8.18_mc26.3.jar"
+filename = "ItemPhysic_FABRIC_v1.8.18_mc26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/aT8BzaOj/versions/dPCINVjI/ItemPhysic_FABRIC_v1.8.18_mc26.3.jar"
+url = "https://cdn.modrinth.com/data/aT8BzaOj/versions/anzxo23k/ItemPhysic_FABRIC_v1.8.18_mc26.4.jar"
 hash-format = "sha512"
-hash = "82f3c6fde5b5adc2b553b67cf7feb08df62b3b36e8920afb3b97aa09e18660eddb6eeb342195794454dddd7cb9b64a8f7c609db7bbbcb7044f5e6d53544f4f8c"
+hash = "2812cc3b81872d0a8b1a005804d9c2a8c0271b5ff358b4dd1f402e0be30d31af21624e6bc8048356b9d43dc9587466ee4124c26241040dc48794d21d708eaf60"
 
 [update]
 [update.modrinth]
 mod-id = "aT8BzaOj"
-version = "dPCINVjI"
+version = "anzxo23k"

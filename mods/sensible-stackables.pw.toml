@@ -1,13 +1,13 @@
 name = "Sensible Stackables"
-filename = "sensible_stackables-fabric-3.1.2+26.3.jar"
+filename = "sensible_stackables-fabric-3.1.3+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5lQcMjaC/versions/aZbIVjYA/sensible_stackables-fabric-3.1.2%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/5lQcMjaC/versions/V0C23om3/sensible_stackables-fabric-3.1.3%2B26.4.jar"
 hash-format = "sha512"
-hash = "9c939c078de4c438318ebbf01c384046ebfc829509fe81558b4b802e06ecb5f6423701edd4d202f1ffe1681cd5019cd7b8cbcb9092fadfb0b05572c41585215b"
+hash = "843644303c62a882d12c73ff3546cc95d8852b46472d2ee327f428c185765f300c63ee513f737a81cfd8c1c81c73c3eaa15bf68340f2d08027906bab57de1017"
 
 [update]
 [update.modrinth]
 mod-id = "5lQcMjaC"
-version = "aZbIVjYA"
+version = "V0C23om3"

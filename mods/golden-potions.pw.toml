@@ -1,13 +1,13 @@
 name = "Golden Potions"
-filename = "goldenpotions-fabric-1.0.9+26.3.jar"
+filename = "goldenpotions-fabric-1.0.9+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gRalVCmr/versions/Eyb91TpN/goldenpotions-fabric-1.0.9%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/gRalVCmr/versions/8SFxBTkW/goldenpotions-fabric-1.0.9%2B26.4.jar"
 hash-format = "sha512"
-hash = "3888fd371e2b78d7a02adbf2361249a0f569461668aeb8c266d58d6b552475951a89a167758f2c60533c5bcd39e9420c391da365a531a78429559e9964d8de13"
+hash = "c54dc15593c8d89c7bd17d79acff21496a055ff30e4241d3ed19936ce95554a94617e1c4bd64f4fa0a846a9dddacac5b54d3d9f98a4e5708dd2e411fb2c3cd28"
 
 [update]
 [update.modrinth]
 mod-id = "gRalVCmr"
-version = "Eyb91TpN"
+version = "8SFxBTkW"

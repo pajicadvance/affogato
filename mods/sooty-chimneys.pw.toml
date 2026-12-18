@@ -1,13 +1,13 @@
 name = "Sooty Chimneys"
-filename = "sootychimneys-fabric-26.3-1.3.5.jar"
+filename = "sootychimneys-fabric-26.4-1.3.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/b3w1XM9H/versions/h4tIDbnY/sootychimneys-fabric-26.3-1.3.5.jar"
+url = "https://cdn.modrinth.com/data/b3w1XM9H/versions/wNbS0hPs/sootychimneys-fabric-26.4-1.3.5.jar"
 hash-format = "sha512"
-hash = "4266ef45f27dd68bff31f5297c85ddc0ba92c981244c09e14405ad31e2078f9bd4b12a55655ca8866ac791d1490308b3e2d3b153793e0f67b15fb9ed1866d023"
+hash = "0825e9950ee5881e1dd21c86b068082069ddf6b2f0c7d9ba2ab7f9b1f20adb9546858f96db641242b1b65b1fa7a588bc15014432d855484548b172879f873127"
 
 [update]
 [update.modrinth]
 mod-id = "b3w1XM9H"
-version = "h4tIDbnY"
+version = "wNbS0hPs"

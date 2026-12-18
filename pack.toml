@@ -1,16 +1,16 @@
 name = "Affogato"
 author = "pajic"
-version = "26.3.0-beta.1"
+version = "26.4.0-beta.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9c9ec7aee79650609265d9f4c74b28fb7f3e14fe97a6f021b134a224e225b7de"
+hash = "94b2a2d3af947fd2a466cbae06fc212bf294c851f491f25aaa9cc9f9ea984534"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.3"
+minecraft = "26.4.1"
 
 [options]
-acceptable-game-versions = ["26.3"]
+acceptable-game-versions = ["26.4", "26.4.1"]

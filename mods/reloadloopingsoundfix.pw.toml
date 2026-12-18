@@ -1,0 +1,13 @@
+name = "Reload Looping Sound Fix"
+filename = "reloadloopingsoundfix-fabric-1.1+26.1-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Hforxth5/versions/WgAjPryD/reloadloopingsoundfix-fabric-1.1%2B26.1-26.4.jar"
+hash-format = "sha512"
+hash = "af47bf165a92697afc6629ac9105c9fcbec3530bec93d54e02c67864da4cc48e9eec9547ecbd3021754dbfa94c2ab9c19239adebea11a7402af3b31fb65ec901"
+
+[update]
+[update.modrinth]
+mod-id = "Hforxth5"
+version = "WgAjPryD"

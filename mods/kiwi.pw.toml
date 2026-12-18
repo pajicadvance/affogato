@@ -1,0 +1,13 @@
+name = "Kiwi 🥝"
+filename = "Kiwi-mc26.4-Fabric-26.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/axD41CRQ/Kiwi-mc26.4-Fabric-26.4.2.jar"
+hash-format = "sha512"
+hash = "5ce34be4d892b0c00ec7bf46f8c9d5afa86b7b18bf978c820a81670ab7ee5db9895389454ff9665ade11b9c4ab172375b7c17cca80da852c6693c1208931f33e"
+
+[update]
+[update.modrinth]
+mod-id = "ufdDoWPd"
+version = "axD41CRQ"

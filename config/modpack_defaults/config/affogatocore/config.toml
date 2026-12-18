@@ -28,41 +28,41 @@ throwWeapon = 0.25
 
 [loot]
 lootEntryReplacements = [
-    [ "minecraft:diamond_helmet", { replacementItem = "minecraft:diamond", replacementCount = 5 } ],
-    [ "minecraft:diamond_chestplate", { replacementItem = "minecraft:diamond", replacementCount = 8 } ],
-    [ "minecraft:diamond_leggings", { replacementItem = "minecraft:diamond", replacementCount = 7 } ],
-    [ "minecraft:diamond_boots", { replacementItem = "minecraft:diamond", replacementCount = 4 } ],
-    [ "minecraft:diamond_pickaxe", { replacementItem = "minecraft:diamond", replacementCount = 3 } ],
-    [ "minecraft:diamond_axe", { replacementItem = "minecraft:diamond", replacementCount = 3 } ],
-    [ "minecraft:diamond_shovel", { replacementItem = "minecraft:diamond", replacementCount = 1 } ],
-    [ "minecraft:diamond_sword", { replacementItem = "minecraft:diamond", replacementCount = 2 } ],
-    [ "minecraft:diamond_hoe", { replacementItem = "minecraft:diamond", replacementCount = 2 } ],
-    [ "minecraft:diamond_spear", { replacementItem = "minecraft:diamond", replacementCount = 1 } ],
-    [ "minecraft:iron_helmet", { replacementItem = "minecraft:iron_ingot", replacementCount = 5 } ],
-    [ "minecraft:iron_chestplate", { replacementItem = "minecraft:iron_ingot", replacementCount = 8 } ],
-    [ "minecraft:iron_leggings", { replacementItem = "minecraft:iron_ingot", replacementCount = 7 } ],
-    [ "minecraft:iron_boots", { replacementItem = "minecraft:iron_ingot", replacementCount = 4 } ],
-    [ "minecraft:iron_pickaxe", { replacementItem = "minecraft:iron_ingot", replacementCount = 3 } ],
-    [ "minecraft:iron_axe", { replacementItem = "minecraft:iron_ingot", replacementCount = 3 } ],
-    [ "minecraft:iron_shovel", { replacementItem = "minecraft:iron_ingot", replacementCount = 1 } ],
-    [ "minecraft:iron_sword", { replacementItem = "minecraft:iron_ingot", replacementCount = 2 } ],
-    [ "minecraft:iron_hoe", { replacementItem = "minecraft:iron_ingot", replacementCount = 2 } ],
-    [ "minecraft:iron_spear", { replacementItem = "minecraft:iron_ingot", replacementCount = 1 } ],
-    [ "farmersdelight:diamond_knife", { replacementItem = "minecraft:diamond", replacementCount = 1 } ],
-    [ "farmersdelight:copper_knife", { replacementItem = "minecraft:copper_ingot", replacementCount = 1 } ],
-    [ "farmersdelight:iron_knife", { replacementItem = "minecraft:iron_ingot", replacementCount = 1 } ],
-    [ "minecraft:stone_pickaxe", { replacementItem = "minecraft:cobblestone", replacementCount = 3 } ],
-    [ "minecraft:stone_shovel", { replacementItem = "minecraft:cobblestone", replacementCount = 1 } ],
-    [ "minecraft:stone_sword", { replacementItem = "minecraft:cobblestone", replacementCount = 2 } ],
-    [ "minecraft:stone_axe", { replacementItem = "minecraft:cobblestone", replacementCount = 3 } ],
-    [ "minecraft:stone_hoe", { replacementItem = "minecraft:cobblestone", replacementCount = 2 } ],
-    [ "minecraft:stone_spear", { replacementItem = "minecraft:cobblestone", replacementCount = 1 } ],
-    [ "minecraft:copper_pickaxe", { replacementItem = "minecraft:copper_ingot", replacementCount = 3 } ],
-    [ "minecraft:copper_shovel", { replacementItem = "minecraft:copper_ingot", replacementCount = 1 } ],
-    [ "minecraft:copper_sword", { replacementItem = "minecraft:copper_ingot", replacementCount = 2 } ],
-    [ "minecraft:copper_axe", { replacementItem = "minecraft:copper_ingot", replacementCount = 3 } ],
-    [ "minecraft:copper_hoe", { replacementItem = "minecraft:copper_ingot", replacementCount = 2 } ],
-    [ "minecraft:copper_spear", { replacementItem = "minecraft:copper_ingot", replacementCount = 1 } ]
+    { originalItem = "minecraft:diamond_helmet", replacementItem = "minecraft:diamond", replacementCount = 5 },
+    { originalItem = "minecraft:diamond_chestplate", replacementItem = "minecraft:diamond", replacementCount = 8 },
+    { originalItem = "minecraft:diamond_leggings", replacementItem = "minecraft:diamond", replacementCount = 7 },
+    { originalItem = "minecraft:diamond_boots", replacementItem = "minecraft:diamond", replacementCount = 4 },
+    { originalItem = "minecraft:diamond_pickaxe", replacementItem = "minecraft:diamond", replacementCount = 3 },
+    { originalItem = "minecraft:diamond_axe", replacementItem = "minecraft:diamond", replacementCount = 3 },
+    { originalItem = "minecraft:diamond_shovel", replacementItem = "minecraft:diamond", replacementCount = 1 },
+    { originalItem = "minecraft:diamond_sword", replacementItem = "minecraft:diamond", replacementCount = 2 },
+    { originalItem = "minecraft:diamond_hoe", replacementItem = "minecraft:diamond", replacementCount = 2 },
+    { originalItem = "minecraft:diamond_spear", replacementItem = "minecraft:diamond", replacementCount = 1 },
+    { originalItem = "minecraft:iron_helmet", replacementItem = "minecraft:iron_ingot", replacementCount = 5 },
+    { originalItem = "minecraft:iron_chestplate", replacementItem = "minecraft:iron_ingot", replacementCount = 8 },
+    { originalItem = "minecraft:iron_leggings", replacementItem = "minecraft:iron_ingot", replacementCount = 7 },
+    { originalItem = "minecraft:iron_boots", replacementItem = "minecraft:iron_ingot", replacementCount = 4 },
+    { originalItem = "minecraft:iron_pickaxe", replacementItem = "minecraft:iron_ingot", replacementCount = 3 },
+    { originalItem = "minecraft:iron_axe", replacementItem = "minecraft:iron_ingot", replacementCount = 3 },
+    { originalItem = "minecraft:iron_shovel", replacementItem = "minecraft:iron_ingot", replacementCount = 1 },
+    { originalItem = "minecraft:iron_sword", replacementItem = "minecraft:iron_ingot", replacementCount = 2 },
+    { originalItem = "minecraft:iron_hoe", replacementItem = "minecraft:iron_ingot", replacementCount = 2 },
+    { originalItem = "minecraft:iron_spear", replacementItem = "minecraft:iron_ingot", replacementCount = 1 },
+    { originalItem = "farmersdelight:diamond_knife", replacementItem = "minecraft:diamond", replacementCount = 1 },
+    { originalItem = "farmersdelight:copper_knife", replacementItem = "minecraft:copper_ingot", replacementCount = 1 },
+    { originalItem = "farmersdelight:iron_knife", replacementItem = "minecraft:iron_ingot", replacementCount = 1 },
+    { originalItem = "minecraft:stone_pickaxe", replacementItem = "minecraft:cobblestone", replacementCount = 3 },
+    { originalItem = "minecraft:stone_shovel", replacementItem = "minecraft:cobblestone", replacementCount = 1 },
+    { originalItem = "minecraft:stone_sword", replacementItem = "minecraft:cobblestone", replacementCount = 2 },
+    { originalItem = "minecraft:stone_axe", replacementItem = "minecraft:cobblestone", replacementCount = 3 },
+    { originalItem = "minecraft:stone_hoe", replacementItem = "minecraft:cobblestone", replacementCount = 2 },
+    { originalItem = "minecraft:stone_spear", replacementItem = "minecraft:cobblestone", replacementCount = 1 },
+    { originalItem = "minecraft:copper_pickaxe", replacementItem = "minecraft:copper_ingot", replacementCount = 3 },
+    { originalItem = "minecraft:copper_shovel", replacementItem = "minecraft:copper_ingot", replacementCount = 1 },
+    { originalItem = "minecraft:copper_sword", replacementItem = "minecraft:copper_ingot", replacementCount = 2 },
+    { originalItem = "minecraft:copper_axe", replacementItem = "minecraft:copper_ingot", replacementCount = 3 },
+    { originalItem = "minecraft:copper_hoe", replacementItem = "minecraft:copper_ingot", replacementCount = 2 },
+    { originalItem = "minecraft:copper_spear", replacementItem = "minecraft:copper_ingot", replacementCount = 1 }
 ]
 totemMap = [
     [ "minecraft:jungle_temple", 0.5 ],
@@ -108,38 +108,20 @@ recipeXpSwapByInput = [
     [ "minecraft:deepslate_gold_ore", 3.0 ],
     [ "minecraft:nether_gold_ore", 0.75 ]
 ]
+blockXpReplacements = [
+    { blocks = [ "minecraft:coal_ore", "minecraft:deepslate_coal_ore" ], minXp = 0, maxXp = 3 },
+    { blocks = [ "minecraft:nether_gold_ore" ], minXp = 0, maxXp = 3 },
+    { blocks = [ "minecraft:lapis_ore", "minecraft:deepslate_lapis_ore" ], minXp = 3, maxXp = 7 },
+    { blocks = [ "minecraft:diamond_ore", "minecraft:deepslate_diamond_ore" ], minXp = 7, maxXp = 10 },
+    { blocks = [ "minecraft:emerald_ore", "minecraft:deepslate_emerald_ore" ], minXp = 12, maxXp = 15 },
+    { blocks = [ "minecraft:redstone_ore", "minecraft:deepslate_redstone_ore" ], minXp = 3, maxXp = 7 },
+    { blocks = [ "minecraft:nether_quartz_ore" ], minXp = 3, maxXp = 7 }
+]
 noEnderDragonXpAfterFirst = true
+noCookingRecipeXp = true
 noFishingXp = true
 noMobXpDrops = true
 noXpFromTrading = true
-
-[experience.coal]
-left = 0
-right = 3
-
-[experience.netherGold]
-left = 0
-right = 3
-
-[experience.lapis]
-left = 3
-right = 7
-
-[experience.diamond]
-left = 7
-right = 10
-
-[experience.emerald]
-left = 12
-right = 15
-
-[experience.redstone]
-left = 3
-right = 7
-
-[experience.quartz]
-left = 3
-right = 7
 
 [combat]
 eatTimeIncrease = 1.6
@@ -162,8 +144,8 @@ clifftreeShipwreckJigsawFix = true
 clifftreeSereneSeasonsBiomeTags = true
 enderscapeStunBurstInEndCities = true
 enderscapeStunBurstChance = 0.05
-coffinActivationRange = 8
 chalkVillageLootOnly = true
+dntPenchantEnchantmentTags = true
 
 [misc]
 hardDifficultyDefault = true
@@ -182,6 +164,7 @@ noVillagerRerolling = true
 suppressWorldgenReadWarning = true
 guidanceAdvancements = true
 smoothOldMinecarts = true
+rightClickHarvest = true
 
 [debug]
 exportJsonPatches = false
@@ -257,19 +240,6 @@ items = [
 ]
 modifyDurability = true
 durability = 384
-modifyMiningSpeed = false
-miningSpeed = 1.0
-modifyAttackDamage = false
-attackDamage = 0.0
-modifyAttackSpeed = false
-attackSpeed = 0.0
-
-[[itemStats]]
-items = [
-    "reliable_gliders:glider"
-]
-modifyDurability = true
-durability = 240
 modifyMiningSpeed = false
 miningSpeed = 1.0
 modifyAttackDamage = false

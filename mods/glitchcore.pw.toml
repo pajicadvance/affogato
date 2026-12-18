@@ -1,13 +1,13 @@
 name = "GlitchCore"
-filename = "GlitchCore-fabric-26.3-26.3.0.0.5.jar"
+filename = "GlitchCore-fabric-26.4-26.3.0.0.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/s3dmwKy5/versions/kfFeDnrp/GlitchCore-fabric-26.3-26.3.0.0.5.jar"
+url = "https://cdn.modrinth.com/data/s3dmwKy5/versions/O9DgdnTS/GlitchCore-fabric-26.4-26.3.0.0.6.jar"
 hash-format = "sha512"
-hash = "f975535e561285898163e7512008fe61ffaac66b6fc60a4e4763d0f2279617f75900d7a2ab2708d8dc348337119df61d2783aa101a9f1a24020f99888aa0d457"
+hash = "bf90c4f5ec19b966dc8e9f927357906b21e449398e4ba90dd0a05fd9d7d5cfa286ae0baf71001171b786db1e13f3f67bd02a73202681d95364ad0117eef96301"
 
 [update]
 [update.modrinth]
 mod-id = "s3dmwKy5"
-version = "kfFeDnrp"
+version = "O9DgdnTS"

@@ -1,0 +1,13 @@
+name = "Lovely Snails"
+filename = "lovely_snails-1.4.1+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hBVVhStr/versions/TT8Hv6Bq/lovely_snails-1.4.1%2B26.4.jar"
+hash-format = "sha512"
+hash = "6837022c50055acc2d482a9c7f062e444b191fa9d43b4be98a86a3bb9fc8c7a87a9b33fcd521b2cb8c03ac15f869283a4ed27760249a4b63a39643b83d26910d"
+
+[update]
+[update.modrinth]
+mod-id = "hBVVhStr"
+version = "TT8Hv6Bq"

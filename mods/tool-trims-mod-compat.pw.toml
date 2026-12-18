@@ -1,0 +1,13 @@
+name = "Tool Trims Mod Compat"
+filename = "tool-trims-mod-compat-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FZzyXWes/versions/afOZdraN/tool-trims-mod-compat-1.0.0.jar"
+hash-format = "sha512"
+hash = "6dd759806903272b8fe0fdc28ba3da90ddf022ead04c386721e40ddc41070f1a9ce5daea248e8454217689337b580d80d7e2706c41cb831ba942bbfd582ba942"
+
+[update]
+[update.modrinth]
+mod-id = "FZzyXWes"
+version = "afOZdraN"

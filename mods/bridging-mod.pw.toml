@@ -1,13 +1,13 @@
 name = "Bridging Mod"
-filename = "BridgingMod-2.7.1+26.3.fabric-release.jar"
+filename = "BridgingMod-2.7.1+26.4.fabric-release.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/lO3s8hjs/versions/OODrCFHZ/BridgingMod-2.7.1%2B26.3.fabric-release.jar"
+url = "https://cdn.modrinth.com/data/lO3s8hjs/versions/o97WFVEj/BridgingMod-2.7.1%2B26.4.fabric-release.jar"
 hash-format = "sha512"
-hash = "b1c0cebaac7b38e273574c11e45b1b29f412818eab6d7a206365940696607f010ef8f00cfd93fee04940deb9d848810484da3433d77e6294e568269368ec907d"
+hash = "a19f76e49a1d976a775eddf0180574a763ec1c600ace7473c90d6e2ec96a15b1d5c67948a7e5be3ad3992b29bcd3a0c5062cd5d85ec087501a9672079cb52a92"
 
 [update]
 [update.modrinth]
 mod-id = "lO3s8hjs"
-version = "OODrCFHZ"
+version = "o97WFVEj"

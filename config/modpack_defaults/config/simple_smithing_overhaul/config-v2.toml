@@ -109,7 +109,18 @@ excludedFromMaxedOutCheck = [
     "minecraft:fire_aspect",
     "minecraft:punch",
     "minecraft:knockback",
-    "butterbee:incubation_curse"
+    "butterbee:incubation_curse",
+    "nova_structures:aerials_bane",
+    "nova_structures:antidote",
+    "nova_structures:ghasted",
+    "nova_structures:gravity",
+    "nova_structures:hydro_veil",
+    "nova_structures:illagers_bane",
+    "nova_structures:outreach",
+    "nova_structures:spiteful",
+    "nova_structures:swift_soar",
+    "nova_structures:wither_coated",
+    "nova_structures:conductivity_curse"
 ]
 
 [enchantmentLimits]
@@ -150,8 +161,6 @@ bookLootLocations = [
     [ "deeper_delvings:chests/ocean_monument", { chance = 50, count = 1 } ],
     [ "deeper_delvings:chests/woodland_mansion", { chance = 50, count = 1 } ],
     [ "clifftree:chests/beached_treasure", { chance = 50, count = 1 } ],
-    [ "trailiertales:chests/catacombs/corridor", { chance = 25, count = 1 } ],
-    [ "trailiertales:chests/catacombs/coffin", { chance = 35, count = 1 } ],
     [ "enderscape:stronghold/chest/bedroom", { chance = 25, count = 1 } ],
     [ "enderscape:stronghold/chest/altar", { chance = 35, count = 1 } ],
     [ "enderscape:stronghold/chest/armory", { chance = 35, count = 1 } ],
@@ -204,8 +213,6 @@ bottleLootLocations = [
     [ "deeper_delvings:chests/ocean_monument", { chance = 100, count = 2 } ],
     [ "deeper_delvings:chests/woodland_mansion", { chance = 100, count = 2 } ],
     [ "clifftree:chests/beached_treasure", { chance = 100, count = 1 } ],
-    [ "trailiertales:chests/catacombs/corridor", { chance = 50, count = 1 } ],
-    [ "trailiertales:chests/catacombs/coffin", { chance = 50, count = 1 } ],
     [ "enderscape:stronghold/chest/altar", { chance = 50, count = 1 } ],
     [ "enderscape:stronghold/chest/bedroom", { chance = 50, count = 1 } ],
     [ "enderscape:stronghold/chest/mansion", { chance = 100, count = 1 } ],
@@ -245,6 +252,7 @@ enchantmentTiers = [
     [ "minecraft:binding_curse", 1 ],
     [ "minecraft:vanishing_curse", 1 ],
     [ "butterbee:incubation_curse", 1 ],
+    [ "nova_structures:conductivity_curse", 1 ],
     [ "minecraft:protection", 2 ],
     [ "minecraft:fire_protection", 2 ],
     [ "minecraft:projectile_protection", 2 ],
@@ -258,8 +266,6 @@ enchantmentTiers = [
     [ "minecraft:flame", 2 ],
     [ "minecraft:lure", 2 ],
     [ "minecraft:mending", 2 ],
-    [ "trailiertales:reaping", 2 ],
-    [ "trailiertales:rebrush", 2 ],
     [ "mapstitch:globetrotter", 2 ],
     [ "minecraft:sharpness", 3 ],
     [ "minecraft:sweeping_edge", 3 ],
@@ -291,7 +297,17 @@ enchantmentTiers = [
     [ "enderscape:transdimensional", 4 ],
     [ "enderscape:stun_burst", 4 ],
     [ "minecraft:swift_sneak", 5 ],
-    [ "minecraft:wind_burst", 5 ]
+    [ "minecraft:wind_burst", 5 ],
+    [ "nova_structures:aerials_bane", 5 ],
+    [ "nova_structures:antidote", 5 ],
+    [ "nova_structures:ghasted", 5 ],
+    [ "nova_structures:gravity", 5 ],
+    [ "nova_structures:hydro_veil", 5 ],
+    [ "nova_structures:illagers_bane", 5 ],
+    [ "nova_structures:outreach", 5 ],
+    [ "nova_structures:spiteful", 5 ],
+    [ "nova_structures:swift_soar", 5 ],
+    [ "nova_structures:wither_coated", 5 ]
 ]
 countUniqueEnchantedBooks = true
 levelUpsRequireXp = true

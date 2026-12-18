@@ -1,13 +1,13 @@
 name = "Serene Seasons"
-filename = "SereneSeasons-fabric-26.3-26.1.2.0.12.jar"
+filename = "SereneSeasons-fabric-26.4-26.1.2.0.13.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0bNACJD/versions/ebrw0hDS/SereneSeasons-fabric-26.3-26.1.2.0.12.jar"
+url = "https://cdn.modrinth.com/data/e0bNACJD/versions/i1k80doX/SereneSeasons-fabric-26.4-26.1.2.0.13.jar"
 hash-format = "sha512"
-hash = "92d09a617014f4a39a5b9b4fb3a6d4e8a8c28e714bbf7aaaeb487f90526c166288265e57e24b87aa27184ab6de738db6c654190a1373f0b4e112914de145d925"
+hash = "095609b4ed384b4c1bce3524efb2c3532451161262d9660332825177730604656e4ffe4128347de948535b7f44eb3dce0211eb165edcd556c9ccb69ec32ee175"
 
 [update]
 [update.modrinth]
 mod-id = "e0bNACJD"
-version = "ebrw0hDS"
+version = "i1k80doX"

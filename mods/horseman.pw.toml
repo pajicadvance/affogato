@@ -1,13 +1,13 @@
 name = "Horseman"
-filename = "horseman-fabric-26.3-1.7.9.jar"
+filename = "horseman-fabric-26.4-1.7.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qIv5FhAA/versions/myS2jNCv/horseman-fabric-26.3-1.7.9.jar"
+url = "https://cdn.modrinth.com/data/qIv5FhAA/versions/RM6Wslug/horseman-fabric-26.4-1.7.9.jar"
 hash-format = "sha512"
-hash = "69d571ff1b6326db6387fa8e1bb055cca011df8fc60f4380f0985452cbaa392bc40cdac3b0bd8b6c425765add4e4e6691628b971a064d77bda2d2b32bf945dfd"
+hash = "291d4f844f0e23e3053f196d776c167fd030b589b3e5bac67c802cdc1941fa3a3b00204609763368c56b468e74cd1a9773bf521d656b0631cebc136061498546"
 
 [update]
 [update.modrinth]
 mod-id = "qIv5FhAA"
-version = "myS2jNCv"
+version = "RM6Wslug"

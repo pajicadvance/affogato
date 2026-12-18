@@ -1,13 +1,13 @@
 name = "Simple Fishing Overhaul"
-filename = "simple_fishing_overhaul-fabric-1.1.0+26.3.jar"
+filename = "simple_fishing_overhaul-fabric-1.1.0+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZzqnpRP0/versions/gWou6mR7/simple_fishing_overhaul-fabric-1.1.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/ZzqnpRP0/versions/ApROj2YH/simple_fishing_overhaul-fabric-1.1.0%2B26.4.jar"
 hash-format = "sha512"
-hash = "22b6ff3364b3c05106f4b5684c987411da82a37f514d9e9a70eda4caf77ed1eb9d7fdc685d391a53fbd642ea56f9b1dfbbf04b770c65ebf9499744f62c9723d5"
+hash = "e01fedde7efa3ff5a5d22518b9543fd03090769e6ce075a70c0b19473d12fd7c5bd4a8dfbec39d21e98d53088f9f81bbd0ff3caa4467c57171cf47fd85898c06"
 
 [update]
 [update.modrinth]
 mod-id = "ZzqnpRP0"
-version = "gWou6mR7"
+version = "ApROj2YH"

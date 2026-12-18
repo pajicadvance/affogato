@@ -1,13 +1,13 @@
 name = "Penchant"
-filename = "penchant-0.6.2+mc26.3.jar"
+filename = "penchant-0.6.3+mc26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/BTORUTmf/versions/Euul23RR/penchant-0.6.2%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/BTORUTmf/versions/5jdvDqxZ/penchant-0.6.3%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "f958904fb72e3ea426f936af0bd6346dd535b93521233f070cc1582d147c8b592ab1fa5bcd1ca36be7d6dcfddb147674a4858048d30e330d7ebbd100009e72cc"
+hash = "2f60cbe6b9ca9a50064b7fc17f45e7270f40949eda49c4495c0c6ae9888230bb50937d34f313f071f5f89d3c83e01d1ffb1bbd935d7666baa6cd8f51f2b6d0c6"
 
 [update]
 [update.modrinth]
 mod-id = "BTORUTmf"
-version = "Euul23RR"
+version = "5jdvDqxZ"

@@ -1,0 +1,13 @@
+name = "Ping View"
+filename = "pingview-fabric-1.8.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gvl7lVcV/versions/GMy44H4S/pingview-fabric-1.8.jar"
+hash-format = "sha512"
+hash = "c97bffd0d40e3f8dd0f20c3baf965ddfbe998d54031b295f47a6acbc878ca576eeb6abd5f68f6806103fcc69d8e64ec622ab8da666a956859bf2702ecde7062a"
+
+[update]
+[update.modrinth]
+mod-id = "gvl7lVcV"
+version = "GMy44H4S"

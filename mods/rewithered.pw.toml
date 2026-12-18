@@ -1,13 +1,13 @@
 name = "Rewithered"
-filename = "rewithered-fabric-1.0.15+26.3.jar"
+filename = "rewithered-fabric-1.0.15+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/UY95etAw/versions/cmawuNgP/rewithered-fabric-1.0.15%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/UY95etAw/versions/EOddRJnJ/rewithered-fabric-1.0.15%2B26.4.jar"
 hash-format = "sha512"
-hash = "e932406adc8f39444b84daa631cefc3b4f788f604bdc708c974f2d9ee2a2852a7f6580f8c6375861654124742a4a3c7ccbee3904b4ee533e81971732946f0fd2"
+hash = "8ba8e8bfa7143e7e98c0d5fa5f47260c07479a86155d7f3f0975b2793b077dfd08c11579a9aefdce63ce431996dd1637f07323c4ff94fe59a4b86238832b0ab8"
 
 [update]
 [update.modrinth]
 mod-id = "UY95etAw"
-version = "cmawuNgP"
+version = "EOddRJnJ"

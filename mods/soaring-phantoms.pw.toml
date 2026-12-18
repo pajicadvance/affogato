@@ -1,13 +1,13 @@
 name = "Soaring Phantoms"
-filename = "soaring_phantoms-fabric-1.2.9+26.3.jar"
+filename = "soaring_phantoms-fabric-1.2.9+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/d4Rp6J8P/versions/1ldoziSA/soaring_phantoms-fabric-1.2.9%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/d4Rp6J8P/versions/tALiShwa/soaring_phantoms-fabric-1.2.9%2B26.4.jar"
 hash-format = "sha512"
-hash = "da31d92d329e425b7a63e99fdf0c35039d274b6f78f41456527fcd52a07aabc266c0a51f73c8c624df3b54fbfae11ada13603b1e48a441a4e9f08bf835a07704"
+hash = "0acd4de203c507ca8a25089a03f0212759423876e84765db34af53fc4e9e44035be23238fdb5995685f0bb89ca563b05d2d128f61e6b5c7aec0123c46bfd6acb"
 
 [update]
 [update.modrinth]
 mod-id = "d4Rp6J8P"
-version = "1ldoziSA"
+version = "tALiShwa"

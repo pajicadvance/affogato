@@ -7,10 +7,16 @@ disabledEnchantmentsV2 = [
     [ "minecraft:looting", { table = false, loot = false, trade = false } ],
     [ "minecraft:unbreaking", { table = false, loot = false, trade = false } ],
     [ "minecraft:infinity", { table = false, loot = false, trade = false } ],
-	[ "enderscape:bundling", { table = false, loot = false, trade = false } ],
-	[ "enderscape:rebound", { table = false, loot = false, trade = false } ],
-	[ "enderscape:resonance", { table = true, loot = false, trade = true } ],
-    [ "clifftree:incubation_curse", { table = false, loot = false, trade = false } ]
+    [ "enderscape:bundling", { table = false, loot = false, trade = false } ],
+    [ "enderscape:rebound", { table = false, loot = false, trade = false } ],
+    [ "enderscape:resonance", { table = true, loot = false, trade = true } ],
+    [ "clifftree:incubation_curse", { table = false, loot = false, trade = false } ],
+    [ "nova_structures:piercing", { table = false, loot = false, trade = false } ],
+    [ "nova_structures:photosynthesis", { table = false, loot = false, trade = false } ],
+    [ "nova_structures:power", { table = false, loot = false, trade = false } ],
+    [ "nova_structures:traveler", { table = false, loot = false, trade = false } ],
+    [ "nova_structures:multishot", { table = false, loot = false, trade = false } ],
+    [ "nova_structures:wax_wings", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 

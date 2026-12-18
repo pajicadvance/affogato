@@ -1,13 +1,13 @@
 name = "Chalk"
-filename = "chalk-fabric-26.3-2.0.5.jar"
+filename = "chalk-fabric-26.4-2.0.7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YWGP4Y1d/versions/EVd4u4zO/chalk-fabric-26.3-2.0.5.jar"
+url = "https://cdn.modrinth.com/data/YWGP4Y1d/versions/COUAOLpB/chalk-fabric-26.4-2.0.7.jar"
 hash-format = "sha512"
-hash = "7990ed1fc8d31c8cc11208e1041e3785d5430c62c37571e8d9d5795f0df6637f60c2b2bc53d3acc7c2d3b819233cbbdb77a3c0d309b5bcb136e27bd51f46801c"
+hash = "0040cee5c3d1efbb8fbd9e4845119cb766bb85de3655d27f9a164df6c657ab6a4c9f3e52d8822e47dfed361212d524d34845d105aee717518c20227c8f5cb80d"
 
 [update]
 [update.modrinth]
 mod-id = "YWGP4Y1d"
-version = "EVd4u4zO"
+version = "COUAOLpB"

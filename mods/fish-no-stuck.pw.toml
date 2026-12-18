@@ -1,13 +1,13 @@
 name = "Fish No Stuck"
-filename = "fishnostuck-mc26.3-v26.3.2-fabric.jar"
+filename = "fishnostuck-mc26.4-v26.4.0-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/IjXg2Day/versions/4lHP3xzj/fishnostuck-mc26.3-v26.3.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/IjXg2Day/versions/McOnFpGg/fishnostuck-mc26.4-v26.4.0-fabric.jar"
 hash-format = "sha512"
-hash = "9aad7955606d6a3c2b2a9de7ccc2711bd115af247e0f9f2e5dbf1f564a700d76ced222bd0a28e3f713b98d074cdbad728fbede03c62598a0d966c3c1896fd432"
+hash = "7782d39da5a96cfbdc8fa27b2ea28540f3c5d0e06206c0ebf63571ef7d404428ed458f01acb02b1aedecd6e123114548c150c5753c47b976189f49cd2e51411a"
 
 [update]
 [update.modrinth]
 mod-id = "IjXg2Day"
-version = "4lHP3xzj"
+version = "McOnFpGg"

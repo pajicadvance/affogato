@@ -1,13 +1,13 @@
 name = "Enchantment Disabler"
-filename = "enchantmentdisabler-fabric-3.4.11+26.3.jar"
+filename = "enchantmentdisabler-fabric-3.4.11+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Kd03i2oU/versions/1IyZxV0T/enchantmentdisabler-fabric-3.4.11%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/Kd03i2oU/versions/j8XeqpSa/enchantmentdisabler-fabric-3.4.11%2B26.4.jar"
 hash-format = "sha512"
-hash = "c29ec5ea1c8e7100dd1cbe4783ed4625cf3b079f1e28f682ac3f14289ca54bb81bca876f3f147707b1c287dbd7c8e5be644f6adc8cd864ae136e8e02b0206cdf"
+hash = "ec78f8935ca917088a029f92cc8f6bf3043a8c204977b7ceaca6ccf1105908ba20e6c3a3236e9c6c34f6e4e266dd5e85f077f4676bc6885e1ece82af50d852c4"
 
 [update]
 [update.modrinth]
 mod-id = "Kd03i2oU"
-version = "1IyZxV0T"
+version = "j8XeqpSa"

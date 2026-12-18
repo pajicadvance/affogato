@@ -1,13 +1,13 @@
 name = "CreativeCore"
-filename = "CreativeCore_FABRIC_v2.14.25_mc26.3.jar"
+filename = "CreativeCore_FABRIC_v2.14.28_mc26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/pB8O6fTf/CreativeCore_FABRIC_v2.14.25_mc26.3.jar"
+url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/sNncWsDz/CreativeCore_FABRIC_v2.14.28_mc26.4.jar"
 hash-format = "sha512"
-hash = "850a061691e57815ba9ab5df9c6ff2ab2a452496660059fec0c6fdeb10cee18b3fd67b3f7b7c5aea5725db5da1df2df68a0b5d9cc04c0ba251524aabac2f4890"
+hash = "ec3b087144fba73345506c41c746073be1e27f585f30a0150a72b8fc19776a78eab91475457118a78cdc63f23fbb825a5ae0719943d2468f4326fe6a763c8ac2"
 
 [update]
 [update.modrinth]
 mod-id = "OsZiaDHq"
-version = "pB8O6fTf"
+version = "sNncWsDz"

@@ -1,13 +1,13 @@
 name = "Simple Trash Slot"
-filename = "simple_trash_slot-fabric-1.0.6+26.3.jar"
+filename = "simple_trash_slot-fabric-1.0.6+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/aTWVHYFg/versions/NICJCDcW/simple_trash_slot-fabric-1.0.6%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/aTWVHYFg/versions/ueeiR5TN/simple_trash_slot-fabric-1.0.6%2B26.4.jar"
 hash-format = "sha512"
-hash = "8ea73a64229bf45e2d102e57ca8908caaa5190fd1b357937bc32f94211afbff4c664790be4d7d0d038dbf00d05055d2712f464ee5d15647901c081e36f1040bc"
+hash = "34d135c1ae2e9d1970a909411f38f677f61e165399fb3a41256cdd2a16da0b876098a2c7c15eda884736502b04e5266ef3f1560b32aea64be4e48ad4bd1d14b1"
 
 [update]
 [update.modrinth]
 mod-id = "aTWVHYFg"
-version = "NICJCDcW"
+version = "ueeiR5TN"

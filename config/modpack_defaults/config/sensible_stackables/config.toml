@@ -16,6 +16,7 @@ items = [
     [ "#c:music_discs", 64 ],
     [ "#minecraft:beds", 16 ],
     [ "minecraft:snowball", 64 ],
+    [ "minecraft:ice_cube", 64 ],
     [ "minecraft:saddle", 16 ],
     [ "#c:armors/horse", 16 ],
     [ "minecraft:cake", 16 ],

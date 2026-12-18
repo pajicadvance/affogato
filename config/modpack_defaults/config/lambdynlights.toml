@@ -196,10 +196,6 @@ chunk_rebuild_scheduler = "culling"
 			[light_sources.settings.entities.guardvillagers]
 				guard = true
 
-			[light_sources.settings.entities.trailiertales]
-				apparition = true
-				thrown_item = true
-
 			[light_sources.settings.entities.enderscape]
 				rustle = true
 				rubblemite = true
@@ -207,12 +203,6 @@ chunk_rebuild_scheduler = "culling"
 
 			[light_sources.settings.entities.kitchenprojectiles]
 				knife = true
-
-			[light_sources.settings.entities.variantsandventures]
-				gelid = true
-				murk = true
-				verdant = true
-				thicket = true
 
 			[light_sources.settings.entities.rearm]
 				axe = true

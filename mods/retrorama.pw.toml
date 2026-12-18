@@ -1,13 +1,13 @@
 name = "Retrorama"
-filename = "retrorama-fabric-1.0.3+26.1.2.jar"
+filename = "retrorama-fabric-1.1.0+26.4.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/f0thW4rr/versions/xcTZzf1t/retrorama-fabric-1.0.3%2B26.1.2.jar"
+url = "https://cdn.modrinth.com/data/f0thW4rr/versions/LGgiMVhj/retrorama-fabric-1.1.0%2B26.4.1.jar"
 hash-format = "sha512"
-hash = "beb6c222ac7809ee061c3fbb2cbce7647c4c560c7430da356252547d55fc547160b6d9898ea16f5fb26965715a9dc9d7dbf5d5bcba040ba89b72ae6622d04ba1"
+hash = "5d71215a9e219e346cf8026dd644ed8038f2019897531b650d09a652001a6e107fc2e2f15811d5b9820f9d475645e4b65d7d6917adc3bc08b3525cc66c64f739"
 
 [update]
 [update.modrinth]
 mod-id = "f0thW4rr"
-version = "xcTZzf1t"
+version = "LGgiMVhj"

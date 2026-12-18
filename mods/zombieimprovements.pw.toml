@@ -1,13 +1,13 @@
 name = "Zombie Improvements"
-filename = "zombieimprovements-fabric-1.2.3+26.3.jar"
+filename = "zombieimprovements-fabric-1.2.4+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1NeE16sL/versions/I0XuFD3z/zombieimprovements-fabric-1.2.3%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/1NeE16sL/versions/43XommwF/zombieimprovements-fabric-1.2.4%2B26.4.jar"
 hash-format = "sha512"
-hash = "0edd8ddfe1284c362b36346f0b8e133a1a8f72b4caa75f83da993a76e078f8cd90796d4f0e3e22f3def227cc9d17768e22afdce16af1ecce20dc37c949cb3bf0"
+hash = "759d562dbc65235f5722d69e3bbfee431c6411777a8b69e14bce81b1c504aaf37a03483f637729955ddc6f16484b799f2338cabbb7c3ba93955da7af15f1638c"
 
 [update]
 [update.modrinth]
 mod-id = "1NeE16sL"
-version = "I0XuFD3z"
+version = "43XommwF"

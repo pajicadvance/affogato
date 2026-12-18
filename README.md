@@ -1,4 +1,4 @@
-![Banner image](https://raw.githubusercontent.com/pajicadvance/affogato/26.3/images/banner.png)
+![Banner image](https://raw.githubusercontent.com/pajicadvance/affogato/26.4/images/banner.png)
 
 **A vanilla+ survival overhaul: a tougher start, reworked combat, enchanting and smithing, new biomes and a reimagined End, and lots of quality-of-life features. No tech trees, no quest books.**
 
@@ -6,6 +6,6 @@
 
 ### [Info and download on Modrinth](https://modrinth.com/modpack/affogato)
 
-### [Dedicated server installer and usage instructions](https://github.com/pajicadvance/affogato/tree/26.3/server)
+### [Dedicated server installer and usage instructions](https://github.com/pajicadvance/affogato/tree/26.4/server)
 
 ### [Discussion, support and suggestions on Discord](https://discord.gg/5RkzS66zWb)

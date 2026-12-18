@@ -1,7 +1,15 @@
 {
   "disabledVersions": [],
+  "enabledExtras": [
+    "b1.8",
+    "alpha"
+  ],
+  "customTracks": {},
   "matchingMusic": true,
   "exclusiveMusicOnly": true,
   "optionsButton": false,
-  "shuffleOnWorldExit": true
+  "shuffleOnWorldExit": true,
+  "shuffleOnReload": false,
+  "shuffleOnTimer": false,
+  "shuffleMinutes": 10
 }

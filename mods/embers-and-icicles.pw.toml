@@ -1,13 +1,13 @@
 name = "Embers and Icicles"
-filename = "embers_and_icicles-1.1.1+26.3-fabric.jar"
+filename = "embers_and_icicles-1.1.1+26.4-rc-2-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ItRx1oj3/versions/iyaS7YbE/embers_and_icicles-1.1.1%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/ItRx1oj3/versions/3OAHJDwe/embers_and_icicles-1.1.1%2B26.4-rc-2-fabric.jar"
 hash-format = "sha512"
-hash = "a204a3c5eea1544fc174c30e68af0a6dd17cdecf3ca6e3425411d2d00f545b40eec7e78d3079291fd19343773121e0a5db969d5f019df4f9c13f543fad06d4b2"
+hash = "b004b9438ceea825152b1b9e05e95a44385828d45cb23845fcd3015638e589f521e12520b1f7f198cae9be629191209bcffeff3d8654ec42916a4224dfd74af8"
 
 [update]
 [update.modrinth]
 mod-id = "ItRx1oj3"
-version = "iyaS7YbE"
+version = "3OAHJDwe"

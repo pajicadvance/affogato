@@ -1,0 +1,13 @@
+name = "Aurora's Lanterns"
+filename = "auroraslanterns-2.3.0+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xABbFTq3/versions/axQxXcg8/auroraslanterns-2.3.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "cdae093635dd67bcd7c7ef356a4d2ef69876f53973a18a3b9d540a14e9bb93edfcc5230d77c77e24ac1b91aaa4c8510db2c1f9976e20c1560c57d42b1fe714f4"
+
+[update]
+[update.modrinth]
+mod-id = "xABbFTq3"
+version = "axQxXcg8"

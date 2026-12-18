@@ -1,13 +1,13 @@
 name = "Deeper Delvings"
-filename = "deeper_delvings-fabric-2.0.0+26.3.jar"
+filename = "deeper_delvings-fabric-2.0.1+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cVM7fFT3/versions/Xzl0H575/deeper_delvings-fabric-2.0.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/cVM7fFT3/versions/VncCsFoy/deeper_delvings-fabric-2.0.1%2B26.4.jar"
 hash-format = "sha512"
-hash = "61b743cd61697448fd6819e1550bca5b3afc7a00cb002adfe9071cad61a14dda96e0c8cb9110c0521c72e6cf0db9ad9fe62599db20d973622b431f98c7872f12"
+hash = "97e359c5b250c7d4d92a065e35d19afe174ede4cec664d10cefa6f1c6a8c608b64e77d2a1ae845c3ae30d98db71b193812f06309c808f474640e1a94e2293313"
 
 [update]
 [update.modrinth]
 mod-id = "cVM7fFT3"
-version = "Xzl0H575"
+version = "VncCsFoy"
