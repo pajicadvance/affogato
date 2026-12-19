@@ -234,6 +234,11 @@ hash = "1d1221e688e49c36215774d8c5acdfbbe5dd7097f83dd88affb3f7d2931f8ddb"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
+metafile = true
+
+[[files]]
 file = "mods/asphodel-api.pw.toml"
 hash = "4e9c81736bb40dec313151288d521af1ae8a61587afde2bdcbaca7dc57d83069"
 metafile = true
@@ -605,7 +610,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "a649b67bf30199fa1b677c1a9443db5ef2b7fc9e4d4d7f1865ce209f3032556a"
+hash = "420f9d38d4e25970e71a0301560061bf6b58e7c8259bf52b4479d27a3ded30d7"
 metafile = true
 
 [[files]]
