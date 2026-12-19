@@ -1,13 +1,13 @@
 name = "Companion 🐕"
-filename = "Companion-mc26.4-Fabric-26.4.0.jar"
+filename = "Companion-mc26.4-Fabric-26.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4w0EzGRW/versions/EGVMIwoS/Companion-mc26.4-Fabric-26.4.0.jar"
+url = "https://cdn.modrinth.com/data/4w0EzGRW/versions/A07hUD5c/Companion-mc26.4-Fabric-26.4.1.jar"
 hash-format = "sha512"
-hash = "e7bc55099d41116e741abc0ff05db76019520de21ceb38e15ec2483c4b80382ba3e9f80914125bfbea191edc262f2451c8d7361052b99f6c6c1fb2e94e79828a"
+hash = "6c7692095bbd6ccff88b288cc3cd3d8242ddadab2a037c658fe49fb770d363d5b4ec02f83d3b324a72e316d35d2235efc4c2cd5181abfa1905f0ab414d2b96cd"
 
 [update]
 [update.modrinth]
 mod-id = "4w0EzGRW"
-version = "EGVMIwoS"
+version = "A07hUD5c"

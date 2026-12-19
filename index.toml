@@ -202,7 +202,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "fe164bdb9326eb28491c57ca53ff785775527ef3f4cd8ae3b7766fd15fa44bfe"
+hash = "2614bdf0d22dbbb180dbd2f4db3e34853899ad5eac27a718eca321ac175ce648"
 
 [[files]]
 file = "config/simpleupdatechecker_modpack.json"
@@ -315,7 +315,7 @@ metafile = true
 
 [[files]]
 file = "mods/companion.pw.toml"
-hash = "5d40ecdeceae78ef3e9ff4b4abc8b73b47dc46667396772453051f1fc62d4132"
+hash = "6c03f69864bfe650710a8227ced54c3c4d7a10246706441b570ab55819c81fc2"
 metafile = true
 
 [[files]]
@@ -404,8 +404,18 @@ hash = "671004135cbfbb5273e6f619e7586bd2a9f5946f5ffb8fa7b414fca046ff62f1"
 metafile = true
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "ccf2f24d53d8cbf7d13dc619a49e1589f73e340f61ff76c8ab9482064a168db7"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "e0ea022f4821064c5ade34905b55a29c72ab2eba006a7ae2e92d25fe8edb1771"
 metafile = true
 
 [[files]]
@@ -450,7 +460,7 @@ metafile = true
 
 [[files]]
 file = "mods/glitchcore.pw.toml"
-hash = "dcdd46509983fae5d38b51339c81e88c5167d6bd1361ae03b970d003761279fa"
+hash = "27eaf98c2a270a52c1ff5dce9cf4e2fde31e318d8e752916244dd037d00f152b"
 metafile = true
 
 [[files]]
@@ -590,7 +600,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
 metafile = true
 
 [[files]]
@@ -610,7 +620,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "420f9d38d4e25970e71a0301560061bf6b58e7c8259bf52b4479d27a3ded30d7"
+hash = "a9073e0dee662602e5d506ba24509158cd0e29c78edee12915b03d4653fa7f5c"
 metafile = true
 
 [[files]]
@@ -625,7 +635,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-effects.pw.toml"
-hash = "c428099d570224a45b734f27546227102fc43ea41d2c4df6a12d63b2eb63dba6"
+hash = "b3216a790be375d2df005e58878c1f34314f63ff866b23c45af44acf375755d8"
 metafile = true
 
 [[files]]
@@ -866,6 +876,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fancy-crops.pw.toml"
 hash = "43bf7103961332b7032ccb9193aca3874266a0a528830113037a29bcbc697eb9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
 metafile = true
 
 [[files]]

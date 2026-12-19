@@ -1,13 +1,13 @@
 name = "Particle Effects"
-filename = "ParticleEffects-2.0.0+26.4+fabric.jar"
+filename = "ParticleEffects-2.0.1+26.4+fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/PLAGcSFJ/versions/UTadimLh/ParticleEffects-2.0.0%2B26.4%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/PLAGcSFJ/versions/tu66h2VX/ParticleEffects-2.0.1%2B26.4%2Bfabric.jar"
 hash-format = "sha512"
-hash = "7eef02ec3e0ef6e6e5a75726b83bbfd84528558ee455472abf185836563180e66aafb7eda5b5ce9dc490eec37f236f2eb32397b6ed9b839442c364c21cc79789"
+hash = "be3d7bc6530778e355c52ca30ccb7c3d6a85942424b5e08b6351b28c986258c4907aac98dec9bde177e7962c0fd184bbc04d999405e3711c66f61f41e93d3bba"
 
 [update]
 [update.modrinth]
 mod-id = "PLAGcSFJ"
-version = "UTadimLh"
+version = "tu66h2VX"
