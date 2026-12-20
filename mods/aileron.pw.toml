@@ -1,8 +1,8 @@
 name = "Aileron"
-filename = "aileron-1.2.4+26.4.jar"
+filename = "aileron-1.2.5+26.4.jar"
 side = "both"
 
 [download]
-url = "https://github.com/pajicadvance/Aileron/releases/download/1.2.4-26.4/aileron-1.2.4%2B26.4.jar"
+url = "https://github.com/pajicadvance/Aileron/releases/download/1.2.5-26.4/aileron-1.2.5%2B26.4.jar"
 hash-format = "sha256"
-hash = "b58db5fbc7234f048a176d6c4e5d8e8777fb30abb05de6c174612fd6dfc6cd7a"
+hash = "5590c6a0a70faa797531af1c3bca808f893766c93d392ba88e70490b07b16412"

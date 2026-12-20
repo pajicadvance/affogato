@@ -1,13 +1,13 @@
 name = "MezzConfig"
-filename = "mezz_config-26.4-fabric-0.7.5.jar"
+filename = "mezz_config-26.4.1-fabric-0.7.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/eIOqHf2u/mezz_config-26.4-fabric-0.7.5.jar"
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/KqcEYBc0/mezz_config-26.4.1-fabric-0.7.6.jar"
 hash-format = "sha512"
-hash = "f2e35cb5a19f13669084c32fe963f33f227f0a9a3274cd4c790288add38a7158a14becd25965010f8cad2a03ad308b257d0e0214639df1df31e0f2f4f4a919c9"
+hash = "9d6cb5097bddbc1c3e42ffd252fdffb27a0e7ecbfac5dca84c8be9cc606eed937ed6ceafef8af27db702afc8b0384c0ba91a22b34a3db59af89589f3e2874fa1"
 
 [update]
 [update.modrinth]
 mod-id = "7tEfOcA7"
-version = "eIOqHf2u"
+version = "KqcEYBc0"

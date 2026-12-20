@@ -18,11 +18,11 @@ hash = "bf5eddaa01f794f17490c926861f108f6ce7c98b9b68652b4df228b0cc2a86b1"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/client_config.toml"
-hash = "06f82c488a6b65a5e78248bc1809c291898ffa39bf4c3cb035d15ba19fae58f0"
+hash = "290d342d459a1e52fe84f8f6e6bad11bd3386be2acbf9d0ac4f20ccdb39b1a4d"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "9401d5876898ac14cb3c81d8c6326381dcce39151ffe3ee0c1a2a09ce5f5e528"
+hash = "1da305f91eb252be1818e79fd22b25854159290d017cbdd5cbd348de742bc215"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -202,7 +202,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "2614bdf0d22dbbb180dbd2f4db3e34853899ad5eac27a718eca321ac175ce648"
+hash = "d101629ba2cc89b2374386b07dc58af1def2c1c8d567d86f77f3b966b12154a0"
 
 [[files]]
 file = "config/simpleupdatechecker_modpack.json"
@@ -220,12 +220,12 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "a8afed23d8bda21409a67f57ed73ba048510b8410f0bba9f86cd7f5544ded9f9"
+hash = "c5b231e26eee3ee767a60ff97786efd23961488de82226d1bf7e946830aef5c9"
 metafile = true
 
 [[files]]
 file = "mods/aileron.pw.toml"
-hash = "b6bb5e69c9fe60ced5163e6e9dc75bb1e60cd65eb4e6448ec6509005530060ec"
+hash = "b5e26fe21569ac542a648920a5b7e4095d8998a21a039bf226386a927fd233fd"
 metafile = true
 
 [[files]]
@@ -266,6 +266,11 @@ metafile = true
 [[files]]
 file = "mods/better-climbing.pw.toml"
 hash = "99019a995c1d5c61b039b0e5a04b1f6de1b38d8b1d0ac8b006f0195d37495b4b"
+metafile = true
+
+[[files]]
+file = "mods/big-brain.pw.toml"
+hash = "edb240c74b56422236d766bac30a9d0a78e209b47d98ffc297b3fddba05dc06a"
 metafile = true
 
 [[files]]
@@ -450,7 +455,7 @@ metafile = true
 
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
-hash = "1b77980b532af0cb39a382ec796488d03e46d83b80e658c505f574f23d3e3a54"
+hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
 metafile = true
 
 [[files]]
@@ -466,6 +471,11 @@ metafile = true
 [[files]]
 file = "mods/golden-potions.pw.toml"
 hash = "a7100fcb4ede4ab7db7698b585ca5fe4f08789cb16dd4ac6817c517640dae2e3"
+metafile = true
+
+[[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "bcfb3a8b3a8ea057f42fd9e0531e6599a6411d73ae1971d0b63a500420f318c2"
 metafile = true
 
 [[files]]
@@ -514,18 +524,8 @@ hash = "d298cafe9943ca73b9675c7b9639b26052d7521e4088c97c951c1b25d41b5d01"
 metafile = true
 
 [[files]]
-file = "mods/ixeris.pw.toml"
-hash = "3fc80a107b696d4fdf4d9a98ac9ccb80484e6c893031d98fda80884925217ab1"
-metafile = true
-
-[[files]]
-file = "mods/jasione.pw.toml"
-hash = "3eb77f14ac9ef4353c40c397d49ad1540fa67c3ab994ce5b751a6cc3c1145212"
-metafile = true
-
-[[files]]
 file = "mods/jei.pw.toml"
-hash = "9d2eb0bd16dd4b8fb89b4e3f0c57a4b6d88ec22068ee3140177258bdb92fef94"
+hash = "3fdf765355d06d613ef3738bd7b9646442153d959525b11558e62f0e6483cd52"
 metafile = true
 
 [[files]]
@@ -575,12 +575,12 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "1485cf6261ca174a18cee13f49ef1ba4ded572e289f820292a72944ca7347ac2"
+hash = "d691ecb683a75cc5d023c6826fee363ade32e39e236fdd130e9db909db4d2b76"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfiggui.pw.toml"
-hash = "81ff17e3775d86a04ad5cc020569d972ad28c313e1175aebcbe4cb0b5a7f1d8f"
+hash = "1a651a538b1729e70be549e2cd344867be886df66ec8fbc8479742d9b9e7f6d5"
 metafile = true
 
 [[files]]
@@ -610,7 +610,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "e7392bff3417be36569cb4d486b8e362273c6323f55d6194122ccf55c6b9c0d3"
+hash = "e758665efaad4071fdc94759d6da618ff0cabb5db2440c12d3f86f0e4d23ce8f"
 metafile = true
 
 [[files]]
@@ -715,7 +715,7 @@ metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "65889a21a4bfb79c4c0a98f442477b9f27f8b8069adc751d3c2e1edddc0ff813"
+hash = "4f68ffe18021bec6fb5d699240b43b2eec3e0cc369f36c25a1bc725bb88adccb"
 metafile = true
 
 [[files]]
@@ -770,7 +770,7 @@ metafile = true
 
 [[files]]
 file = "mods/snow.pw.toml"
-hash = "6a1610ad2ac22994f7a9d4dda7847ba3aeb3f3756dad68cdf43968724a08d9f7"
+hash = "7a9202ef928e7f7450cf4226ceb5afd9cc43eadba7b0487f6f7671d324701b3c"
 metafile = true
 
 [[files]]
@@ -800,7 +800,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "f9030ea3c3075d6eb6d236d62d4944bceeaa313917f12176adc1e850097bf127"
+hash = "7aa018a5af2243bb7f491b4afdcfbd627204633a990a703361d4f213f6a1ef1f"
 metafile = true
 
 [[files]]
@@ -850,7 +850,7 @@ metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "41029187adcc736afe6e6cd9d9361ba41d6f3b616e4e1cf2e6d933b24be81964"
+hash = "d1d787f26a73db4145bd50877d364fd82023f7cef793361e9a7e6ce8d28f6e2a"
 metafile = true
 
 [[files]]
@@ -884,8 +884,18 @@ hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
 metafile = true
 
 [[files]]
+file = "resourcepacks/freshly-modded.pw.toml"
+hash = "8dc0f40a89680eb8be2e5521c787d008706a574e508ca60e3562e0857405bcc4"
+metafile = true
+
+[[files]]
 file = "resourcepacks/mod-descriptions.pw.toml"
 hash = "b53395f427a4b5f5719041db2d35cbd2052930e67801228b0c95ff69f70136f3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/semos-animations-lib.pw.toml"
+hash = "3bd79a2e8fb89d9d094ea8c53ca657193d6a18f5173f7efdb69c8de79e053057"
 metafile = true
 
 [[files]]

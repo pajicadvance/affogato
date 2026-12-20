@@ -1,5 +1,5 @@
 # Don't change this! Version used to track needed updates.
-version = 1
+version = 2
 preset = "AFFOGATO"
 
 [packs]
@@ -161,10 +161,14 @@ frostWalkerEarlyTrigger = true
 ironMinesObsidian = true
 moreStoneTypesInStoneCraftingRecipes = true
 noVillagerRerolling = true
-suppressWorldgenReadWarning = true
 guidanceAdvancements = true
 smoothOldMinecarts = true
 rightClickHarvest = true
+
+[performance]
+fastEntityCollisions = true
+avoidChunkGenerationWaits = true
+suppressWorldgenReadWarning = true
 
 [debug]
 exportJsonPatches = false

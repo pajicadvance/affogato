@@ -6,6 +6,7 @@ disableLBGLayers = true
 deleteModdedSplashTexts = true
 delightMapBlockLightTintFix = true
 delightMapLightFalloffFix = true
+freshlyModdedGuardHatFix = true
 suppressSwapchainOutOfDateWarning = true
 jeiMissingRecipes = true
 langOverrides = true

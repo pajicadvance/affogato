@@ -13,10 +13,10 @@ Mods marked with ☕ are made by me.
 - **Learn as you play** - new and reworked advancements point out what's different from vanilla and teach you the pack's mechanics as you progress
 - **A new early game** - no wooden or stone tools; start with flint tools, and you'll need an axe to get wood from logs
 - **No more farming XP and loot** - mobs, fishing and trading give no XP and resource farms stop working, but XP from mining ore, smelting ore and XP bottles is greatly increased, and mobs drop more loot when you fight them
-- **Loot tied to exploration** - rare enchantments come from specific places (trial vaults, elder guardians, igloos, desert pyramids), and Totems of Undying are found in chests
+- **Loot tied to exploration** - rare enchantments come from specific places, and Totems of Undying are found in chests
 - **Food matters** - eating takes longer and stops when taking damage from most sources, healing is slower, and hunger is rebalanced
-- **Fair challenge** - no Night Vision potions in survival, reworked ancient debris generation, and no rerolling villager trades by breaking workstations
-- **No coordinates** - player coordinates and position are fully disabled, so you find your way with maps, landmarks and banner waypoints
+- **Fair challenge** - no Night Vision potions in survival, reworked ancient debris generation, no rerolling villager trades by breaking workstations, and no stealing from villagers
+- **No coordinates** - player coordinates and position are fully disabled, so you find your way with maps, landmarks and waypoints
 - **Reworked enchanting** - Penchant upgrades are paid for at the enchanting table, and weapons and armor level up by fighting hostile mobs
 - **Pack extras** - new recipes, custom wandering trader trades, and shader presets you can switch in the video settings
 
@@ -30,7 +30,8 @@ Mods marked with ☕ are made by me.
 - [**ReArm**](https://modrinth.com/mod/rearm) ☕ - new combat mechanics with rebalanced weapons, armor and shields
 - [**Simple Mob Buff System**](https://modrinth.com/mod/smbs) ☕ - mobs occasionally spawn stronger and drop better loot
 - [**Zombie Improvements**](https://modrinth.com/mod/zombieimprovements) ☕, [**Soaring Phantoms**](https://modrinth.com/mod/soaring-phantoms) ☕, [**Rewithered**](https://modrinth.com/mod/rewithered) ☕, [**Depillage**](https://modrinth.com/mod/depillage) ☕ - smarter, fairer and more interesting threats
-- [**Thief**](https://modrinth.com/mod/thief) - villagers remember when they catch you stealing, and iron golems will come after you
+- [**Big Brain**](https://modrinth.com/mod/big-brain) - smarter AI for both hostile and passive mobs
+- [**Guard Villagers**](https://modrinth.com/mod/guard-villagers) + [**Thief**](https://modrinth.com/mod/thief) - villagers remember when they catch you stealing, and guards and iron golems will come after you
 
 ### 🛠️ Progression and gear
 - [**Simple Smithing Overhaul**](https://modrinth.com/mod/simple-smithing-overhaul) ☕ - reworked smithing, repair and upgrades
@@ -58,6 +59,7 @@ Mods marked with ☕ are made by me.
 
 ### ✨ Atmosphere
 - Curated shader presets for [**Complementary Reimagined**](https://modrinth.com/shader/complementary-reimagined), with fog and brightness tuned per dimension when shaders are off
+- [**Hold My Items**](https://modrinth.com/mod/hold-my-items) + [**Fresh Animations**](https://modrinth.com/resourcepack/fresh-animations) - livelier first-person item animations and mob animations
 - [**Simple Music Control**](https://modrinth.com/mod/simple-music-control) ☕ - more music and fewer long silences
 
 ### 🚀 Performance
