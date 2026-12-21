@@ -45,6 +45,11 @@
 			"-depends": {
 				"minecraft": ""
 			}
+		},
+		"cratedelight": {
+			"-depends": {
+				"minecraft": ""
+			}
 		}
 	}
 }

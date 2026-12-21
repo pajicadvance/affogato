@@ -10,7 +10,7 @@ hash = "c28569074f6b6798392c19c8272a9d42874f6f79d273de5106cdea23a25d4316"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "978cd1c6a8620092dfe5086237e318047c2609a82a6189724edafdff43cba0af"
+hash = "314e8527f743be124d84a11199d82c08762014e1c961c69d2d2e83a20b9811bc"
 
 [[files]]
 file = "config/iris_shader_folder.properties"
@@ -51,6 +51,10 @@ hash = "d275c614ddabd9238014fb82eaea59c98ac61b4b2c268cd1aced0d06b3953a2f"
 [[files]]
 file = "config/modpack_defaults/config/forgeconfigapiport.toml"
 hash = "8ef1d281d0f7633c48d25770080553194a80939a6983111d431177b6dd608fbd"
+
+[[files]]
+file = "config/modpack_defaults/config/guardvillagers/config.toml"
+hash = "c51dbbbb87483754c4581ddb43261f56b94d33c30cddd0588b82958a1e270c94"
 
 [[files]]
 file = "config/modpack_defaults/config/inline_tooltips.toml"
@@ -274,6 +278,11 @@ hash = "edb240c74b56422236d766bac30a9d0a78e209b47d98ffc297b3fddba05dc06a"
 metafile = true
 
 [[files]]
+file = "mods/boat-item-view.pw.toml"
+hash = "38e493ceed96e28c9c2bcccadd209f5c00ddfe5cd1842d3337789a5addc3d950"
+metafile = true
+
+[[files]]
 file = "mods/bridging-mod.pw.toml"
 hash = "2f63926df27d823d3fa13335ea5828753782ffea85f1da51a68934e9ee341cc7"
 metafile = true
@@ -339,6 +348,11 @@ hash = "8ac7b2815f28ad02d39dd41c0e93a1664e883ecbd6dc959f4b1e20fc12be0c83"
 metafile = true
 
 [[files]]
+file = "mods/crate-delight.pw.toml"
+hash = "21302564b02b8c04116a1b5f5a06e483e88f5c84453697435a3fedc23bfe723b"
+metafile = true
+
+[[files]]
 file = "mods/crawl.pw.toml"
 hash = "3a965d529aa4407827c5f160cc19b7fb210b4a332665635848b64fc7d51cad1e"
 metafile = true
@@ -355,7 +369,7 @@ metafile = true
 
 [[files]]
 file = "mods/debugify.pw.toml"
-hash = "19234788031032cee21c300ff840c07e47f0c05f872ac2b923820a5fac2066f0"
+hash = "361d884a5475e301ee6606f56861fc7da16e581747ec63513a8525eead41ac31"
 metafile = true
 
 [[files]]
@@ -410,7 +424,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "0321700cec783a0f62ed372e784061fd47b9238f3db64d6b07112844bec8f2f0"
+hash = "2aa3a00ed83be7b3de8043934adb9c7d98cd9cf73c0951571cb18e821e72afbd"
 metafile = true
 
 [[files]]
@@ -420,7 +434,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "9f834f5c992aab6addba1b554a63c4e0b974de44cb92526ee84aea18142eef00"
+hash = "34e21f597144d87ccf7b8bd066e25a9ef1a33a98fd59cba0a7bb859bb9fd20e0"
 metafile = true
 
 [[files]]
@@ -475,7 +489,7 @@ metafile = true
 
 [[files]]
 file = "mods/guard-villagers.pw.toml"
-hash = "bcfb3a8b3a8ea057f42fd9e0531e6599a6411d73ae1971d0b63a500420f318c2"
+hash = "cc6509ec9fa573e0285acda6964c62653746cf875fdd40d08c7d84a1e6ef1382"
 metafile = true
 
 [[files]]
@@ -620,7 +634,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "a9073e0dee662602e5d506ba24509158cd0e29c78edee12915b03d4653fa7f5c"
+hash = "d541931b371f4f668cc084c628e7777b21f183be30021d116de8f61a1fcc8f51"
 metafile = true
 
 [[files]]

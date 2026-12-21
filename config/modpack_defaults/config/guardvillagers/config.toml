@@ -1,0 +1,104 @@
+# Don't change this! Version used to track needed updates.
+version = 0
+
+[raidsAndIllagers]
+raidersAttackAnimals = true
+witchesAttackVillagers = true
+illagersRunFromPolarBears = true
+
+[mobAi]
+guardsAttackAllMobs = true
+allMobsAttackGuards = false
+mobBlacklist = [
+    "minecraft:villager",
+    "minecraft:iron_golem",
+    "minecraft:wandering_trader",
+    "guardvillagers:guard",
+    "minecraft:creeper",
+    "minecraft:enderman"
+]
+mobWhitelist = [  ]
+
+[villagers]
+healingProfessions = [
+    "minecraft:cleric"
+]
+golemRepairProfessions = [
+    "minecraft:armorer",
+    "minecraft:weaponsmith"
+]
+guardRepairProfessions = [
+    "minecraft:weaponsmith",
+    "minecraft:armorer",
+    "minecraft:toolsmith"
+]
+maxClericHeals = 3
+maxGolemRepairs = 3
+maxGuardEquipmentRepairs = 3
+smithsRepairGuardEquipment = true
+convertRequiresHeroOfTheVillage = false
+smithsRepairGolems = true
+clericsHeal = true
+villagersRunFromPolarBears = true
+convertibleProfessions = [
+    "minecraft:nitwit",
+    "minecraft:none"
+]
+conversionReputationBonus = 15
+
+[village]
+hostileReputationThreshold = -100
+golemsFloatOnWater = false
+
+[guards]
+sinkToFightUnderwater = true
+protectWhenTargeted = [
+    "minecraft:villager",
+    "guardvillagers:guard",
+    "minecraft:iron_golem"
+]
+protectWhenHurt = [
+    "minecraft:villager",
+    "guardvillagers:guard",
+    "minecraft:iron_golem"
+]
+crossbowAttackRadius = 8.0
+guardSpawningStructurePieces = [
+    [ "minecraft:village/common/iron_golem", 6 ],
+    [ "nova_structures:tavern/tavern_quest_villager_acacia", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_birch", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_cherry", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_dappled", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_desert", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_jungle", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_mangrove", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_oak", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_snowy", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_spruce", 3 ],
+    [ "nova_structures:tavern/tavern_quest_villager_swamp", 3 ]
+]
+convertToZombieVillagers = true
+bellsToggleFollowing = true
+equipmentDropChance = 1.0
+runFromPolarBears = false
+openDoors = true
+alwaysRaiseShield = false
+equipmentDamageChance = 1.0
+teleportToOwner = true
+formPhalanx = true
+friendlyFireCheckValue = -0.9
+avoidFriendlyFire = true
+villagerHelpRange = 50.0
+healthRegenerated = 1.0
+arrowsHurtFriendlies = true
+inventoryAccess = "HERO_OR_REPUTATION"
+inventoryReputationRequirement = 15
+patrolRequiresHeroOfTheVillage = false
+followRequiresHeroOfTheVillage = true
+patrolVillages = false
+patrolAroundWorkstations = true
+
+[guardAttributes]
+health = 20.0
+speed = 0.5
+followRange = 20.0

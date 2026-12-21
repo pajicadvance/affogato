@@ -1,8 +1,8 @@
 name = "Guard Villagers"
-filename = "guardvillagers-6.0.0.jar"
+filename = "guardvillagers-6.0.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/pajicadvance/guardvillagers-fabric/releases/download/6.0.0-26.4/guardvillagers-6.0.0.jar"
+url = "https://github.com/pajicadvance/guardvillagers-fabric/releases/download/6.0.1-26.4/guardvillagers-6.0.1.jar"
 hash-format = "sha256"
-hash = "d77e30e75fa236ba66285a90c824e5ce49f11ecf42ce219b2c40f7f71dec324d"
+hash = "63b0232df7c3e577cb807371f123d4ee10f07b72ddaa89c7cbb742665efe4cb3"
