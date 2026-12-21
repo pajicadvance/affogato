@@ -22,7 +22,7 @@ hash = "4b60b3d12e09a10c744ec63184abae16dddd9fd425b98b77534cfd4860986b2a"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "431c0bd05248f2cfd378e62614052c7cd573589a59b8cb3b4e9df17998c6ac73"
+hash = "2926672562d6c2395e6a1d0bfe8f4e31b0eca80af10e6219e1bafd961fdd2b08"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -224,7 +224,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "c70854b58013f7df587d4f5d115e0afbbcae55af8b9b4ba11f9b1250fead26e2"
+hash = "643d32ca1cef7febc6dfa013f7d45e442199460d8e116b3e1193a13a3a08217d"
 metafile = true
 
 [[files]]
@@ -264,7 +264,7 @@ metafile = true
 
 [[files]]
 file = "mods/bannerpoint.pw.toml"
-hash = "fcd48a5059ff8a40afbe24a00efdcf83f9dccf101973db62bf80b9313ed67211"
+hash = "0bfe68d2c66a39e62dd3c213fc3ee78196ea72ac792f337afb5aaf1efcf02a54"
 metafile = true
 
 [[files]]
@@ -294,7 +294,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "09e14e0a26945c1da65cdc6be13cdc2d634ff8a68afcf2339279e347be267072"
+hash = "b009e5613acf8752666186b5fab5b85666eac76430750cb944f576e5159f37b5"
 metafile = true
 
 [[files]]
@@ -374,7 +374,7 @@ metafile = true
 
 [[files]]
 file = "mods/deeper-delvings.pw.toml"
-hash = "61b465d76dd71663371332bade606d7f6c90628bb50eefa395a2ac4a907e3074"
+hash = "5aadbf0fcbbb720101998a3a3806b713c1f0f37065dafa03116a4e98e2a5f7be"
 metafile = true
 
 [[files]]

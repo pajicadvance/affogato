@@ -7,6 +7,7 @@ earlyGameExtension = true
 recipeAdditions = true
 antiFarmPack = true
 villagerTradeRebalance = true
+structureShulkerBoxReplacement = true
 
 [exhaustionValues]
 attack = 0.5
