@@ -224,7 +224,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "643d32ca1cef7febc6dfa013f7d45e442199460d8e116b3e1193a13a3a08217d"
+hash = "f8048397fbeae39e6b79dcf44f07e1bd3668e98b6aeeaf1b3451af836d6116c0"
 metafile = true
 
 [[files]]
