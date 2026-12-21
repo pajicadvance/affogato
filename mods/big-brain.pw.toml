@@ -1,8 +1,8 @@
 name = "Big Brain"
-filename = "bigbrain-4.0.0.jar"
+filename = "bigbrain-4.0.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/pajicadvance/big-brain-fabric/releases/download/4.0.0-26.4/bigbrain-4.0.0.jar"
+url = "https://github.com/pajicadvance/big-brain-fabric/releases/download/4.0.1-26.4/bigbrain-4.0.1.jar"
 hash-format = "sha256"
-hash = "8cf24d4a9782f74cb40dd6f38fa2e7d95d6d951aeeddb1054e3ff6142d43139f"
+hash = "ec93492eba5a80ad86b61a856c9959805fdf536775c99889da4df667362677ef"

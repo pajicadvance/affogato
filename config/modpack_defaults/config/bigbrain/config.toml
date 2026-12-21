@@ -1,0 +1,99 @@
+# Don't change this! Version used to track needed updates.
+version = 0
+
+[allMobs]
+meleeFix = true
+blindnessRange = 0.1
+mobsAttackAllVillagers = false
+villagerAttackBlacklist = [  ]
+openFenceGates = true
+fenceGateBlacklist = [
+    "minecraft:husk",
+    "minecraft:zombie",
+    "minecraft:vindicator",
+    "minecraft:drowned"
+]
+newBowAi = true
+bowCloseRangeRapidFire = false
+newBowAiBlacklist = [  ]
+jumpAi = true
+jumpOnlyIfTargeting = false
+jumpWhitelist = [
+    "guardvillagers:guard"
+]
+jumpBlacklist = [
+    "minecraft:villager"
+]
+babyNerf = true
+babyNerfExemptions = [
+    "minecraft:villager",
+    "minecraft:horse",
+    "minecraft:donkey",
+    "minecraft:bee",
+    "minecraft:mule",
+    "minecraft:cow",
+    "minecraft:goat",
+    "minecraft:mooshroom",
+    "minecraft:sheep",
+    "minecraft:pig",
+    "minecraft:chicken",
+    "minecraft:wolf",
+    "minecraft:cat",
+    "minecraft:ocelot",
+    "minecraft:axolotl",
+    "minecraft:llama",
+    "minecraft:rabbit",
+    "minecraft:turtle",
+    "minecraft:strider",
+    "minecraft:armadillo",
+    "minecraft:camel",
+    "minecraft:squid"
+]
+
+[husks]
+burrowing = false
+burrowSpeed = 1.8
+
+[pillagers]
+runWhileReloading = true
+approachWithMultishot = true
+patrolLeaderSpyglassChance = 0.5
+
+[animals]
+alertKinWhenHurt = true
+seekShelter = true
+shelterWhitelist = [
+    "minecraft:cow",
+    "minecraft:pig",
+    "minecraft:sheep",
+    "minecraft:chicken",
+    "minecraft:llama",
+    "minecraft:mooshroom",
+    "minecraft:cat"
+]
+nightShelterBlacklist = [
+    "minecraft:cat"
+]
+rainShelterBlacklist = [  ]
+
+[animals.pigs]
+minExtraPiglets = 1
+maxExtraPiglets = 4
+
+[animals.armadillos]
+shellArmor = true
+
+[animals.polarBears]
+attackFish = true
+
+[animals.ocelots]
+attackCreepers = true
+attackParrots = true
+attackPhantoms = true
+
+[animals.sheep]
+fleeWolves = true
+
+[snowGolems]
+snowballsFreeze = true
+snowballFreezingTime = 100

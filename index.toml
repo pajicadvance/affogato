@@ -29,6 +29,10 @@ file = "config/modpack_defaults/config/aileron/config.toml"
 hash = "f1fa753da1ce95d6977e5141b1c7382e170d3c22a5910a99c3e88cc75f0957b1"
 
 [[files]]
+file = "config/modpack_defaults/config/bigbrain/config.toml"
+hash = "374ff56008b5037b1619acdcd3111d2eccc1c5eefa2efeced916739f692a6612"
+
+[[files]]
 file = "config/modpack_defaults/config/bridgingmod.json"
 hash = "bc8a5b5546e600c506f20b0470181912dbe54661bd3f379c350fe72fea5b4bfb"
 
@@ -244,7 +248,7 @@ metafile = true
 
 [[files]]
 file = "mods/asphodel-api.pw.toml"
-hash = "4e9c81736bb40dec313151288d521af1ae8a61587afde2bdcbaca7dc57d83069"
+hash = "46ff9b26b537bb6694a06bb2c4fa71c42a9ff48306b390853e2d2e225f902dce"
 metafile = true
 
 [[files]]
@@ -274,7 +278,7 @@ metafile = true
 
 [[files]]
 file = "mods/big-brain.pw.toml"
-hash = "edb240c74b56422236d766bac30a9d0a78e209b47d98ffc297b3fddba05dc06a"
+hash = "563474ec97070c7d6afe181ac7c203ec0e3ece06b3ce139e3858200f4f4394e0"
 metafile = true
 
 [[files]]
