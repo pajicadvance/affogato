@@ -18,11 +18,11 @@ hash = "bf5eddaa01f794f17490c926861f108f6ce7c98b9b68652b4df228b0cc2a86b1"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/client_config.toml"
-hash = "290d342d459a1e52fe84f8f6e6bad11bd3386be2acbf9d0ac4f20ccdb39b1a4d"
+hash = "4b60b3d12e09a10c744ec63184abae16dddd9fd425b98b77534cfd4860986b2a"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "1da305f91eb252be1818e79fd22b25854159290d017cbdd5cbd348de742bc215"
+hash = "431c0bd05248f2cfd378e62614052c7cd573589a59b8cb3b4e9df17998c6ac73"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -220,7 +220,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "c5b231e26eee3ee767a60ff97786efd23961488de82226d1bf7e946830aef5c9"
+hash = "c70854b58013f7df587d4f5d115e0afbbcae55af8b9b4ba11f9b1250fead26e2"
 metafile = true
 
 [[files]]
@@ -410,7 +410,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "ccf2f24d53d8cbf7d13dc619a49e1589f73e340f61ff76c8ab9482064a168db7"
+hash = "0321700cec783a0f62ed372e784061fd47b9238f3db64d6b07112844bec8f2f0"
 metafile = true
 
 [[files]]
@@ -420,7 +420,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "e0ea022f4821064c5ade34905b55a29c72ab2eba006a7ae2e92d25fe8edb1771"
+hash = "9f834f5c992aab6addba1b554a63c4e0b974de44cb92526ee84aea18142eef00"
 metafile = true
 
 [[files]]

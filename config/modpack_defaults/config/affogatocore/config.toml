@@ -6,7 +6,7 @@ preset = "AFFOGATO"
 earlyGameExtension = true
 recipeAdditions = true
 antiFarmPack = true
-customWanderingTraderTrades = true
+villagerTradeRebalance = true
 
 [exhaustionValues]
 attack = 0.5
@@ -164,6 +164,14 @@ noVillagerRerolling = true
 guidanceAdvancements = true
 smoothOldMinecarts = true
 rightClickHarvest = true
+villagerWeddingRings = true
+weddingRingReputation = 20
+weddingRingReputationReward = 5
+villagerTwinChance = 0.2
+villagerTripletChance = 0.05
+enchantedTradeCostMultiplier = 3.0
+gearTradeCostMultiplier = 2.0
+produceTradeCostMultiplier = 2.0
 
 [performance]
 fastEntityCollisions = true

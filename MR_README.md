@@ -18,7 +18,7 @@ Mods marked with ☕ are made by me.
 - **Fair challenge** - no Night Vision potions in survival, reworked ancient debris generation, no rerolling villager trades by breaking workstations, and no stealing from villagers
 - **No coordinates** - player coordinates and position are fully disabled, so you find your way with maps, landmarks and waypoints
 - **Reworked enchanting** - Penchant upgrades are paid for at the enchanting table, and weapons and armor level up by fighting hostile mobs
-- **Pack extras** - new recipes, custom wandering trader trades, and shader presets you can switch in the video settings
+- **Pack extras** - new recipes and shader presets you can switch in the video settings
 
 ### 🌍 A world worth exploring
 - [**CliffTree**](https://modrinth.com/mod/clifftree) + [**ButterBee**](https://modrinth.com/mod/butterbee) - vanilla-styled worldgen overhaul with new biomes, populated by new animal variants

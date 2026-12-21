@@ -10,3 +10,4 @@ freshlyModdedGuardHatFix = true
 suppressSwapchainOutOfDateWarning = true
 jeiMissingRecipes = true
 langOverrides = true
+holdMyItemsStabAnimations = true
