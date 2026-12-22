@@ -1,0 +1,13 @@
+name = "Explosive Enhancement"
+filename = "explosive-enhancement-1.4.2-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OSQ8mw2r/versions/Dpuz2Ntg/explosive-enhancement-1.4.2-26.4.jar"
+hash-format = "sha512"
+hash = "cc831b3cba97b70a3a7f0b1089e3956e2825066b84935e026d8b3e4ac3eeea0229dda6f06149e6df521bc763d317012afba4179079c95fbe9c85729b2ad9ed5e"
+
+[update]
+[update.modrinth]
+mod-id = "OSQ8mw2r"
+version = "Dpuz2Ntg"

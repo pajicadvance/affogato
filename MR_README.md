@@ -60,6 +60,7 @@ Mods marked with ☕ are made by me.
 ### ✨ Atmosphere
 - Curated shader presets for [**Complementary Reimagined**](https://modrinth.com/shader/complementary-reimagined), with fog and brightness tuned per dimension when shaders are off
 - [**Hold My Items**](https://modrinth.com/mod/hold-my-items) + [**Fresh Animations**](https://modrinth.com/resourcepack/fresh-animations) - livelier first-person item animations and mob animations
+- [**Sound Physics Remastered**](https://modrinth.com/mod/sound-physics-remastered) + [**Presence Footsteps**](https://modrinth.com/mod/presence-footsteps) - realistic sound effects and improved footstep sounds
 - [**Simple Music Control**](https://modrinth.com/mod/simple-music-control) ☕ - more music and fewer long silences
 
 ### 🚀 Performance

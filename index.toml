@@ -121,6 +121,10 @@ file = "config/modpack_defaults/config/penchant/server.toml"
 hash = "a800b4e6bcd3af20fac74c08b2ac635dcf288f24d8e65fae1cb8be088760418c"
 
 [[files]]
+file = "config/modpack_defaults/config/presencefootsteps/userconfig.json"
+hash = "d3569fa245242b40ce55c59c4e7b854c69b7387b48ee1738de53a3d9ac234495"
+
+[[files]]
 file = "config/modpack_defaults/config/rearm/config.toml"
 hash = "ea131e0f9e457a7ec2a24ee52ec3532e0f97162dff7539aa344e2e451771fb91"
 
@@ -175,6 +179,10 @@ hash = "6f5874d0ce12c54f8c4709c959c4e3a3a934152a3e835fb4a8af03ca181e7890"
 [[files]]
 file = "config/modpack_defaults/config/sodium-options.json"
 hash = "9c1dbe2dd3660d2c85ce31c2615ce45dda09633548f7bfedf1f3788f7fbcb2e8"
+
+[[files]]
+file = "config/modpack_defaults/config/sound_physics_remastered/soundphysics.properties"
+hash = "7c1c377a1a819cb008cadf98622db552affe016afa074641d42ec3ce5796f3b7"
 
 [[files]]
 file = "config/modpack_defaults/config/tiered_backpacks/config.toml"
@@ -447,6 +455,11 @@ hash = "15be6cbb15df3c932e8fa5dff026b10f8e09a4dc994cd9724ee62a295f64afb1"
 metafile = true
 
 [[files]]
+file = "mods/explosive-enhancement.pw.toml"
+hash = "cef07028f7378d335d11f9c3bb6689b9590d10b138f1f0a1aed0dc064160d51d"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
 metafile = true
@@ -582,6 +595,11 @@ hash = "1c569c063a2fe05672e6df4253a2c54d8a7396e812c173dcb642dd6617a0d9da"
 metafile = true
 
 [[files]]
+file = "mods/map-distance-fix.pw.toml"
+hash = "6cdab1a359e3d6a9c1ce1ef1bf2830dea3c8d4be3adb99816c4560044412cae5"
+metafile = true
+
+[[files]]
 file = "mods/mapstitch.pw.toml"
 hash = "eaaadfc40d6db970b24ce8368a0acd87631dc5101658e3670985ca2ad18993d8"
 metafile = true
@@ -674,6 +692,11 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "3d675591685c441c394b93e86b5bd2156754db19c908bbd67139bf6d18685257"
 metafile = true
 
 [[files]]
@@ -804,6 +827,11 @@ metafile = true
 [[files]]
 file = "mods/sooty-chimneys.pw.toml"
 hash = "3826462e6a979bdc6d00b2026e268a745c2de1d4b73e678ff4708a9ffe4dcde6"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "ce6608af7bdeadf2d9b38a18a20618e0353c4c9880ae7784cb8ff47199cfdf7f"
 metafile = true
 
 [[files]]
