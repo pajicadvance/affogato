@@ -165,6 +165,7 @@ noVillagerRerolling = true
 guidanceAdvancements = true
 smoothOldMinecarts = true
 rightClickHarvest = true
+noPistonDuping = true
 villagerWeddingRings = true
 weddingRingReputation = 20
 weddingRingReputationReward = 5

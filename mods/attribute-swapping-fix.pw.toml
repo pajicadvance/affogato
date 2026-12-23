@@ -1,0 +1,13 @@
+name = "Attribute Swapping Fix"
+filename = "attribute-swapping-fix-1.0.2+26.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K29HFl5r/versions/cQxrYAKp/attribute-swapping-fix-1.0.2%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "4f66db22a3f93ab0a58ad81fbb1bd31d374e4facdfcfc618f704c8dc1d348806331e49e64f5a5858c9e6fc4019cfac2f267f347ca68b34772e57fcb75361274c"
+
+[update]
+[update.modrinth]
+mod-id = "K29HFl5r"
+version = "cQxrYAKp"

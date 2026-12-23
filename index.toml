@@ -22,7 +22,7 @@ hash = "4b60b3d12e09a10c744ec63184abae16dddd9fd425b98b77534cfd4860986b2a"
 
 [[files]]
 file = "config/modpack_defaults/config/affogatocore/config.toml"
-hash = "2926672562d6c2395e6a1d0bfe8f4e31b0eca80af10e6219e1bafd961fdd2b08"
+hash = "7aeb12a1dffb4233c01ef078ba844fe2859659d7aa67ed22f1b73aaee8fa4fb4"
 
 [[files]]
 file = "config/modpack_defaults/config/aileron/config.toml"
@@ -122,7 +122,7 @@ hash = "a800b4e6bcd3af20fac74c08b2ac635dcf288f24d8e65fae1cb8be088760418c"
 
 [[files]]
 file = "config/modpack_defaults/config/presencefootsteps/userconfig.json"
-hash = "d3569fa245242b40ce55c59c4e7b854c69b7387b48ee1738de53a3d9ac234495"
+hash = "5ea58dfde21d1827081bd7f028850391f1d4aef5992dce8ea8d76505da7dfe25"
 
 [[files]]
 file = "config/modpack_defaults/config/rearm/config.toml"
@@ -236,7 +236,7 @@ metafile = true
 
 [[files]]
 file = "mods/affogato-core.pw.toml"
-hash = "f8048397fbeae39e6b79dcf44f07e1bd3668e98b6aeeaf1b3451af836d6116c0"
+hash = "611ee00cd5919518d4f5f6c96d1e758877f023a68b669324ac299effa5006f36"
 metafile = true
 
 [[files]]
@@ -257,6 +257,11 @@ metafile = true
 [[files]]
 file = "mods/asphodel-api.pw.toml"
 hash = "46ff9b26b537bb6694a06bb2c4fa71c42a9ff48306b390853e2d2e225f902dce"
+metafile = true
+
+[[files]]
+file = "mods/attribute-swapping-fix.pw.toml"
+hash = "f9a1294e1f73bc9b03d4410507003e137a09828a6e76a9391c44a0c8deca744b"
 metafile = true
 
 [[files]]
@@ -306,7 +311,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "b009e5613acf8752666186b5fab5b85666eac76430750cb944f576e5159f37b5"
+hash = "48f3e8891f2e4144ae1e3f14b663100f76fde9c0570f77f352d1974bc2aa59be"
 metafile = true
 
 [[files]]
@@ -461,7 +466,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
 
 [[files]]
@@ -656,7 +661,7 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "d541931b371f4f668cc084c628e7777b21f183be30021d116de8f61a1fcc8f51"
+hash = "98e029483e20d342e51e610fcbbf1237e41967ed33813582e4e6596603546d46"
 metafile = true
 
 [[files]]
