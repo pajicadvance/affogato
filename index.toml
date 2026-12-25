@@ -10,7 +10,7 @@ hash = "c28569074f6b6798392c19c8272a9d42874f6f79d273de5106cdea23a25d4316"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "314e8527f743be124d84a11199d82c08762014e1c961c69d2d2e83a20b9811bc"
+hash = "27af257c4dae882704b545703cabf2efd81e4f2c0fffdc0e9f4982f80d1a74a3"
 
 [[files]]
 file = "config/iris_shader_folder.properties"
@@ -218,7 +218,7 @@ hash = "8de288f45718b092651337ff7a08d0550747021c9fd8b46638272e8cf6395811"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "d101629ba2cc89b2374386b07dc58af1def2c1c8d567d86f77f3b966b12154a0"
+hash = "1b12db905b8c9efd28fab86296c09ec728bce0ea93e7f96634acbb9370822b8f"
 
 [[files]]
 file = "config/simpleupdatechecker_modpack.json"
@@ -257,6 +257,11 @@ metafile = true
 [[files]]
 file = "mods/asphodel-api.pw.toml"
 hash = "46ff9b26b537bb6694a06bb2c4fa71c42a9ff48306b390853e2d2e225f902dce"
+metafile = true
+
+[[files]]
+file = "mods/asynclogger.pw.toml"
+hash = "2566ab3c597dc77177246c39b14677c9746e093fd52873c94c986c4acbce91fc"
 metafile = true
 
 [[files]]
@@ -366,7 +371,7 @@ metafile = true
 
 [[files]]
 file = "mods/crate-delight.pw.toml"
-hash = "21302564b02b8c04116a1b5f5a06e483e88f5c84453697435a3fedc23bfe723b"
+hash = "86cc3752618eb4c0350f28b9c1a2a21a2c20e67850fe9808ed011bae4b9104f6"
 metafile = true
 
 [[files]]
@@ -531,7 +536,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+hash = "ed3f860ddcb96f0e9d3ab01c89f82302316f8afa21d74dc1b45d795c548ad005"
 metafile = true
 
 [[files]]
@@ -586,7 +591,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "3007943eebb5093116f5b18e96941bbc7bf5ce274f3f666e1bca267bf2489ab8"
+hash = "dd0a568311d44b9d4667000b1b267399c48cecdf63fc4ac18699cdccbd7091a7"
 metafile = true
 
 [[files]]
@@ -606,7 +611,7 @@ metafile = true
 
 [[files]]
 file = "mods/mapstitch.pw.toml"
-hash = "eaaadfc40d6db970b24ce8368a0acd87631dc5101658e3670985ca2ad18993d8"
+hash = "5e7b1962996a105bacd6309b73572834da7e316a384f9f0780527e62291b505f"
 metafile = true
 
 [[files]]
@@ -651,7 +656,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "e758665efaad4071fdc94759d6da618ff0cabb5db2440c12d3f86f0e4d23ce8f"
+hash = "cf447259edc0785e7e42a419f7a9ea4c346bdcff835b61e7106729abad5973b6"
 metafile = true
 
 [[files]]
@@ -761,7 +766,7 @@ metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "4f68ffe18021bec6fb5d699240b43b2eec3e0cc369f36c25a1bc725bb88adccb"
+hash = "27caa03cbc2fec8664fbb56f974a2cb0c897396beddda639dd87a29aa974baff"
 metafile = true
 
 [[files]]
@@ -816,7 +821,7 @@ metafile = true
 
 [[files]]
 file = "mods/snow.pw.toml"
-hash = "7a9202ef928e7f7450cf4226ceb5afd9cc43eadba7b0487f6f7671d324701b3c"
+hash = "2b6ac25c437fed6347c3aa729100260a074cab69967f26a17e03397f0d9bfb98"
 metafile = true
 
 [[files]]
@@ -871,7 +876,7 @@ metafile = true
 
 [[files]]
 file = "mods/tiered-backpacks.pw.toml"
-hash = "834f9d8bc7060dbbe02b997d6b33e69dd05ea0fb31e82ac4838600989904e2f7"
+hash = "b0af4303d244f43ef4de0da0e067f3c6d8a81516699ee26a99dd08e6c9813dff"
 metafile = true
 
 [[files]]
@@ -881,12 +886,12 @@ metafile = true
 
 [[files]]
 file = "mods/tool-pouch.pw.toml"
-hash = "2a78b60b7012f2bd9da5a00b3065b31374e80951e78faf1149ea30563314e449"
+hash = "23c0ea1020b3117c3c572c9ec5094986701dcd24cb4e5b379b79835618d82e03"
 metafile = true
 
 [[files]]
 file = "mods/tool-trims-mod-compat.pw.toml"
-hash = "64e82a480e8782b08a0340c4576fae3b52be07c24ff7c2004f6d67ac5ee7292b"
+hash = "e871251a5484f0004b7d84266a51962afd804638cade540b630633c09bdf7fef"
 metafile = true
 
 [[files]]
@@ -931,7 +936,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
+hash = "cfc5f77310fc0eec1536c849cff56c796beb3a76e776c115c0c171a41bee4d1e"
 metafile = true
 
 [[files]]

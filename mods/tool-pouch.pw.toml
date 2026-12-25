@@ -1,13 +1,13 @@
 name = "Tool Pouch"
-filename = "toolpouch-fabric-1.2.1+26.4.jar"
+filename = "toolpouch-fabric-1.3.0+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZY6C1rJ4/versions/B4rylimi/toolpouch-fabric-1.2.1%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/ZY6C1rJ4/versions/sOF12jyi/toolpouch-fabric-1.3.0%2B26.4.jar"
 hash-format = "sha512"
-hash = "b1921e1294afeb158af5bdc5c7d028ab7708be5337cf734a549f3afd2832a3903e64a813786846dc4c2b1bd3daf5636dbed20d120a95c0c400b87a0bd167fce0"
+hash = "f4b69f3178c7de3b8b243b660762d714e2c2b69cc279dc24ac8cce63ca6484de6c08a76cd961796358886b1c5b2e6326db8ed3f4431b78e3bc03668813b2d2e6"
 
 [update]
 [update.modrinth]
 mod-id = "ZY6C1rJ4"
-version = "B4rylimi"
+version = "sOF12jyi"

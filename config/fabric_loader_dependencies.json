@@ -1,52 +1,7 @@
 {
 	"version": 1,
 	"overrides": {
-		"through-the-lilypads-gently": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"chat_heads": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"glitchcore": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"mezz_config": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"mezz_config_gui": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"mru": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
 		"sereneseasons": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"snow": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"debugify": {
-			"-depends": {
-				"minecraft": ""
-			}
-		},
-		"cratedelight": {
 			"-depends": {
 				"minecraft": ""
 			}

@@ -1,13 +1,13 @@
 name = "MapStitch"
-filename = "mapstitch-fabric-1.3.2+26.4.jar"
+filename = "mapstitch-fabric-1.3.3+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/etdHQJ0B/versions/vwqyXZKp/mapstitch-fabric-1.3.2%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/etdHQJ0B/versions/eqUBtPAJ/mapstitch-fabric-1.3.3%2B26.4.jar"
 hash-format = "sha512"
-hash = "249e48cbb2b2b29914c95bcff3bfc6d580a945119887984e8f6c4fe2dc028a747385fb7a732be4d3ed27111e410c4bd32640ebe9084fa84cd718fbb295507356"
+hash = "0fa69ebe27c53e4053d6228e15c9962a058e2e8354bf06be3eb57b3e6b294ddab98d6a96f62f5c4efaf55fd71b282eddd9c1418708c5c48d0b2fe544e5fa34d5"
 
 [update]
 [update.modrinth]
 mod-id = "etdHQJ0B"
-version = "vwqyXZKp"
+version = "eqUBtPAJ"
